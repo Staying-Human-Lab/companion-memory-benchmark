@@ -6,7 +6,9 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
-### 2026-12-16 (`v0.1.0-pre.4`)
+### 2026-12-16 (`v0.1.0-pre.4` .. `v0.1.0-pre.5`)
+
+- Fixed UTF-8 encoding and `<code>.md</code>` formatting in the offline `START.html` launcher and release notes (`v0.1.0-pre.5`).
 
 - Added `#ru` / `#en` hash language selection in `user-edition/web/index.html`, documented SemVer versioning rules in `AGENTS.md` and `ROADMAP`, and improved the offline `START.html` launcher (language switcher, explicit notice that the fictional example questions are not for testing a companion, offline privacy note, and Markdown link hints).
 - Split `tests/README.md` into separate English and Russian files (`tests/README.md` and `tests/README.ru.md`), added the one-language-per-file rule to `AGENTS.md`, and simplified offline web-form links in `README*` and `user-edition/README*`.

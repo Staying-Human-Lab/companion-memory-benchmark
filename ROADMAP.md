@@ -26,7 +26,7 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 
 - **Pre-alpha · v0.1.0-pre.1:** Initial local preview with a fictional report, automated checks, and GitHub Actions CI.
 - **Pre-alpha · v0.1.0-pre.3:** Pre-public candidate with GitHub Pages delivery, normalized draft storage, partial-export guidance, anonymized public materials, and Node.js 24 CI checks.
-- **Pre-alpha · v0.1.0-pre.4:** Added `#ru`/`#en` language-hash support in `user-edition/web/index.html`, documented versioning rules in `AGENTS.md` and `ROADMAP`, and improved the offline `START.html` launcher. Publication remains a separate founder decision.
+- **Pre-alpha · v0.1.0-pre.4 / v0.1.0-pre.5:** Added `#ru`/`#en` language-hash support in `user-edition/web/index.html`, documented versioning rules in `AGENTS.md` and `ROADMAP`, and fixed UTF-8 encoding and formatting in the offline `START.html` launcher. Publication remains a separate founder decision.
 - **v0.1.0 Internal Alpha:** User Edition pilot and Developer Edition Lite validation; validation status explicit.
 - **v0.2.0 Closed Beta:** initial Developer Edition Standard work, complete controlled package, and approved independent testing.
 - **v0.3.0 Public Beta:** approved public materials, documentation and known limitations.
