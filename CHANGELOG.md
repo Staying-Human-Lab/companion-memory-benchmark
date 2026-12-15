@@ -6,6 +6,11 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-16 (`v0.1.0-pre.6`)
+
+- Added `START.html` directly to the repository root so cloned and downloaded source archives include the offline launcher.
+- Changed the `"not used"` label in the user's own fact-confidence dropdown (`user-edition/web/index.html`) to `"not specified"` while keeping the internal key for saved-draft compatibility.
+
 ### 2026-12-16 (`v0.1.0-pre.4` .. `v0.1.0-pre.5`)
 
 - Fixed UTF-8 encoding and `<code>.md</code>` formatting in the offline `START.html` launcher and release notes (`v0.1.0-pre.5`).

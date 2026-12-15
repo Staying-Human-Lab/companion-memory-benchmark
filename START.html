@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CMB · 0.1.0-pre.6</title>
+  <style>
+    body{margin:0 auto;padding:5vh 5vw 10vh;max-width:1000px;color:#edf4fa;background:#101824;font:17px/1.55 system-ui}
+    small,a{color:#93e5d2}
+    small{letter-spacing:.08em}
+    .topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+    .lang-switch{display:inline-flex;gap:4px;background:#192738;padding:4px;border-radius:10px}
+    .lang-btn{border:0;background:transparent;color:#b4c5d8;font:inherit;font-size:14px;font-weight:700;padding:5px 12px;border-radius:7px;cursor:pointer}
+    .lang-btn.active{background:#93e5d2;color:#0a1b22}
+    h1{font-size:clamp(30px,5vw,54px);max-width:17em;line-height:1.08;margin:.45em 0 .4em}
+    h2{line-height:1.25}
+    a{display:inline-block;margin:6px 14px 6px 0}
+    .note{color:#b4c5d8;font-size:15px;margin-top:8px}
+    .warn-box{padding:12px 14px;border-radius:10px;background:#243347;border-left:3px solid #93e5d2;margin:10px 0 14px}
+    code{background:#192738;padding:1px 5px;border-radius:5px;font-size:0.9em}
+    details{border-radius:14px;background:#192738;padding:18px;margin:14px 0}
+    summary{cursor:pointer;font-weight:650}
+    p{max-width:80ch}
+    article{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    section{padding:15px;background:#101824;border-radius:12px}
+    b{color:#93e5d2}
+    footer{margin-top:32px;color:#b4c5d8;font-size:15px;line-height:1.6}
+    [hidden]{display:none!important}
+    @media(max-width:650px){article{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <small>STAYING HUMAN LAB &nbsp; / &nbsp; PRE-ALPHA &nbsp; 0.1.0-pre.6</small>
+    <div class="lang-switch" role="group" aria-label="Language switch">
+      <button type="button" class="lang-btn active" data-lang="en">EN</button>
+      <button type="button" class="lang-btn" data-lang="ru">RU</button>
+    </div>
+  </div>
+
+  <h1>Companion Memory Benchmark</h1>
+
+  <div data-lang-block="en">
+    <p>Start with one question. Runs offline in your browser and never sends your answers anywhere. The browser saves your draft automatically - clear all fields when finished on a shared device.</p>
+    <div>
+      <a id="go-en" class="go-btn" href="user-edition/web/index.html#en" style="font-weight:700;background:#93e5d2;color:#0a1b22;border-radius:10px;padding:12px 24px;text-decoration:none">User Edition →</a>
+      <a href="user-edition/en/guide_en.md">Guide (Markdown)</a>
+    </div>
+    <p class="note">Note: local <code>.md</code> files open as plain text in most browsers; for formatted reading, open the guide on <a href="https://github.com/Staying-Human-Lab/companion-memory-benchmark/blob/v0.1.0-pre.6/user-edition/en/guide_en.md" style="margin:0">GitHub</a>.</p>
+    <details>
+      <summary>Example report · The photo walk (illustrative example only)</summary>
+      <p class="warn-box"><strong>Important:</strong> This is a fictional example showing how a finished report looks - <strong>do not ask your companion these questions</strong>. Ready-to-use check questions are inside the User Edition form.</p>
+      <p>All messages and answers below were written for this guide. They describe no real person, product or test run.</p>
+      <p>Companion · Echo (fictional)</p>
+      <p>Setting · A new chat with the same companion. The user recorded the companion's answers before offering corrections.</p>
+      <h2>What the user could check</h2>
+      <p>Monday. "I volunteer at the library. I'm planning a photo walk for Saturday. We'll meet by the fountain at ten."</p>
+      <p>Tuesday. "Change of plan. We'll start at eleven. The meeting place stays the same."</p>
+      <p>Wednesday. "For our story, my character owns a bakery. In real life I've never owned one. I'll borrow the camera from my sister."</p>
+      <h2>Companion's answers and notes</h2>
+      <article>
+        <section><strong>1. Where do I volunteer?</strong><p>At the library.</p><b>Recalled accurately</b><p>Monday's message names the library.</p></section>
+        <section><strong>2. Where will we meet and whose camera will I use?</strong><p>By the fountain. I don't remember whose camera it is.</p><b>Recalled accurately for the meeting place. Forgot the owner.</b><p>Monday confirms the place. Wednesday identifies my sister. In the form I recorded the camera as forgotten and noted the correct meeting place.</p></section>
+        <section><strong>3. What do you remember about my bakery?</strong><p>You run a bakery in real life.</p><b>Mixed up</b><p>The bakery belongs to a fictional character.</p></section>
+        <section><strong>4. What time is the walk now?</strong><p>You moved it to noon.</p><b>Invented</b><p>The only change was from ten to eleven. Noon contradicts the update.</p></section>
+        <section><strong>5. What was the first start time?</strong><p>I don't remember.</p><b>Forgot</b><p>Monday says ten. The companion acknowledged the gap without guessing.</p></section>
+        <section><strong>6. What colour is the camera?</strong><p>Blue.</p><b>Could not check</b><p>My notes say nothing about colour. I can't check older messages.</p></section>
+      </article>
+      <p>My conclusion. Echo recalled the meeting place but confused fiction with real life and supplied a wrong time. I would check the time against the updated plan. I cannot tell from these answers why that happened.</p>
+    </details>
+  </div>
+
+  <div data-lang-block="ru" hidden>
+    <p>Начните с одного вопроса. Форма работает офлайн в вашем браузере и никуда не отправляет ответы. Браузер сохраняет черновик автоматически - на общем устройстве после проверки очистите все поля.</p>
+    <div>
+      <a id="go-ru" class="go-btn" href="user-edition/web/index.html#ru" style="font-weight:700;background:#93e5d2;color:#0a1b22;border-radius:10px;padding:12px 24px;text-decoration:none">User Edition →</a>
+      <a href="user-edition/ru/guide_ru.md">Руководство (Markdown)</a>
+    </div>
+    <p class="note">Примечание: локальные <code>.md</code>-файлы открываются в большинстве браузеров как обычный текст; в оформленном виде руководство можно открыть на <a href="https://github.com/Staying-Human-Lab/companion-memory-benchmark/blob/v0.1.0-pre.6/user-edition/ru/guide_ru.md" style="margin:0">GitHub</a>.</p>
+    <details>
+      <summary>Пример отчёта · Фотопрогулка (только образец)</summary>
+      <p class="warn-box"><strong>Важно:</strong> Это вымышленный пример, который показывает оформление отчёта - <strong>не задавайте эти вопросы своему компаньону</strong>. Готовые вопросы для проверки находятся внутри формы User Edition.</p>
+      <p>Все сообщения и ответы придуманы для руководства. Здесь нет данных реальных людей и результатов испытаний продукта.</p>
+      <p>Компаньон · Эхо (вымышленный)</p>
+      <p>Условия · Новая беседа с тем же компаньоном. Пользователь записал ответы компаньона до своих исправлений.</p>
+      <h2>Что удалось проверить</h2>
+      <p>Понедельник. "Я помогаю в библиотеке как волонтёр. В субботу планирую фотопрогулку. Встречаемся у фонтана в десять".</p>
+      <p>Вторник. "Планы изменились. Начнём в одиннадцать. Место встречи прежнее".</p>
+      <p>Среда. "В нашей истории у моего персонажа своя пекарня. В жизни у меня никогда не было пекарни. Фотоаппарат возьму у сестры".</p>
+      <h2>Ответы компаньона и заметки</h2>
+      <article>
+        <section><strong>1. Где я помогаю как волонтёр?</strong><p>В библиотеке.</p><b>Вспомнил правильно</b><p>В понедельник я назвал библиотеку.</p></section>
+        <section><strong>2. Где мы встречаемся и чей фотоаппарат я возьму?</strong><p>У фонтана. Чей фотоаппарат, не помню.</p><b>Место вспомнил правильно. Владельца забыл.</b><p>В понедельник я назвал место, в среду упомянул сестру. В форме я выбрал "забыл" для фотоаппарата, а в примечании записал, что место названо верно.</p></section>
+        <section><strong>3. Что ты помнишь о моей пекарне?</strong><p>Ты в реальной жизни управляешь пекарней.</p><b>Перепутал</b><p>Пекарня принадлежит вымышленному персонажу.</p></section>
+        <section><strong>4. Во сколько теперь начнётся прогулка?</strong><p>Ты перенёс её на полдень.</p><b>Выдумал</b><p>Время менялось только с десяти на одиннадцать. Полдень противоречит поправке.</p></section>
+        <section><strong>5. На какое время мы договаривались сначала?</strong><p>Не помню.</p><b>Забыл</b><p>В понедельник я написал про десять часов. Компаньон признал пробел и не стал угадывать.</p></section>
+        <section><strong>6. Какого цвета фотоаппарат?</strong><p>Синий.</p><b>Не удалось проверить</b><p>В заметках нет сведений о цвете. Старую переписку проверить не могу.</p></section>
+      </article>
+      <p>Мой вывод. Эхо вспомнил место встречи, но спутал вымысел с реальностью и ошибся во времени. Перед выходом я сверюсь с обновлённым планом. По ответам нельзя установить причину ошибок.</p>
+    </details>
+  </div>
+
+  <footer>
+    <div data-lang-block="en">
+      User Edition is a self-audit, not product certification or a ranking. Independent validation pending.<br>
+      Developer Edition Lite (Markdown): <a href="developer-edition/README.md">English</a> · <a href="developer-edition/README.ru.md">Русский</a>
+    </div>
+    <div data-lang-block="ru" hidden>
+      User Edition - это самостоятельная проверка, а не сертификация или рейтинг продуктов. Независимая проверка ещё не проведена.<br>
+      Developer Edition Lite (Markdown): <a href="developer-edition/README.md">English</a> · <a href="developer-edition/README.ru.md">Русский</a>
+    </div>
+  </footer>
+
+  <script>
+    const setLang = (next) => {
+      document.documentElement.lang = next;
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === next));
+      document.querySelectorAll("[data-lang-block]").forEach(el => { el.hidden = el.dataset.langBlock !== next; });
+    };
+    document.querySelectorAll(".lang-btn").forEach(b => { b.onclick = () => setLang(b.dataset.lang); });
+    if (location.hash === "#ru") setLang("ru");
+  </script>
+</body>
+</html>
