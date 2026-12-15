@@ -83,6 +83,7 @@ CMB разрабатывается в рамках [Staying Human Lab](https://g
 - [Правила участия](CONTRIBUTING.ru.md)
 - [История изменений](CHANGELOG.ru.md)
 - [Лицензирование](LICENSE.ru.md)
+- [Политика безопасности](SECURITY.ru.md)
 - [Метаданные цитирования](CITATION.cff)
 
 Основатель и руководитель проекта: **Nesertes** ([ORCID](https://orcid.org/0009-0003-7622-3286)).

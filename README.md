@@ -84,6 +84,7 @@ You can support this work through the [Staying Human Lab support page](https://g
 - [Contribution guidelines](CONTRIBUTING.md)
 - [Change history](CHANGELOG.md)
 - [Licensing](LICENSE.md)
+- [Security policy](SECURITY.md)
 - [Citation metadata](CITATION.cff)
 
 Founder and project lead: **Nesertes** ([ORCID](https://orcid.org/0009-0003-7622-3286)).
