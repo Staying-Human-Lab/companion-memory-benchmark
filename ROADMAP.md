@@ -25,7 +25,8 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 ## Proposed release milestones
 
 - **Pre-alpha · v0.1.0-pre.1:** Initial local preview with a fictional report, automated checks, and GitHub Actions CI.
-- **Pre-alpha · v0.1.0-pre.3:** Pre-public candidate with GitHub Pages delivery, normalized draft storage across `/` and `/index.html`, clarified browser-side privacy and partial-export guidance, pinned CI Playwright version, and expanded HTTP/draft tests. Publication remains a separate founder decision.
+- **Pre-alpha · v0.1.0-pre.3:** Pre-public candidate with GitHub Pages delivery, normalized draft storage, partial-export guidance, anonymized public materials, and Node.js 24 CI checks.
+- **Pre-alpha · v0.1.0-pre.4:** Added `#ru`/`#en` language-hash support in `user-edition/web/index.html`, documented versioning rules in `AGENTS.md` and `ROADMAP`, and improved the offline `START.html` launcher. Publication remains a separate founder decision.
 - **v0.1.0 Internal Alpha:** User Edition pilot and Developer Edition Lite validation; validation status explicit.
 - **v0.2.0 Closed Beta:** initial Developer Edition Standard work, complete controlled package, and approved independent testing.
 - **v0.3.0 Public Beta:** approved public materials, documentation and known limitations.
@@ -36,6 +37,14 @@ An earlier standalone User Edition release may be considered after its pilot; th
 Later research: Extended (~5000 messages), Endurance (10000+), multilingual variants (starting with User Edition `ja` and `zh-CN` after EN/RU stabilization, while keeping `methodology/` and `developer-edition/` in `EN/RU` initially) and held-out or parameterized test sets to reduce contamination.
 
 See [README.md](README.md) for project scope and [CHANGELOG.md](CHANGELOG.md) for completed changes.
+
+## Versioning rules
+
+- Published tags and release archives are never overwritten.
+- **Pre-releases (`v0.1.0-pre.N`):** each new pre-release build (including point fixes after a published pre-release) increments the `pre.N` number.
+- **Patch (`0.1.0` -> `0.1.1`):** bug, typo, link, and layout fixes after a release without new features or changes to questions, keys, taxonomy, or scoring rules.
+- **Minor (`0.1.0` -> `0.2.0`):** new features, roadmap milestones, or expanded test sets without breaking the core methodology.
+- **Major (`1.0.0`, `2.0.0`):** `1.0.0` marks the first independently validated stable release; `2.0.0+` marks breaking changes to schemas, keys, taxonomy codes, or scoring rules.
 
 ## Proposed Developer Edition automation
 

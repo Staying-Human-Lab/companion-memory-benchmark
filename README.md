@@ -7,7 +7,7 @@ Companion Memory Benchmark (CMB) is an independent, openly licensed project for 
 
 [User Edition](user-edition/en/guide_en.md) helps people check a companion they already use. [Developer Edition](developer-edition/README.md) gives developers reproducible scenarios with fixed conversation histories.
 
-**Pre-alpha · v0.1.0-pre.3 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
+**Pre-alpha · v0.1.0-pre.4 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
 
 [Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use, save the page or download a package from Releases) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
 

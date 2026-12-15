@@ -4,13 +4,13 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Unreleased
 
-### 2026-12-15
-
-- Added a neutral public-sharing reminder (rely on verifiable facts and follow the tested platform's terms) to `guide_en.md`, `guide_ru.md`, and `user-edition/web/index.html`; replaced product-specific references across User Edition, methodology, taxonomy, roadmap, and authorship metadata with general data-export, multi-channel, and voice-input guidance, and removed redundant companion-info placeholders.
-- Deferred initial Developer Edition Standard work from `v0.1.0 Internal Alpha` to `v0.2.0 Closed Beta` in `ROADMAP.md` and `ROADMAP.ru.md`.
-- Synchronized `updated` dates across methodology and taxonomy files, added top language switchers to guides and taxonomy pages, aligned User Edition guide evaluation categories with the 5 form labels, clarified technical terms (`The Quiet Signal`, `Lite`/`Standard`, `F01-F29`, `MCP`, `CSR`) for first-time readers, and fixed `CHANGELOG` date ordering.
-
 ## Pre-releases
+
+### 2026-12-16 (`v0.1.0-pre.4`)
+
+- Added `#ru` / `#en` hash language selection in `user-edition/web/index.html`, documented SemVer versioning rules in `AGENTS.md` and `ROADMAP`, and improved the offline `START.html` launcher (language switcher, explicit notice that the fictional example questions are not for testing a companion, offline privacy note, and Markdown link hints).
+- Split `tests/README.md` into separate English and Russian files (`tests/README.md` and `tests/README.ru.md`), added the one-language-per-file rule to `AGENTS.md`, and simplified offline web-form links in `README*` and `user-edition/README*`.
+- Marked English User Edition and methodology translations as approved for current use by Nesertes.
 
 ### 2026-12-15 (`v0.1.0-pre.1` .. `v0.1.0-pre.3`)
 
