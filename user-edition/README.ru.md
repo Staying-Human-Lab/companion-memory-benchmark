@@ -12,7 +12,7 @@ User Edition - практическая самостоятельная пров�
 
 - [Практическое руководство](ru/guide_ru.md) - версия 0.1.
 - [Необязательный шаблон записи результата](ru/report-template_ru.md).
-- [Веб-форма (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - обработка в вашем браузере, ответы не отправляются в CMB (для офлайн-работы сохраните страницу, скачайте архив из Releases или откройте [`index.html`](web/index.html) в репозитории). Для русского языка нажмите RU.
+- [Веб-форма (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - обработка в вашем браузере, ответы не отправляются в CMB (для офлайн-работы сохраните страницу, скачайте архив из Releases и откройте `START.html`, либо откройте [`index.html`](web/index.html) в репозитории). Для русского языка нажмите RU.
 - [Пример отчёта с вымышленными ответами](ru/example-report_ru.md).
 - [Расширенная методология оценивания](../methodology/ru/evaluation-methodology.md) - версия 0.2.
 - [Классификация ошибок](../methodology/ru/error-taxonomy.md) - рабочая классификация F01-F29 (29 типов ошибок памяти).

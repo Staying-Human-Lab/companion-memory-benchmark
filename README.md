@@ -9,7 +9,7 @@ Companion Memory Benchmark (CMB) is an independent, openly licensed project for 
 
 **Pre-alpha · v0.1.0-pre.7 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
 
-[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use, save the page or download a package from Releases) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
+[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use, save the page or download a package from Releases and open `START.html`) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
 
 ## Why CMB?
 
@@ -67,7 +67,7 @@ You can support this work through the [Staying Human Lab support page](https://g
 - [User Edition overview and navigation](user-edition/README.md)
 - [Practical guide](user-edition/en/guide_en.md)
 - [Optional local report template](user-edition/en/report-template_en.md)
-- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - runs in your browser; entered answers are never sent to CMB (for offline use, save the page, download a release archive, or open [`index.html`](user-edition/web/index.html) in the repository).
+- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - runs in your browser; entered answers are never sent to CMB (for offline use, save the page, download a release archive and open `START.html`, or open [`index.html`](user-edition/web/index.html) in the repository).
 - [Optional check with an AI assistant via MCP](user-edition/en/mcp-agent_en.md)
 - [Evaluation methodology](methodology/en/evaluation-methodology.md)
 - [Error taxonomy](methodology/en/error-taxonomy.md)
