@@ -1,0 +1,191 @@
+'use strict';
+const assert = require('node:assert/strict');
+const { readFileSync } = require('node:fs');
+const http = require('node:http');
+const { pathToFileURL } = require('node:url');
+const { chromium } = require('playwright');
+
+function normalize(s) {
+  return s.replace(/^[> ]+/gm, '').replace(/[*]/g, '').replace(/\s+/g, ' ').trim();
+}
+
+async function check(page) {
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.setDefaultTimeout(5000);
+  await page.goto(pathToFileURL('user-edition/web/index.html').href);
+  const mit = readFileSync('LICENSES/MIT.txt','utf8').replace(/\r\n/g,'\n').trim();
+  assert.equal(await page.textContent('#mit-notice'), mit);
+  const credits = ['v0.1.0-pre.3','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
+  for (const lang of ['ru', 'en']) {
+    await page.click('[data-lang="' + lang + '"]');
+    const questions = await page.evaluate(() => Array.from({length:10}, (_,i) =>
+      document.getElementById('q-question-' + (i+1)).value));
+    const csr = await page.textContent('#csr-prompt');
+    assert.equal(new Set(questions).size, 10);
+    for (const doc of ['guide','mcp-agent']) {
+      const text = normalize(readFileSync('user-edition/' + lang + '/' + doc + '_' + lang + '.md','utf8'));
+      [...questions, csr].forEach((q,i) => assert(q && text.includes(normalize(q)),
+        lang + ' ' + doc + ' prompt ' + (i === 10 ? 'CSR' : i+1)));
+    }
+  }
+  assert.equal(await page.locator('#companion-info + #author-info + #mcp + #csr').count(),1);
+  const sample = {
+    'f-company':'Example Lab', 'f-companion':'Echo', 'f-details':'Example session',
+    'f-author':'Example Author', 'f-profile':'https://example.org/profile',
+    'csr-original':'First line\n[unclear]\n'.repeat(75).trim(),
+    'mcp-response':'First line of MCP\n'.repeat(85).trim(), 'mcp-review':'Example note', 'q-question-1':'What was the plan?',
+    'q-answer-1':'Text with a long word '.repeat(300).trim(),
+    'q-answer-2':'abc'.repeat(3300), 'bleed-note':'Example only',
+    'q-result-1':'invented','q-conf-1':'confident','q-context-1':'new-chat'
+  };
+  await page.evaluate(values => {
+    for (const [id,value] of Object.entries(values)) {
+      const el = document.getElementById(id);
+      el.value = value;
+      el.dispatchEvent(new Event(el.tagName === 'SELECT' ? 'change' : 'input', {bubbles:true}));
+    }
+  },sample);
+  await page.click('[data-lang="ru"]');
+  await page.reload();
+  for (const [id,value] of Object.entries(sample)) assert.equal(await page.inputValue('#'+id),value,id);
+  assert.equal(await page.getAttribute('html','lang'),'ru');
+  await page.click('#rep-visual-title');
+  await page.waitForSelector('.paper-frame');
+  assert.match(await page.textContent('.paper-content'),/First line/);
+  await page.click('#rep-mode-btn');
+  for (const [width,lang] of [[1200,'en'],[390,'ru']]) {
+    await page.setViewportSize({width,height:850});
+    await page.click('[data-lang="' + lang + '"]');
+    for (const selector of ['#rep-preview','#rep-visual','#mcp-preview','#csr-preview']) {
+      const content = await page.textContent(selector);
+      for (const part of credits) assert.ok(content.includes(part), lang + ' ' + selector + ' ' + part);
+      assert.ok(content.includes(lang === 'ru' ? 'личные ответы' : 'personal answers'));
+    }
+    const result = await page.evaluate(() => {
+      const host = document.querySelector('#rep-visual');
+      const pages = [...host.querySelectorAll('.paper-content')];
+      const values = root => [...root.querySelectorAll('.rep-kv')].map(k=>k.lastChild.data).join('');
+      return {
+        fits: pages.length > 1 && pages.every(x=>x.scrollHeight<=x.clientHeight && x.scrollWidth<=x.clientWidth),
+        a4: pages.every(x=>{
+          const r=x.parentElement.getBoundingClientRect();
+          return r.width>0 && Math.abs(r.height/r.width-297/210)<0.001 && r.width<=host.clientWidth+1;
+        }),
+        text: values(host)===values(document.getElementById('rep-print-sheet')),
+        byline: ['#rep-preview','#rep-visual'].every(id=>document.querySelector(id).textContent.includes('Example Author'))
+      };
+    });
+    assert.deepEqual(result,{fits:true,a4:true,text:true,byline:true});
+  }
+  const download = page.waitForEvent('download');
+  await page.click('#download-html');
+  const file = await download;
+  const html = readFileSync(await file.path(), 'utf8');
+  for (const id of ['f-author','f-profile','q-answer-1','q-answer-2','csr-original','mcp-response']) {
+    assert.ok(html.includes(sample[id]), 'Missing HTML field ' + id);
+  }
+  assert.ok(!html.includes('<script'));
+  for (const part of [...credits,mit]) assert.ok(html.includes(part), 'Missing license notice');
+  assert.ok((await page.textContent('#rep-preview')).includes(sample['q-answer-2']));
+  page.once('dialog', d=>d.dismiss());
+  await page.evaluate(()=>document.getElementById('clear-draft').click());
+  assert.equal(await page.inputValue('#f-author'), sample['f-author']);
+  page.once('dialog', d=>d.accept());
+  await page.evaluate(()=>document.getElementById('clear-report').click());
+  await page.reload();
+  for (const id of Object.keys(sample)) {
+    if (id === 'q-question-1') assert.notEqual(await page.inputValue('#'+id),sample[id]);
+    else assert.equal(await page.inputValue('#'+id),'',id);
+  }
+  assert.deepEqual(errors,[]);
+  console.log('OK: RU/EN prompts, saved draft, selections, A4 layout, HTML, Markdown and reset.');
+}
+
+async function checkHttp(browser) {
+  const html = readFileSync('user-edition/web/index.html', 'utf8');
+  const server = http.createServer((req, res) => {
+    const pathname = (req.url || '/').split('?')[0];
+    if (pathname === '/user-edition/web/' || pathname === '/user-edition/web/index.html') {
+      res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+      res.end(html);
+      return;
+    }
+    res.writeHead(404);
+    res.end('Not found');
+  });
+  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+  const { port } = server.address();
+  const base = `http://127.0.0.1:${port}`;
+  const ghBase = 'https://github.com/Staying-Human-Lab/companion-memory-benchmark/blob/main/';
+  const page = await browser.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.setDefaultTimeout(5000);
+  try {
+    await page.goto(base + '/user-edition/web/');
+    for (const lang of ['en', 'ru']) {
+      await page.click('[data-lang="' + lang + '"]');
+      const hrefs = await page.evaluate(() => [
+        document.getElementById('mcp-doc-link').getAttribute('href'),
+        ...[...document.querySelectorAll('#footer-links a')].map(a => a.getAttribute('href'))
+      ]);
+      assert.equal(hrefs.length, 5, lang + ' resolved link count');
+      for (const href of hrefs) {
+        assert.ok(href && href.startsWith(ghBase) && href.endsWith('.md'), lang + ' bad HTTP doc link: ' + href);
+      }
+      assert.equal(await page.getAttribute('#mcp-doc-link', 'target'), '_blank');
+    }
+    await page.fill('#f-company', 'Normalized Draft Lab');
+    await page.goto(base + '/user-edition/web/index.html');
+    assert.equal(await page.inputValue('#f-company'), 'Normalized Draft Lab');
+
+    // Legacy index.html key migrates safely when normalized key is empty.
+    const rawDraft = await page.evaluate(() => localStorage.getItem('cmb.user-edition.v1:/user-edition/web/'));
+    assert.ok(rawDraft && rawDraft.includes('Normalized Draft Lab'));
+    const legacyPayload = rawDraft.replace('Normalized Draft Lab', 'Legacy Migrated Lab');
+    await page.evaluate(payload => {
+      localStorage.clear();
+      localStorage.setItem('cmb.user-edition.v1:/user-edition/web/index.html', payload);
+    }, legacyPayload);
+    await page.goto(base + '/user-edition/web/');
+    assert.equal(await page.inputValue('#f-company'), 'Legacy Migrated Lab');
+    const migrated = await page.evaluate(() => localStorage.getItem('cmb.user-edition.v1:/user-edition/web/'));
+    assert.ok(migrated && migrated.includes('Legacy Migrated Lab'));
+    await page.fill('#f-company', '');
+    await page.reload();
+    assert.equal(await page.inputValue('#f-company'), '', 'Manual erase must not revive an older draft');
+    await page.goto(base + '/user-edition/web/index.html');
+    assert.equal(await page.inputValue('#f-company'), '');
+
+
+    // Existing normalized draft is never overwritten by a stale legacy key.
+    const currentPayload = rawDraft.replace('Normalized Draft Lab', 'Active Normalized Lab');
+    await page.evaluate(([cur, leg]) => {
+      localStorage.setItem('cmb.user-edition.v1:/user-edition/web/', cur);
+      localStorage.setItem('cmb.user-edition.v1:/user-edition/web/index.html', leg);
+    }, [currentPayload, legacyPayload]);
+    await page.goto(base + '/user-edition/web/');
+    assert.equal(await page.inputValue('#f-company'), 'Active Normalized Lab');
+    await page.fill('#f-company', '');
+    await page.reload();
+    assert.equal(await page.inputValue('#f-company'), '', 'Manual erase must not revive an older draft');
+    await page.goto(base + '/user-edition/web/index.html');
+    assert.equal(await page.inputValue('#f-company'), '');
+
+    assert.deepEqual(errors, []);
+    console.log('OK: HTTP doc link resolution and normalized/legacy draft storage.');
+  } finally {
+    await page.close();
+    await new Promise(resolve => server.close(resolve));
+  }
+}
+
+(async () => {
+  const browser = await chromium.launch({channel:'chrome',headless:true});
+  try {
+    await check(await browser.newPage({offline:true}));
+    await checkHttp(browser);
+  }
+  finally { await browser.close(); }
+})().catch(e=>{ console.error(e); process.exitCode=1; });

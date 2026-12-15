@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the exact released version of CMB used in your work when available. This repository is currently under development."
+title: "Companion Memory Benchmark (CMB)"
+authors:
+  - family-names: "Nesertes"
+    orcid: "https://orcid.org/0009-0003-7622-3286"
+    website: "https://nesertes.substack.com/"
+type: dataset
+repository-code: "https://github.com/Staying-Human-Lab/companion-memory-benchmark"
+abstract: "An independent benchmark under development for evaluating long-term memory accuracy, contextual integrity, and information distortion in AI companions."
+keywords:
+  - AI companions
+  - long-term memory
+  - benchmark
+  - personalization
+  - information integrity

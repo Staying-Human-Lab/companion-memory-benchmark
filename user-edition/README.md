@@ -1,0 +1,42 @@
+# User Edition
+
+**Pre-alpha · v0.1.0-pre.3**
+
+<a id="english"></a>
+English | [Русский](README.ru.md)
+
+The User Edition is a practical self-audit for people who want to check what an existing AI companion remembers and how accurately it recalls information from prior interactions.
+
+It does not require an API, programming, a complete conversation export, or submission of private conversations to CMB. The user evaluates the answers locally. Results from different users are not controlled, directly comparable product scores.
+
+## Available materials
+
+- [Practical guide](en/guide_en.md) - version 0.1.
+- [Optional local report template](en/report-template_en.md).
+- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) or [local `index.html`](web/index.html) - runs in your browser; entered answers are never sent to CMB.
+- [Example report with fictional answers](en/example-report_en.md).
+- [Full evaluation methodology](../methodology/en/evaluation-methodology.md) - version 0.2.
+- [Error taxonomy](../methodology/en/error-taxonomy.md) - working classification F01-F29 (29 memory error types).
+- [Optional check with an AI assistant via MCP](en/mcp-agent_en.md) - Model Context Protocol, for supported platforms only.
+
+## Still in development
+
+The following User Edition materials are not yet available:
+
+- Full questionnaire (initial target: 40-50 questions).
+- Short questionnaire (initial target: 10-12 questions).
+- Additional worked examples based on independently reviewed checks.
+
+The guide already includes 10 questions. Start with one that fits your conversation history. The short and full questionnaires will be separate resources. The Russian source guide and methodology, as well as the English translations reviewed with ChatGPT, are approved for current use by Nesertes (native-speaker wording feedback is welcome); independent pilot validation has not yet been completed.
+
+---
+
+## Support independent research
+
+CMB is developed under Staying Human Lab. You can support this work through the [support page](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md). Support is voluntary and does not affect research methods or results.
+
+[Project README](../README.md)
+
+## Русский
+
+Русская версия этого документа перенесена в отдельный файл: [README.ru.md](README.ru.md).

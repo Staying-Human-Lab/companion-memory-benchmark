@@ -1,0 +1,2 @@
+room-1/input/**/*.md -text
+addendum/input/**/*.md -text

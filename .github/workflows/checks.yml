@@ -1,0 +1,37 @@
+name: CMB Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: "24"
+
+      - name: Check local links, anchors, versions, and example IDs
+        run: node tests/links.cjs
+
+      - name: Install Playwright (isolated from repository)
+        run: |
+          mkdir -p /tmp/pw-runner
+          npm --prefix /tmp/pw-runner install --no-save playwright@1.66.0
+          if ! command -v google-chrome >/dev/null 2>&1; then
+            /tmp/pw-runner/node_modules/.bin/playwright install chrome
+          fi
+
+      - name: Run browser form regression check
+        env:
+          NODE_PATH: /tmp/pw-runner/node_modules
+        run: node tests/form.cjs

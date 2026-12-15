@@ -1,0 +1,34 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets/
+
+# Private sources and local test output (never commit)
+/private/
+/private-*/
+/raw-archives/
+/audit-exports/
+/local-results/
+/.backups/
+*.rar
+*.7z
+*.zip
+
+# OS/editor and build artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+node_modules/
+dist/
+build/
