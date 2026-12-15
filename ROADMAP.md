@@ -27,7 +27,8 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 - **Pre-alpha · v0.1.0-pre.1:** Initial local preview with a fictional report, automated checks, and GitHub Actions CI.
 - **Pre-alpha · v0.1.0-pre.3:** Pre-public candidate with GitHub Pages delivery, normalized draft storage, partial-export guidance, anonymized public materials, and Node.js 24 CI checks.
 - **Pre-alpha · v0.1.0-pre.4 / v0.1.0-pre.5:** Added `#ru`/`#en` language-hash support in `user-edition/web/index.html`, documented versioning rules in `AGENTS.md` and `ROADMAP`, and fixed UTF-8 encoding and formatting in the offline `START.html` launcher.
-- **Pre-alpha · v0.1.0-pre.6:** Added `START.html` directly to the repository root and replaced `"not used"` with `"not specified"` in the user's own fact-confidence dropdown (`user-edition/web/index.html`). Publication remains a separate founder decision.
+- **Pre-alpha · v0.1.0-pre.6:** Added `START.html` directly to the repository root and replaced `"not used"` with `"not specified"` in the user's own fact-confidence dropdown (`user-edition/web/index.html`).
+- **Pre-alpha · v0.1.0-pre.7:** Split companion/AI-system metadata into 6 fields (including check date, platform selector, app version, and memory reset date), broadened User Edition framing to AI assistants, chatbots, and companions, simplified partial-export guidance, and added Staying Human Lab and support links to the web form footer. Publication remains a separate founder decision.
 - **v0.1.0 Internal Alpha:** User Edition pilot and Developer Edition Lite validation; validation status explicit.
 - **v0.2.0 Closed Beta:** initial Developer Edition Standard work, complete controlled package, and approved independent testing.
 - **v0.3.0 Public Beta:** approved public materials, documentation and known limitations.

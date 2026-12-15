@@ -16,7 +16,7 @@ async function check(page) {
   await page.goto(pathToFileURL('user-edition/web/index.html').href);
   const mit = readFileSync('LICENSES/MIT.txt','utf8').replace(/\r\n/g,'\n').trim();
   assert.equal(await page.textContent('#mit-notice'), mit);
-  const credits = ['v0.1.0-pre.6','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
+  const credits = ['v0.1.0-pre.7','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
   for (const lang of ['ru', 'en']) {
     await page.click('[data-lang="' + lang + '"]');
     const questions = await page.evaluate(() => Array.from({length:10}, (_,i) =>
@@ -31,7 +31,8 @@ async function check(page) {
   }
   assert.equal(await page.locator('#companion-info + #author-info + #mcp + #csr').count(),1);
   const sample = {
-    'f-company':'Example Lab', 'f-companion':'Echo', 'f-details':'Example session',
+    'f-company':'Example Lab', 'f-companion':'Echo', 'f-date':'2026-12-16',
+    'f-platform':'windows', 'f-app-version':'1.2.3', 'f-reset-date':'2026-12-01',
     'f-author':'Example Author', 'f-profile':'https://example.org/profile',
     'csr-original':'First line\n[unclear]\n'.repeat(75).trim(),
     'mcp-response':'First line of MCP\n'.repeat(85).trim(), 'mcp-review':'Example note', 'q-question-1':'What was the plan?',
@@ -130,10 +131,12 @@ async function checkHttp(browser) {
         document.getElementById('mcp-doc-link').getAttribute('href'),
         ...[...document.querySelectorAll('#footer-links a')].map(a => a.getAttribute('href'))
       ]);
-      assert.equal(hrefs.length, 5, lang + ' resolved link count');
-      for (const href of hrefs) {
+      assert.equal(hrefs.length, 7, lang + ' resolved link count');
+      for (const href of hrefs.slice(0, 5)) {
         assert.ok(href && href.startsWith(ghBase) && href.endsWith('.md'), lang + ' bad HTTP doc link: ' + href);
       }
+      assert.equal(hrefs[5], 'https://github.com/Staying-Human-Lab');
+      assert.ok(hrefs[6] && hrefs[6].startsWith('https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md'));
       assert.equal(await page.getAttribute('#mcp-doc-link', 'target'), '_blank');
     }
     await page.fill('#f-company', 'Normalized Draft Lab');

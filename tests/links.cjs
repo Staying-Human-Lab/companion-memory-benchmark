@@ -43,7 +43,7 @@ for (const file of files) {
 }
 assert.deepEqual(errors, []);
 for (const file of ['README.md','README.ru.md','ROADMAP.md','ROADMAP.ru.md','user-edition/README.md','user-edition/README.ru.md','user-edition/web/index.html']) {
-  assert.ok(read(file).includes('v0.1.0-pre.6'), file);
+  assert.ok(read(file).includes('v0.1.0-pre.7'), file);
 }
 for (const lang of ['en','ru']) {
   const example = read('user-edition/' + lang + '/example-report_' + lang + '.md');

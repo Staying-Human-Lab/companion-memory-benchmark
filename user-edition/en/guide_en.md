@@ -1,5 +1,5 @@
 ---
-title: CMB User Edition - Practical AI Companion Memory Check
+title: CMB User Edition - Practical Memory Check for AI Assistants and Companions
 project: Companion Memory Benchmark (CMB)
 type: user-guide
 edition: User Edition
@@ -14,7 +14,7 @@ tags: [cmb, user-edition, user-guide, memory-audit]
 
 English | [Русский](../ru/guide_ru.md)
 
-## A practical check of an AI companion's memory
+## A practical memory check for an AI assistant or companion
 
 You can start with one question. You do not need your entire chat history or any special tools.
 
@@ -29,7 +29,7 @@ In the chat where you first discussed something, a question checks whether your 
 
 ## What CMB checks
 
-CMB helps you check how accurately an AI companion remembers previous conversations.
+CMB helps you check how accurately an AI assistant or companion remembers previous conversations.
 
 It is not enough to see how many details it can list. You also need to find out:
 
@@ -88,7 +88,7 @@ CMB checks long-term memory of interactions and retained information, not all ge
 
 Once you receive the export, check the companion's responses against your messages, any later corrections, and any saved memories, summaries, or diary entries. For example, you said "Keep replies short today," but the memory says "Prefers short replies." Now you can see where "today" went missing.
 
-**If the service provided only chat messages**, that history is still enough for many checks (direct statements, corrections, role-play boundaries, and plan changes). Check your notes or a recording. A notification shows what the system said. On its own, it cannot prove the claim is true. If a detail is absent from a partial export (for example, it was discussed by voice or in another channel), absence alone does not prove fabrication - mark that claim as unverifiable.
+**If the service provided only chat messages**, that history is still enough for many checks (direct statements, corrections, role-play boundaries, and plan changes). Your personal notes and voice recordings also help. If a detail is absent from a partial export (for example, it was discussed by voice or in another channel), absence alone does not prove fabrication - mark that claim as unverifiable.
 
 If you want an AI assistant to check the answer, give it access to the relevant files or excerpts. Check where the service sends your data. Keep the archive away from the companion being tested, and use a separate external AI tool for verification to avoid mixing data. A gap in the export alone does not prove that the companion made something up.
 

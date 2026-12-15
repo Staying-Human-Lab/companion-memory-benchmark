@@ -6,6 +6,11 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-16 (`v0.1.0-pre.7`)
+
+- Split the companion/AI-system metadata block in `user-edition/web/index.html` into 6 fields across 2 rows (company/product, companion/assistant name, check date, platform selector, app version, and memory reset date) with backward compatibility for older `f-details` drafts.
+- Broadened User Edition hero, guide, and overview wording to cover AI assistants, chatbots, and companions, removed the unclear notification remark from User Edition partial-export tips, and added Staying Human Lab and research-support links to the web form footer (`tests/form.cjs` updated).
+
 ### 2026-12-16 (`v0.1.0-pre.6`)
 
 - Added `START.html` directly to the repository root so cloned and downloaded source archives include the offline launcher.
