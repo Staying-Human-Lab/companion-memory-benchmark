@@ -13,7 +13,7 @@ It does not require an API, programming, a complete conversation export, or subm
 
 - [Practical guide](en/guide_en.md) - version 0.1.
 - [Optional local report template](en/report-template_en.md).
-- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) or [local `index.html`](web/index.html) - runs in your browser; entered answers are never sent to CMB.
+- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - runs in your browser; entered answers are never sent to CMB (for offline use, save the page, download a release archive, or open [`index.html`](web/index.html) in the repository).
 - [Example report with fictional answers](en/example-report_en.md).
 - [Full evaluation methodology](../methodology/en/evaluation-methodology.md) - version 0.2.
 - [Error taxonomy](../methodology/en/error-taxonomy.md) - working classification F01-F29 (29 memory error types).
