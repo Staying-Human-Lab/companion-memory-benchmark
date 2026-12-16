@@ -6,6 +6,10 @@
 
 ## Предварительные сборки
 
+### 2026-12-16 (`v0.1.0-pre.10`)
+
+- Обновлена проверка строки прав в `tests/form.cjs` для всех 4 языков (`en`, `ru`, `ja`, `zh-Hans`), версия сборки повышена до `v0.1.0-pre.10`.
+
 ### 2026-12-16 (`v0.1.0-pre.9`)
 
 - Добавлены локализации на японский (`ja`) и упрощённый китайский (`zh-Hans`), переведённые с пары `EN + RU` для `README*`, `START.html`, `user-edition/*` (`README*`, `guide_*`, `mcp-agent_*`, `report-template_*`, `example-report_*` и `user-edition/web/index.html`) и `methodology/*` (`evaluation-methodology.md`, `error-taxonomy.md`), с единым порядком языков `English | Русский | 日本語 | 简体中文`.

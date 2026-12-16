@@ -6,7 +6,7 @@ Companion Memory Benchmark (CMB) は、AI コンパニオンおよび記憶機�
 
 [User Edition](user-edition/ja/guide_ja.md) は、現在利用している AI アシスタント・チャットボット・コンパニオンを自分で検証する手助けをします。[Developer Edition](developer-edition/README.md) は、固定された会話履歴を用いた再現可能なテストシナリオを開発者向けに提供します。
 
-**プレアルファ · v0.1.0-pre.9 · 積極開発中。** 内部テストを実施中です。独立した検証はまだ完了していません。結果は各チェックの条件の範囲内で解釈してください。
+**プレアルファ · v0.1.0-pre.10 · 積極開発中。** 内部テストを実施中です。独立した検証はまだ完了していません。結果は各チェックの条件の範囲内で解釈してください。
 
 [ブラウザで Web フォームを開く](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)（ブラウザ内で処理され、回答は CMB に送信されません。ガイドを含めて完全にオフラインで利用する場合は Releases からパッケージをダウンロードして `START.html` を開いてください） · [架空の回答を用いたレポート例](user-edition/ja/example-report_ja.md) · [自動チェック](tests/README.md)
 

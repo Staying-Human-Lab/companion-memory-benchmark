@@ -16,7 +16,7 @@ async function check(page) {
   await page.goto(pathToFileURL('user-edition/web/index.html').href);
   const mit = readFileSync('LICENSES/MIT.txt','utf8').replace(/\r\n/g,'\n').trim();
   assert.equal(await page.textContent('#mit-notice'), mit);
-  const credits = ['v0.1.0-pre.9','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
+  const credits = ['v0.1.0-pre.10','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
   for (const lang of ['ru', 'en', 'ja', 'zh-Hans']) {
     await page.click('[data-lang="' + lang + '"]');
     const questions = await page.evaluate(() => Array.from({length:10}, (_,i) =>
@@ -58,10 +58,11 @@ async function check(page) {
   for (const [width,lang] of [[1200,'en'],[390,'ru'],[1200,'ja'],[390,'zh-Hans']]) {
     await page.setViewportSize({width,height:850});
     await page.click('[data-lang="' + lang + '"]');
+    const rightsText = { en: 'personal answers', ru: 'личные ответы', ja: '個人の回答内容', 'zh-Hans': '个人回答' };
     for (const selector of ['#rep-preview','#rep-visual','#mcp-preview','#csr-preview']) {
       const content = await page.textContent(selector);
       for (const part of credits) assert.ok(content.includes(part), lang + ' ' + selector + ' ' + part);
-      assert.ok(content.includes(lang === 'ru' ? 'личные ответы' : 'personal answers'));
+      assert.ok(content.includes(rightsText[lang]), lang + ' ' + selector + ' rights');
     }
     const result = await page.evaluate(() => {
       const host = document.querySelector('#rep-visual');

@@ -1,6 +1,6 @@
 # User Edition
 
-**プレアルファ · v0.1.0-pre.9**
+**プレアルファ · v0.1.0-pre.10**
 
 [English](README.md) | [Русский](README.ru.md) | 日本語 | [简体中文](README.zh-Hans.md)
 

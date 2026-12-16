@@ -6,7 +6,7 @@ Companion Memory Benchmark (CMB) 是一个采用开放许可协议的独立项�
 
 [User Edition](user-edition/zh-Hans/guide_zh-Hans.md) 帮助用户自查自己日常使用的 AI 助手、聊天机器人或 AI 伴侣；[Developer Edition](developer-edition/README.md) 则为开发者提供基于固定对话历史的可复现测试场景。
 
-**预览版 Pre-alpha · v0.1.0-pre.9 · 积极开发中。** 目前正在进行内部测试，独立验证尚待完成。请在每次核查的具体条件下解读结果。
+**预览版 Pre-alpha · v0.1.0-pre.10 · 积极开发中。** 目前正在进行内部测试，独立验证尚待完成。请在每次核查的具体条件下解读结果。
 
 [在浏览器中打开网页表单](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)（在本地浏览器运行，回答不会发送给 CMB；如需包含全部指南的完整离线版，请从 Releases 下载压缩包并打开 `START.html`） · [虚构回答的报告示例](user-edition/zh-Hans/example-report_zh-Hans.md) · [自动化检查](tests/README.md)
 

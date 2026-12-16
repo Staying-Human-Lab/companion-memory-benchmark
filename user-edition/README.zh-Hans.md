@@ -1,6 +1,6 @@
 # User Edition（用户版）
 
-**预览版 Pre-alpha · v0.1.0-pre.9**
+**预览版 Pre-alpha · v0.1.0-pre.10**
 
 [English](README.md) | [Русский](README.ru.md) | [日本語](README.ja.md) | 简体中文
 

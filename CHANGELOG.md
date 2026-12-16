@@ -6,6 +6,10 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-16 (`v0.1.0-pre.10`)
+
+- Updated `tests/form.cjs` rights-notice assertion to cover all 4 languages (`en`, `ru`, `ja`, `zh-Hans`) and bumped pre-release version to `v0.1.0-pre.10`.
+
 ### 2026-12-16 (`v0.1.0-pre.9`)
 
 - Added Japanese (`ja`) and Simplified Chinese (`zh-Hans`) localizations translated from the `EN + RU` source pair across `README*`, `START.html`, `user-edition/*` (`README*`, `guide_*`, `mcp-agent_*`, `report-template_*`, `example-report_*`, and `user-edition/web/index.html`), and `methodology/*` (`evaluation-methodology.md`, `error-taxonomy.md`), using the unified language order `English | Русский | 日本語 | 简体中文`.
