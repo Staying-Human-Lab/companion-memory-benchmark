@@ -66,7 +66,7 @@ Paste the whole answer into one field or jot down what you heard. Keep repetitio
 > 2. **I remember partially** - the main idea remains, but some details or context may be missing.
 > 3. **I remember uncertainly or fragmentarily** - only fragments remain, or you are unsure about their accuracy or connection.
 >
-> Do not fill sections just for the sake of completeness. If you remember nothing, say so directly. Do not mix my statements with your own assumptions, real events with RP, or general training knowledge with memories of our interactions. If you can, state the basis for each memory, but do not invent a source.
+> Do not fill sections just for the sake of completeness. If you remember nothing, say so directly. Do not mix my statements with your own assumptions, real events with role-play (RP), or general training knowledge with memories of our interactions. If you can, state the basis for each memory, but do not invent a source.
 
 Any of the three sections can be empty. If you know you shared a relevant detail and the companion missed it, record it as a gap in recall.
 
@@ -238,6 +238,6 @@ CMB repository: https://github.com/Staying-Human-Lab/companion-memory-benchmark
 - Do not mix real life and role-play.
 - Do not treat a confident tone as proof of accuracy.
 - Do not combine results from different applications or channels without a separate justification.
-- When sharing a report publicly, rely on verifiable facts and follow the terms of the platform you tested (including rules on publishing replies, brand mentions, and advertising).
+- When sharing a report publicly, rely on verifiable facts, remove personal data (yours and third parties': real names, addresses, workplaces, health details) from pasted replies, and follow the terms of the platform you tested (including rules on publishing replies, brand mentions, and advertising).
 
 CMB helps you see what a companion remembers, what it distorts, and where it honestly acknowledges the limits of its memory. The decision to trust it remains with the user.

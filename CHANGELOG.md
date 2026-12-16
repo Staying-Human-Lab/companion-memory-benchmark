@@ -6,6 +6,13 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-16 (`v0.1.0-pre.8`)
+
+- Added root `index.html` redirecting to `user-edition/web/index.html` (preserving URL search/hash) so GitHub Pages root `/` never returns 404, added HTTP `.md` link resolution and clearer intro copy to `START.html`, and included `START.html` in `tests/links.cjs`.
+- Added bilingual `SECURITY.md` / `SECURITY.ru.md`, updated `CITATION.cff` (`version`, `date-released`, `license`), and documented concise GitHub Release notes rules in `AGENTS.md`.
+- Updated `user-edition/web/index.html` and User Edition docs: included the manual self-audit disclaimer in per-card/CSR/MCP copied reports, made `noticeText` neutral and symmetric, added PII-redaction reminders near exports and guides, prevented saved drafts from overriding `#ru`/`#en` URL hashes, added `#ru` to Russian links, expanded `MCP`/`CSR`/`RP` labels and conditional voice-recording wording, and broadened `README*` intros to cover AI assistants, chatbots, and companions.
+- Aligned `report-template_*` and `evaluation-methodology` language switchers, clarified source-archive vs. December pilot wording in `error-taxonomy.*`, and removed the pre-public SHA reference from `room-1-pilot-2026-12-07*`.
+
 ### 2026-12-16 (`v0.1.0-pre.7`)
 
 - Split the companion/AI-system metadata block in `user-edition/web/index.html` into 6 fields across 2 rows (company/product, companion/assistant name, check date, platform selector, app version, and memory reset date) with backward compatibility for older `f-details` drafts.
@@ -120,4 +127,4 @@ English | [Русский](CHANGELOG.ru.md)
 - Linked both editions from the root README and directed User Edition readers to their language version.
 - Matched the guide and methodology links in the roadmap to the language of each entry.
 
-The first internal English Room 1 run is complete. Independent validation, comparative results, a tagged release and a DOI are pending.
+The first internal English Room 1 run is complete. Independent validation and a DOI are pending.

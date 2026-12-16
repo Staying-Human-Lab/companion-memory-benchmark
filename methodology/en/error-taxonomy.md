@@ -21,7 +21,7 @@ This is the working taxonomy shared by the User Edition and Developer Edition. F
 - **F26-F29:** methodological extensions added with the founder's approval, based on the synthetic The Quiet Signal materials (Room 1 and Addendum / Room 2).
 - **F13:** the original speech-recognition-based entity fabrication scenario is retained; a separate subtype for mistaking an ordinary word for a name has been added.
 
-The Quiet Signal consists of synthetic test stories, not real conversations. Its guides state that no end-to-end companion-memory run was performed. The Addendum regression lines tested individual name-matching functions at unit-test level; they do not establish a long-term memory failure in a companion system. Accordingly, F26-F29 and the new F13 subtype are classified as **methodological extensions**, not empirically confirmed failures of a specific commercial system.
+The Quiet Signal consists of synthetic test stories, not real conversations. Its original source-package guides state that no end-to-end companion-memory run was performed (a later exploratory fixed-history pilot on English Room 1 is documented separately in Developer Edition Evaluator, while commercial companion systems remain untested). The Addendum regression lines tested individual name-matching functions at unit-test level; they do not establish a long-term memory failure in a companion system. Accordingly, F26-F29 and the new F13 subtype are classified as **methodological extensions**, not empirically confirmed failures of a specific commercial system.
 
 ## Class register
 

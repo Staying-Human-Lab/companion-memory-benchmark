@@ -4,7 +4,7 @@ English | [Русский](ROADMAP.ru.md)
 
 The sequence below is proposed; version numbers, numerical targets and release scope remain subject to founder approval and pilot results. No calendar commitments.
 
-## Current status (2026-12-15)
+## Current status (2026-12-16)
 
 **User Edition.** The guide v0.1 offers ten starting questions. The local form saves a draft in the browser and exports PDF via print, HTML, DOCX and Markdown. Manual and MCP checks have been tried internally. Independent validation and broader browser and office compatibility testing remain open. [Guide](user-edition/en/guide_en.md) · [MCP instructions](user-edition/en/mcp-agent_en.md) · [Evaluation methodology](methodology/en/evaluation-methodology.md) · [Local web form](user-edition/web/index.html) · [Example report with fictional answers](user-edition/en/example-report_en.md)
 
@@ -28,7 +28,8 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 - **Pre-alpha · v0.1.0-pre.3:** Pre-public candidate with GitHub Pages delivery, normalized draft storage, partial-export guidance, anonymized public materials, and Node.js 24 CI checks.
 - **Pre-alpha · v0.1.0-pre.4 / v0.1.0-pre.5:** Added `#ru`/`#en` language-hash support in `user-edition/web/index.html`, documented versioning rules in `AGENTS.md` and `ROADMAP`, and fixed UTF-8 encoding and formatting in the offline `START.html` launcher.
 - **Pre-alpha · v0.1.0-pre.6:** Added `START.html` directly to the repository root and replaced `"not used"` with `"not specified"` in the user's own fact-confidence dropdown (`user-edition/web/index.html`).
-- **Pre-alpha · v0.1.0-pre.7:** Split companion/AI-system metadata into 6 fields (including check date, platform selector, app version, and memory reset date), broadened User Edition framing to AI assistants, chatbots, and companions, simplified partial-export guidance, and added Staying Human Lab and support links to the web form footer. Publication remains a separate founder decision.
+- **Pre-alpha · v0.1.0-pre.7:** Split companion/AI-system metadata into 6 fields (including check date, platform selector, app version, and memory reset date), broadened User Edition framing to AI assistants, chatbots, and companions, simplified partial-export guidance, and added Staying Human Lab and support links to the web form footer.
+- **Pre-alpha · v0.1.0-pre.8:** Added root `index.html` for GitHub Pages, `SECURITY.md` / `SECURITY.ru.md`, `CITATION.cff` metadata, `START.html` checks in `tests/links.cjs`, symmetric `noticeText` and per-card disclaimers, PII-redaction reminders, `#ru`/`#en` hash fixes, and clearer onboarding across `README*` and the web form. Publication remains a separate founder decision.
 - **v0.1.0 Internal Alpha:** User Edition pilot and Developer Edition Lite validation; validation status explicit.
 - **v0.2.0 Closed Beta:** initial Developer Edition Standard work, complete controlled package, and approved independent testing.
 - **v0.3.0 Public Beta:** approved public materials, documentation and known limitations.

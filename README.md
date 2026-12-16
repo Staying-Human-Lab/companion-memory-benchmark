@@ -5,11 +5,11 @@ English | [Русский](README.ru.md)
 
 Companion Memory Benchmark (CMB) is an independent, openly licensed project for evaluating long-term memory reliability, contextual integrity and information distortion in AI companions and other memory-enabled AI systems.
 
-[User Edition](user-edition/en/guide_en.md) helps people check a companion they already use. [Developer Edition](developer-edition/README.md) gives developers reproducible scenarios with fixed conversation histories.
+[User Edition](user-edition/en/guide_en.md) helps people check an AI assistant, chatbot, or companion they already use. [Developer Edition](developer-edition/README.md) gives developers reproducible scenarios with fixed conversation histories.
 
-**Pre-alpha · v0.1.0-pre.7 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
+**Pre-alpha · v0.1.0-pre.8 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
 
-[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use, save the page or download a package from Releases and open `START.html`) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
+[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use with all guides, download a package from Releases and open `START.html`) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
 
 ## Why CMB?
 
@@ -67,7 +67,7 @@ You can support this work through the [Staying Human Lab support page](https://g
 - [User Edition overview and navigation](user-edition/README.md)
 - [Practical guide](user-edition/en/guide_en.md)
 - [Optional local report template](user-edition/en/report-template_en.md)
-- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - runs in your browser; entered answers are never sent to CMB (for offline use, save the page, download a release archive and open `START.html`, or open [`index.html`](user-edition/web/index.html) in the repository).
+- [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - runs in your browser; entered answers are never sent to CMB (for full offline use with guides, download a release archive and open `START.html`, or open [`index.html`](user-edition/web/index.html) in the repository).
 - [Optional check with an AI assistant via MCP](user-edition/en/mcp-agent_en.md)
 - [Evaluation methodology](methodology/en/evaluation-methodology.md)
 - [Error taxonomy](methodology/en/error-taxonomy.md)

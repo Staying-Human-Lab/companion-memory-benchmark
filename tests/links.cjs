@@ -17,7 +17,7 @@ scan('.');
 let count = 0;
 const errors = [];
 for (const file of files) {
-  if (!file.endsWith('.md') && file !== 'user-edition/web/index.html') continue;
+  if (!file.endsWith('.md') && file !== 'user-edition/web/index.html' && file !== 'START.html') continue;
   const source = read(file);
   const pattern = file.endsWith('.md') ? /\]\(([^)\n]+)\)/g : /href="([^"]+)"/g;
   for (const [,url] of source.matchAll(pattern)) {
@@ -27,6 +27,7 @@ for (const file of files) {
     count++;
     if (!files.has(target)) { errors.push(file + ' -> ' + url); continue; }
     if (!anchor) continue;
+    if (target === 'user-edition/web/index.html' && (anchor === 'en' || anchor === 'ru')) continue;
     const text = read(target);
     const lines = /^L(\d+)(?:-L(\d+))?$/.exec(anchor);
     if (lines) {
@@ -42,8 +43,8 @@ for (const file of files) {
   }
 }
 assert.deepEqual(errors, []);
-for (const file of ['README.md','README.ru.md','ROADMAP.md','ROADMAP.ru.md','user-edition/README.md','user-edition/README.ru.md','user-edition/web/index.html']) {
-  assert.ok(read(file).includes('v0.1.0-pre.7'), file);
+for (const file of ['README.md','README.ru.md','ROADMAP.md','ROADMAP.ru.md','user-edition/README.md','user-edition/README.ru.md','user-edition/web/index.html','START.html']) {
+  assert.ok(read(file).includes('0.1.0-pre.8'), file);
 }
 for (const lang of ['en','ru']) {
   const example = read('user-edition/' + lang + '/example-report_' + lang + '.md');

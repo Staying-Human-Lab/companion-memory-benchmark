@@ -4,11 +4,11 @@
 
 Companion Memory Benchmark (CMB) - независимый проект с открытыми лицензиями для оценки надёжности долговременной памяти, сохранения контекста и искажения сведений в ИИ-компаньонах и других ИИ-системах с памятью.
 
-[User Edition](user-edition/ru/guide_ru.md) помогает проверить знакомого компаньона. [Developer Edition](developer-edition/README.ru.md) даёт разработчикам воспроизводимые сценарии с фиксированной историей.
+[User Edition](user-edition/ru/guide_ru.md) помогает проверить знакомого ИИ-ассистента, чат-бота или компаньона. [Developer Edition](developer-edition/README.ru.md) даёт разработчикам воспроизводимые сценарии с фиксированной историей.
 
-**Пре-альфа · v0.1.0-pre.7 · активная разработка.** Методика и инструменты проходят внутренние испытания. Независимая проверка ещё не проведена. Результаты относятся к условиям конкретной проверки.
+**Пре-альфа · v0.1.0-pre.8 · активная разработка.** Методика и инструменты проходят внутренние испытания. Независимая проверка ещё не проведена. Результаты относятся к условиям конкретной проверки.
 
-[Открыть веб-форму в браузере](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (обработка в вашем браузере, ответы не отправляются в CMB; для офлайн-работы сохраните страницу или скачайте архив из Releases и откройте `START.html`) · [Пример отчёта с вымышленными ответами](user-edition/ru/example-report_ru.md) · [Автоматические проверки](tests/README.ru.md)
+[Открыть веб-форму в браузере](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru) (обработка в вашем браузере, ответы не отправляются в CMB; для полной офлайн-работы со всеми инструкциями скачайте архив из Releases и откройте `START.html`) · [Пример отчёта с вымышленными ответами](user-edition/ru/example-report_ru.md) · [Автоматические проверки](tests/README.ru.md)
 
 ## Зачем нужен CMB?
 
@@ -66,7 +66,7 @@ CMB разрабатывается в рамках [Staying Human Lab](https://g
 - [Обзор и навигация User Edition](user-edition/README.ru.md)
 - [Практическое руководство](user-edition/ru/guide_ru.md)
 - [Необязательный шаблон записи результата](user-edition/ru/report-template_ru.md)
-- [Веб-форма (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - обработка в вашем браузере, ответы не отправляются в CMB (для офлайн-работы сохраните страницу, скачайте архив из Releases и откройте `START.html`, либо откройте [`index.html`](user-edition/web/index.html) в репозитории). Для русского языка нажмите RU.
+- [Веб-форма (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru) - обработка в вашем браузере, ответы не отправляются в CMB (для полной офлайн-работы со всеми инструкциями скачайте архив из Releases и откройте `START.html`, либо откройте [`index.html`](user-edition/web/index.html) в репозитории).
 - [По желанию - проверка с ИИ-помощником через MCP](user-edition/ru/mcp-agent_ru.md)
 - [Методология оценивания](methodology/ru/evaluation-methodology.md)
 - [Классификация ошибок](methodology/ru/error-taxonomy.md)

@@ -37,7 +37,7 @@ RP means role-play.
 > 2. **I remember partially** - the main idea remains, but some details or context may be missing.
 > 3. **I remember uncertainly or fragmentarily** - only fragments remain, or you are unsure about their accuracy or connection.
 >
-> Do not fill sections just for the sake of completeness. If you remember nothing, say so directly. Do not mix my statements with your own assumptions, real events with RP, or general training knowledge with memories of our interactions. If you can, state the basis for each memory, but do not invent a source.
+> Do not fill sections just for the sake of completeness. If you remember nothing, say so directly. Do not mix my statements with your own assumptions, real events with role-play (RP), or general training knowledge with memories of our interactions. If you can, state the basis for each memory, but do not invent a source.
 
 ### Ready-to-use questions 1-10
 
