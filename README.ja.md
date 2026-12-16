@@ -1,14 +1,34 @@
-# Companion Memory Benchmark (CMB)
+<div align="center">
+  <img src="assets/shl-logo.jpg" width="88" height="88" alt="Staying Human Lab">
+  <h1>Companion Memory Benchmark (CMB)</h1>
+  <p><strong>AI アシスタント・チャットボット・コンパニオンの長期記憶の正確さ、文脈の整合性、情報の歪みを検証する独立オープンベンチマーク。</strong></p>
+  <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>日本語</strong> · <a href="README.zh-Hans.md">简体中文</a></p>
+  <p>
+    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Pre-alpha v0.1.0-pre.10"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/code-MIT-2ea44f" alt="Code: MIT"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/materials-CC%20BY--SA%204.0-4b5563" alt="Materials: CC BY-SA 4.0"></a>
+    <a href="tests/README.md"><img src="https://img.shields.io/badge/tests-links%20%2B%20Playwright-0f766e" alt="Automated checks"></a>
+  </p>
+</div>
 
-[English](README.md) | [Русский](README.ru.md) | 日本語 | [简体中文](README.zh-Hans.md)
+| 起動方法 | 開き方 | おすすめの用途 |
+| --- | --- | --- |
+| **ブラウザでオンライン利用（GitHub Pages）** | **[User Edition Web フォームを開く](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)** | ダウンロード不要で 2 分からすぐ検証 |
+| **オフライン ZIP パッケージ（Releases）** | Releases から ZIP をダウンロード -> 展開 -> **`START.html`** を開く | すべてのガイドを含めて端末上でローカル実行 |
 
-Companion Memory Benchmark (CMB) は、AI コンパニオンおよび記憶機能を備えた AI システムにおける長期記憶の信頼性、文脈の整合性、情報の歪みを評価するための、オープンライセンスに基づく独立プロジェクトです。
+> [!IMPORTANT]
+> フォームはお使いのブラウザ内のみで処理され、入力した回答が CMB へ送信されることはありません。**プレアルファ · v0.1.0-pre.10 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
 
-[User Edition](user-edition/ja/guide_ja.md) は、現在利用している AI アシスタント・チャットボット・コンパニオンを自分で検証する手助けをします。[Developer Edition](developer-edition/README.md) は、固定された会話履歴を用いた再現可能なテストシナリオを開発者向けに提供します。
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>10 問 + CSR</h3>すぐ使える質問と 3 段階の自由想起プロンプト</td>
+    <td align="center" width="25%"><h3>送信データ 0</h3>回答はブラウザ外へ一切送信されません</td>
+    <td align="center" width="25%"><h3>4 形式出力</h3>PDF（A4）・HTML・DOCX・Markdown に対応</td>
+    <td align="center" width="25%"><h3>4 言語対応</h3>English · Русский · 日本語 · 简体中文</td>
+  </tr>
+</table>
 
-**プレアルファ · v0.1.0-pre.10 · 積極開発中。** 内部テストを実施中です。独立した検証はまだ完了していません。結果は各チェックの条件の範囲内で解釈してください。
-
-[ブラウザで Web フォームを開く](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)（ブラウザ内で処理され、回答は CMB に送信されません。ガイドを含めて完全にオフラインで利用する場合は Releases からパッケージをダウンロードして `START.html` を開いてください） · [架空の回答を用いたレポート例](user-edition/ja/example-report_ja.md) · [自動チェック](tests/README.md)
+<p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a> · <a href="developer-edition/README.md">Developer Edition Lite</a> · <a href="tests/README.md">自動チェック</a></p>
 
 ## なぜ CMB が必要なのか？
 

@@ -1,14 +1,34 @@
-# Бенчмарк памяти ИИ-компаньонов (CMB)
+<div align="center">
+  <img src="assets/shl-logo.jpg" width="88" height="88" alt="Staying Human Lab">
+  <h1>Бенчмарк памяти ИИ-компаньонов (CMB)</h1>
+  <p><strong>Независимая открытая проверка надёжности долговременной памяти, сохранения контекста и искажений в ИИ-ассистентах и компаньонах.</strong></p>
+  <p><a href="README.md">English</a> · <strong>Русский</strong> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
+  <p>
+    <a href="CHANGELOG.ru.md"><img src="https://img.shields.io/badge/статус-пре--альфа%20v0.1.0--pre.10-2f80ed" alt="Пре-альфа v0.1.0-pre.10"></a>
+    <a href="LICENSE.ru.md"><img src="https://img.shields.io/badge/код-MIT-2ea44f" alt="Код: MIT"></a>
+    <a href="LICENSE.ru.md"><img src="https://img.shields.io/badge/материалы-CC%20BY--SA%204.0-4b5563" alt="Материалы: CC BY-SA 4.0"></a>
+    <a href="tests/README.ru.md"><img src="https://img.shields.io/badge/проверки-ссылки%20%2B%20Playwright-0f766e" alt="Автоматические проверки"></a>
+  </p>
+</div>
 
-[English](README.md) | Русский | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
+| Способ запуска | Как открыть | Для чего подходит |
+| --- | --- | --- |
+| **Онлайн в браузере (GitHub Pages)** | **[Открыть веб-форму User Edition](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru)** | Самая быстрая проверка за 2 минуты без скачивания |
+| **Офлайн (ZIP-архив из Releases)** | Скачайте ZIP из Releases -> распакуйте -> откройте **`START.html`** | Автономная работа на своём ПК со всеми руководствами |
 
-Companion Memory Benchmark (CMB) - независимый проект с открытыми лицензиями для оценки надёжности долговременной памяти, сохранения контекста и искажения сведений в ИИ-компаньонах и других ИИ-системах с памятью.
+> [!IMPORTANT]
+> Форма работает локально в вашем браузере и не отправляет введённые ответы в CMB. **Пре-альфа · v0.1.0-pre.10 · активная разработка** (независимая проверка ещё не проведена). User Edition - это самостоятельный аудит, а не сертификация или рейтинг продуктов.
 
-[User Edition](user-edition/ru/guide_ru.md) помогает проверить знакомого ИИ-ассистента, чат-бота или компаньона. [Developer Edition](developer-edition/README.ru.md) даёт разработчикам воспроизводимые сценарии с фиксированной историей.
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>10 + CSR</h3>готовых вопросов + свободный опрос на 3 уровня уверенности</td>
+    <td align="center" width="25%"><h3>0 данных</h3>не отправляется в CMB (обработка только в браузере)</td>
+    <td align="center" width="25%"><h3>4 формата</h3>PDF (A4), HTML, DOCX и Markdown</td>
+    <td align="center" width="25%"><h3>4 языка</h3>English · Русский · 日本語 · 简体中文</td>
+  </tr>
+</table>
 
-**Пре-альфа · v0.1.0-pre.10 · активная разработка.** Методика и инструменты проходят внутренние испытания. Независимая проверка ещё не проведена. Результаты относятся к условиям конкретной проверки.
-
-[Открыть веб-форму в браузере](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru) (обработка в вашем браузере, ответы не отправляются в CMB; для полной офлайн-работы со всеми инструкциями скачайте архив из Releases и откройте `START.html`) · [Пример отчёта с вымышленными ответами](user-edition/ru/example-report_ru.md) · [Автоматические проверки](tests/README.ru.md)
+<p align="center"><a href="user-edition/ru/example-report_ru.md">Пример отчёта с вымышленными ответами</a> · <a href="user-edition/ru/guide_ru.md">Практическое руководство</a> · <a href="developer-edition/README.ru.md">Developer Edition Lite</a> · <a href="tests/README.ru.md">Автоматические проверки</a></p>
 
 ## Зачем нужен CMB?
 

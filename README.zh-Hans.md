@@ -1,14 +1,34 @@
-# Companion Memory Benchmark (CMB)
+<div align="center">
+  <img src="assets/shl-logo.jpg" width="88" height="88" alt="Staying Human Lab">
+  <h1>Companion Memory Benchmark (CMB)</h1>
+  <p><strong>一个用于评估 AI 助手、聊天机器人与 AI 伴侣长期记忆准确性、上下文完整性和信息失真的独立开放基准。</strong></p>
+  <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <strong>简体中文</strong></p>
+  <p>
+    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Pre-alpha v0.1.0-pre.10"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/code-MIT-2ea44f" alt="Code: MIT"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/materials-CC%20BY--SA%204.0-4b5563" alt="Materials: CC BY-SA 4.0"></a>
+    <a href="tests/README.md"><img src="https://img.shields.io/badge/tests-links%20%2B%20Playwright-0f766e" alt="Automated checks"></a>
+  </p>
+</div>
 
-[English](README.md) | [Русский](README.ru.md) | [日本語](README.ja.md) | 简体中文
+| 启动方式 | 打开方法 | 适用场景 |
+| --- | --- | --- |
+| **浏览器在线打开（GitHub Pages）** | **[打开 User Edition 网页表单](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)** | 无需下载，2 分钟即可开始自查 |
+| **离线 ZIP 压缩包（Releases）** | 从 Releases 下载 ZIP -> 解压 -> 打开 **`START.html`** | 携带完整指南在本地离线使用 |
 
-Companion Memory Benchmark (CMB) 是一个采用开放许可协议的独立项目，用于评估 AI 伴侣及其他具备记忆功能的 AI 系统在长期记忆可靠性、上下文完整性和信息失真方面的表现。
+> [!IMPORTANT]
+> 本表单仅在你的浏览器本地运行，绝不会将填写的回答发送给 CMB。**预览版 Pre-alpha · v0.1.0-pre.10 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
 
-[User Edition](user-edition/zh-Hans/guide_zh-Hans.md) 帮助用户自查自己日常使用的 AI 助手、聊天机器人或 AI 伴侣；[Developer Edition](developer-edition/README.md) 则为开发者提供基于固定对话历史的可复现测试场景。
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>10 题 + CSR</h3>现成核查问题 + 3 级确信度自由回忆</td>
+    <td align="center" width="25%"><h3>0 数据上传</h3>所有回答仅保存在本地浏览器</td>
+    <td align="center" width="25%"><h3>4 种导出</h3>支持 PDF (A4)、HTML、DOCX 与 Markdown</td>
+    <td align="center" width="25%"><h3>4 种语言</h3>English · Русский · 日本語 · 简体中文</td>
+  </tr>
+</table>
 
-**预览版 Pre-alpha · v0.1.0-pre.10 · 积极开发中。** 目前正在进行内部测试，独立验证尚待完成。请在每次核查的具体条件下解读结果。
-
-[在浏览器中打开网页表单](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)（在本地浏览器运行，回答不会发送给 CMB；如需包含全部指南的完整离线版，请从 Releases 下载压缩包并打开 `START.html`） · [虚构回答的报告示例](user-edition/zh-Hans/example-report_zh-Hans.md) · [自动化检查](tests/README.md)
+<p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a> · <a href="developer-edition/README.md">Developer Edition Lite</a> · <a href="tests/README.md">自动化检查</a></p>
 
 ## 为什么需要 CMB？
 

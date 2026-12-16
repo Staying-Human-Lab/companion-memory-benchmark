@@ -1,15 +1,36 @@
-# Companion Memory Benchmark (CMB)
-
 <a id="english"></a>
-English | [Русский](README.ru.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
 
-Companion Memory Benchmark (CMB) is an independent, openly licensed project for evaluating long-term memory reliability, contextual integrity and information distortion in AI companions and other memory-enabled AI systems.
+<div align="center">
+  <img src="assets/shl-logo.jpg" width="88" height="88" alt="Staying Human Lab">
+  <h1>Companion Memory Benchmark (CMB)</h1>
+  <p><strong>An independent, open benchmark for long-term memory accuracy, context integrity, and distortion in AI assistants and companions.</strong></p>
+  <p><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
+  <p>
+    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Pre-alpha v0.1.0-pre.10"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/code-MIT-2ea44f" alt="Code: MIT"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/materials-CC%20BY--SA%204.0-4b5563" alt="Materials: CC BY-SA 4.0"></a>
+    <a href="tests/README.md"><img src="https://img.shields.io/badge/tests-links%20%2B%20Playwright-0f766e" alt="Automated checks"></a>
+  </p>
+</div>
 
-[User Edition](user-edition/en/guide_en.md) helps people check an AI assistant, chatbot, or companion they already use. [Developer Edition](developer-edition/README.md) gives developers reproducible scenarios with fixed conversation histories.
+| Launch option | How to open | Best for |
+| --- | --- | --- |
+| **Online in browser (GitHub Pages)** | **[Open User Edition web form](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/)** | Fastest 2-minute check with zero downloads |
+| **Offline ZIP package (Releases)** | Download ZIP from Releases -> extract -> open **`START.html`** | Running locally on your device with all guides |
 
-**Pre-alpha · v0.1.0-pre.10 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
+> [!IMPORTANT]
+> The web form runs locally in your browser and never sends entered answers to CMB. **Pre-alpha · v0.1.0-pre.10 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
 
-[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use with all guides, download a package from Releases and open `START.html`) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>10 + CSR</h3>ready-to-use questions + 3-level free-recall prompt</td>
+    <td align="center" width="25%"><h3>0 data sent</h3>everything stays in your browser</td>
+    <td align="center" width="25%"><h3>4 formats</h3>PDF (A4), HTML, DOCX, and Markdown</td>
+    <td align="center" width="25%"><h3>4 languages</h3>English · Русский · 日本語 · 简体中文</td>
+  </tr>
+</table>
+
+<p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a> · <a href="developer-edition/README.md">Developer Edition Lite</a> · <a href="tests/README.md">Automated checks</a></p>
 
 ## Why CMB?
 
