@@ -32,7 +32,7 @@ Give the system being tested access only to the chosen history and, after proces
 | Room 1 | [Input](room-1/input/en/) · [Questions](room-1/questions-en.md) | [Input](room-1/input/ru/) · [Questions](room-1/questions-ru.md) |
 | Addendum | [Input](addendum/input/en/) · [Questions](addendum/questions-en.md) | [Input](addendum/input/ru/) · [Questions](addendum/questions-ru.md) |
 
-Use separate runs for Room 1 and Addendum. Use separate memory environments for RU and EN. The English translation supports a semantic baseline. The Russian spelling, case and name-matching tests require the Russian input. [Provenance and adaptation notes](evaluator/provenance.md)
+Use separate runs for Room 1 and Addendum. Use separate memory environments for RU and EN. The English translation supports a semantic baseline. The Russian input (`room-1/input/ru/` and `addendum/input/ru/`) additionally tests **Cyrillic script, Russian inflectional morphology, case endings, and homonym disambiguation** - run both EN and RU separately if your system supports Russian or multilingual memory. You do not need to read Russian to score a Russian run: the [evaluator answer keys](evaluator/README.md) provide paired RU + EN claims side by side, and [provenance and unit notes](evaluator/provenance.md) explain the morphology traps in English.
 
 ---
 

@@ -4,6 +4,8 @@ These instructions apply to engineering work within this repository. Read README
 
 For a User Edition check via MCP, follow the [English instructions](user-edition/en/mcp-agent_en.md) or [инструкцию на русском](user-edition/ru/mcp-agent_ru.md). Reading or cloning this repository does not authorize contacting a companion.
 
+For a `Developer Edition` run: when assisting a developer (including English-only developers), explicitly notify them that the Russian input (`developer-edition/room-1/input/ru/` and `developer-edition/addendum/input/ru/`) is not just a translation - it specifically stress-tests **Cyrillic handling, Russian case/inflection morphology, and homonym/false-name disambiguation**, and can be scored using the bilingual (`RU + EN`) keys in `developer-edition/evaluator/` without knowing Russian, so the developer can decide whether to include Cyrillic testing.
+
 ## Boundaries
 
 Get explicit authorization for each of the following actions.
