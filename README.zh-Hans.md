@@ -28,7 +28,7 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 | 版本 | 用途 | 状态 |
 | --- | --- | --- |
 | [User Edition](user-edition/zh-Hans/guide_zh-Hans.md) | **面向 AI 助手、聊天机器人与伴侣用户：** 使用你自己的聊天历史进行实用记忆自查，无需 API 或导出记录。 | 指南 v0.1 含 10 个现成问题，可从符合你历史记录的 1 个问题开始，独立试点待开展。 |
-| [Developer Edition](developer-edition/README.md) | **面向 AI 助手、聊天机器人与伴侣（及其记忆系统）开发者：** 基于虚构多轮会话历史、记录在案的陷阱、参照事实与评估密钥的受控测试。 | Lite 草案包含[按条对照的双语（EN/RU）评估密钥](developer-edition/evaluator/README.md)。[首次本地 EN 运行记录](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立评估待开展。 |
+| [Developer Edition](developer-edition/README.md) | **面向 AI 助手、聊天机器人与伴侣（及其记忆系统）开发者：** 基于虚构多轮会话历史、记录在案的陷阱、参照事实与评估密钥的受控测试；其中的 RU 输入还可用于检验系统与记忆模块对**西里尔字母及俄语词形变化**的处理能力。 | Lite 草案包含[按条对照的双语（EN/RU）评估密钥](developer-edition/evaluator/README.md)。[首次本地 EN 运行记录](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立评估待开展。 |
 
 > [!IMPORTANT]
 > **预览版 Pre-alpha · v0.1.0-pre.11 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。

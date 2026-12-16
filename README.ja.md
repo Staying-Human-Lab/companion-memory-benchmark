@@ -28,7 +28,7 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 | エディション | 目的 | 状況 |
 | --- | --- | --- |
 | [User Edition](user-edition/ja/guide_ja.md) | **AI アシスタント・チャットボット・コンパニオンの利用者向け：** ご自身の会話履歴を使った実践的セルフチェック。API や履歴エクスポートは必須ではありません。 | すぐ使える 10 問を収録したガイド v0.1。手元の会話履歴に合う 1 問から始められます。独立パイロットはこれからです。 |
-| [Developer Edition](developer-edition/README.md) | **AI アシスタント・チャットボット・コンパニオン（および記憶システム）の開発者向け：** 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
+| [Developer Edition](developer-edition/README.md) | **AI アシスタント・チャットボット・コンパニオン（および記憶システム）の開発者向け：** 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。RU 入力により**キリル文字およびロシア語形態論への対応力**も検証できます。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
 
 > [!IMPORTANT]
 > **プレアルファ · v0.1.0-pre.11 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。

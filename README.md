@@ -30,7 +30,7 @@ CMB grew out of independent practical research into the memory of commercial AI 
 | Edition | Purpose | Status |
 | --- | --- | --- |
 | [User Edition](user-edition/en/guide_en.md) | **For users of AI assistants, chatbots, and companions:** a practical self-audit using your own conversation history. No API or export required. | Guide v0.1 with 10 ready-to-use questions. Start with one that fits your conversation history. Independent pilot pending |
-| [Developer Edition](developer-edition/README.md) | **For developers of AI assistants, chatbots, and companions (and their memory systems):** controlled tests using fictional multi-session histories, documented traps, reference facts and evaluation keys. | Lite draft with [bilingual, per-claim evaluator keys](developer-edition/evaluator/README.md). [First local EN run](developer-edition/evaluator/room-1-pilot-2026-12-07.md). Independent evaluation pending |
+| [Developer Edition](developer-edition/README.md) | **For developers of AI assistants, chatbots, and companions (and their memory systems):** controlled tests using fictional multi-session histories, documented traps, reference facts and evaluation keys; also tests readiness for **Cyrillic script and Russian morphology** on the RU input. | Lite draft with [bilingual, per-claim evaluator keys](developer-edition/evaluator/README.md). [First local EN run](developer-edition/evaluator/room-1-pilot-2026-12-07.md). Independent evaluation pending |
 
 > [!IMPORTANT]
 > **Pre-alpha · v0.1.0-pre.11 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
