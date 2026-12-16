@@ -71,7 +71,7 @@ The Lite draft adapts The Quiet Signal (a fictional multi-session test scenario)
 
 CMB does not evaluate the presence, absence, or likelihood of consciousness, awareness, personality, emotional appeal, loyalty, or the internal architecture of a model. An incorrect output alone does not establish which internal memory component failed.
 
-Russian and English are equally supported development targets. Language-specific traps will be marked explicitly rather than assumed to be interchangeable.
+The project is authored primarily in Russian, while Developer Edition test suites target Russian and English equally (language-specific traps are marked explicitly rather than assumed to be interchangeable). Documentation, User Edition and methodology are also available in English, Japanese and Simplified Chinese: as these are not the author's native languages, translations rely heavily on AI assistance, and native-speaker corrections via GitHub Issues are welcome.
 
 ## Error taxonomy
 
