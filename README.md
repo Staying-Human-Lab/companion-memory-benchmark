@@ -58,7 +58,7 @@ Initial User Edition materials are available: the Russian source guide v0.1 and 
 
 <p align="center"><a href="developer-edition/README.md">Full Developer Edition guide</a> · <a href="developer-edition/evaluator/room-1-pilot-2026-12-07.md">First local run notes (EN)</a></p>
 
-The Lite draft adapts The Quiet Signal (a fictional multi-session test scenario) for fixed-history testing; the larger Standard suite is planned for Closed Beta. Report fixed-history import, live conversation and internal diagnostics separately.
+The Lite draft adapts The Quiet Signal (a fictional multi-session test scenario) for fixed-history testing; the larger Standard suite is planned for the future. Report fixed-history import, live conversation and internal diagnostics separately.
 
 ## Evaluation principles
 
@@ -69,7 +69,7 @@ The Lite draft adapts The Quiet Signal (a fictional multi-session test scenario)
 - Allow justified uncertainty and do not require recall of information never supplied to the system.
 - Judge semantic accuracy rather than exact wording. Report distinct measures rather than relying on a single aggregate score.
 
-CMB is not a test of consciousness, personality, emotional appeal, loyalty or the internal architecture of a model. An incorrect output alone does not establish which internal memory component failed.
+CMB does not evaluate the presence, absence, or likelihood of consciousness, awareness, personality, emotional appeal, loyalty, or the internal architecture of a model. An incorrect output alone does not establish which internal memory component failed.
 
 Russian and English are equally supported development targets. Language-specific traps will be marked explicitly rather than assumed to be interchangeable.
 
@@ -79,7 +79,7 @@ The working error taxonomy is available in [English](methodology/en/error-taxono
 
 ## Privacy and independence
 
-User Edition results can be evaluated locally. Users do not need to submit their private conversations or personal information to CMB. Developer Edition Lite uses synthetic data. Original private research archives are excluded from this repository.
+User Edition results are evaluated locally. Data is never sent to CMB or Staying Human Lab. Developer Edition Lite uses synthetic data. Original private research archives are excluded from this repository.
 
 CMB is developed under [Staying Human Lab](https://github.com/Staying-Human-Lab), an independent research initiative focused on understanding AI while preserving human agency and critical thinking. The project is not affiliated with any tested AI assistant, chatbot, or companion provider.
 
@@ -114,7 +114,7 @@ You can support this work through the [Staying Human Lab support page](https://g
 
 Founder and project lead: **Nesertes** ([ORCID](https://orcid.org/0009-0003-7622-3286)).
 
-AI co-author (project-level attribution): **ChatGPT (OpenAI), GPT-6.2**. Contributions include research synthesis, methodological structuring, evaluation logic, drafting and editing, translation, synthetic test-material development, documentation architecture and repository consistency checks. This is a transparent credit for AI-assisted work, not a claim of legal or academic authorship. All methodological decisions, final editorial approval and publication responsibility remain with Nesertes.
+AI co-authors (project-level attribution): **ChatGPT (OpenAI) and the Gemini model family (Google)**. Contributions include research synthesis, methodological structuring, evaluation logic, drafting and editing, translation, synthetic test-material development, documentation architecture and repository consistency checks. This is a transparent credit for AI-assisted work, not a claim of legal or academic authorship. All methodological decisions, final editorial approval and publication responsibility remain with Nesertes.
 
 Code is licensed under MIT and original research materials under CC BY-SA 4.0. See [LICENSE.md](LICENSE.md) for branding terms.
 

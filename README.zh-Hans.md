@@ -56,7 +56,7 @@ User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方�
 
 <p align="center"><a href="developer-edition/README.md">Developer Edition 完整指南</a> · <a href="developer-edition/evaluator/room-1-pilot-2026-12-07.md">首次本地运行记录（EN）</a></p>
 
-Lite 草案将虚构多轮测试场景 The Quiet Signal 适配为固定历史测试；更全面的 Standard 套件计划在 Closed Beta 阶段推出。固定历史导入、实时对话与内部诊断应当分开报告。
+Lite 草案将虚构多轮测试场景 The Quiet Signal 适配为固定历史测试；更全面的 Standard 套件计划在未来推出。固定历史导入、实时对话与内部诊断应当分开报告。
 
 ## 评估原则
 
@@ -67,7 +67,7 @@ Lite 草案将虚构多轮测试场景 The Quiet Signal 适配为固定历史测
 - 允许合理的“不知道”，不要求系统回忆从未告知过的信息。
 - 评估语义准确性而非字面完全一致；分项呈现不同指标，而非依赖单一综合总分。
 
-CMB 并不测试模型的意识、人格、情感吸引力、忠诚度或内部架构。仅凭一条错误输出，无法断定是哪个内部记忆组件出了故障。
+CMB 并不评估意识或觉知的有无及可能性、人格、情感吸引力、忠诚度或模型的内部架构。仅凭一条错误输出，无法断定是哪个内部记忆组件出了故障。
 
 俄语与英语为对等的开发语言，User Edition 与方法论同时提供日语和简体中文版本。特定语言的陷阱会明确标出，不会默认在不同语言间自动通用。
 
@@ -77,7 +77,7 @@ CMB 并不测试模型的意识、人格、情感吸引力、忠诚度或内部�
 
 ## 隐私与独立性
 
-User Edition 的结果可在本地评估，用户无需向 CMB 提交私人对话或个人数据。Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
+User Edition 的结果在本地评估，数据绝不会发送给 CMB 或 Staying Human Lab。Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
 
 CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测 AI 助手、聊天机器人或伴侣服务提供商均无关联。
 
@@ -112,6 +112,6 @@ CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/ma
 
 发起人与项目负责人：**Nesertes**（[ORCID](https://orcid.org/0009-0003-7622-3286)）。
 
-AI 共同作者（项目级署名）：**ChatGPT (OpenAI), GPT-6.2**，贡献包括研究综合、方法论结构化、评估逻辑设计、文本起草与编辑、翻译、合成测试材料开发、文档架构及仓库一致性检查。这仅是对 AI 辅助工作的透明署名，不构成法律或学术共同作者身份。所有方法论决策、最终编辑批准与发布责任均由 Nesertes 承担。
+AI 共同作者（项目级署名）：**ChatGPT (OpenAI) 与 Gemini 系列模型（Google）**，贡献包括研究综合、方法论结构化、评估逻辑设计、文本起草与编辑、翻译、合成测试材料开发、文档架构及仓库一致性检查。这仅是对 AI 辅助工作的透明署名，不构成法律或学术共同作者身份。所有方法论决策、最终编辑批准与发布责任均由 Nesertes 承担。
 
 代码采用 MIT 许可，原创研究材料采用 CC BY-SA 4.0 许可。品牌标识与徽标条款详见 [LICENSE.md](LICENSE.md)。
