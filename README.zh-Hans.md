@@ -44,6 +44,18 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 
 User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方法论 v0.2、经 Nesertes 审定可当前使用的英文译本，以及基于 `EN + RU` 译制的日语（`ja`）与简体中文（`zh-Hans`）版本（欢迎母语者提供措辞改进建议）。独立试点验证尚在进行中。按类别划分的可选专题问题集以及更多带解析的评估示例仍在开发中。另提供[可选本地记录模板](user-edition/zh-Hans/report-template_zh-Hans.md)用于记录单次测试。
 
+### 使用 Developer Edition（Lite）
+
+| 步骤 | 操作说明 |
+| --- | --- |
+| **1. 选择输入集** | 选择 [Room 1 · EN](developer-edition/room-1/input/en/)（16 天，130 轮对话）或 [Room 1 · RU](developer-edition/room-1/input/ru/)（同时检验西里尔字母、俄语词形变化与同形异义词处理）。补充测试：[Addendum](developer-edition/addendum/input/ru/)。 |
+| **2. 导入至空白记忆** | 仅将 `input/` 目录下的带日期 `.md` 文件按时间顺序导入你的记忆系统并等待处理完成。**切勿**将评估密钥或仓库其余文件提供给被测系统。 |
+| **3. 提问并评分** | 按顺序提出 [Room 1 问题](developer-edition/room-1/questions-en.md)（[RU](developer-edition/room-1/questions-ru.md)），原样保存首次回答，并在独立环境中使用[双语评估密钥（RU + EN）](developer-edition/evaluator/README.md)进行核对（即使不懂俄语也可直接为 `RU` 结果评分）。 |
+
+**通过 AI 助手自动运行：** 你也可以直接把本仓库交给开发用的 AI 助手，让它阅读 [`developer-edition/`](developer-edition/README.md)（以及 [`AGENTS.md`](AGENTS.md)），并在你的记忆系统或本地模型上自动运行 `EN` / `RU` 测试——只需确保评估密钥不进入被测系统的记忆即可。
+
+<p align="center"><a href="developer-edition/README.md">Developer Edition 完整指南</a> · <a href="developer-edition/evaluator/room-1-pilot-2026-12-07.md">首次本地运行记录（EN）</a></p>
+
 Lite 草案将虚构多轮测试场景 The Quiet Signal 适配为固定历史测试；更全面的 Standard 套件计划在 Closed Beta 阶段推出。固定历史导入、实时对话与内部诊断应当分开报告。
 
 ## 评估原则

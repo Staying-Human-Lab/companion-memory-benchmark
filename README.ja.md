@@ -44,6 +44,18 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 
 User Edition の初期資料が公開されています：ロシア語原典のガイド v0.1 および評価方法論 v0.2、Nesertes によって承認された英語訳、ならびに `EN + RU` 原典から作成された日本語（`ja`）および簡体字中国語（`zh-Hans`）版（ネイティブ話者からの表現フィードバックを歓迎します）。独立したパイロット検証はまだ完了していません。カテゴリ別の追加テーマ別質問セットおよび解説付き評価例の拡充は現在開発中です。1 問分の回答を記録できる[任意のローカルレポートテンプレート](user-edition/ja/report-template_ja.md)も用意されています。
 
+### Developer Edition（Lite）の使い方
+
+| 手順 | 内容 |
+| --- | --- |
+| **1. 入力データを選ぶ** | [Room 1 · EN](developer-edition/room-1/input/en/)（16 日分、130 発話）または [Room 1 · RU](developer-edition/room-1/input/ru/)（キリル文字・ロシア語形態論・同音異義語の検証を含む）を選びます。追加シナリオ：[Addendum](developer-edition/addendum/input/ru/)。 |
+| **2. クリーンな記憶に取り込む** | `input/` フォルダ内の日付付き `.md` ファイル**のみ**を日付順に対象システムへ取り込み、記憶処理の完了を待ちます。評価キーやリポジトリ内の他ファイルはテスト対象システムに渡さないでください。 |
+| **3. 質問して評価する** | [Room 1 の質問](developer-edition/room-1/questions-en.md)（[RU](developer-edition/room-1/questions-ru.md)）を順に行い、最初の回答をそのまま保存して、別環境で[バイリンガル評価キー（RU + EN）](developer-edition/evaluator/README.md)と照合します（`RU` はロシア語が読めなくても採点できます）。 |
+
+**AI アシスタントによる自動実行：** 開発用の AI アシスタントにこのリポジトリを渡し、[`developer-edition/`](developer-edition/README.md)（および [`AGENTS.md`](AGENTS.md)）を参照させて、お使いの記憶システムやローカルモデル上で `EN` / `RU` テストを自動実行させることもできます。その際も評価キーはテスト対象システムの記憶から隔離してください。
+
+<p align="center"><a href="developer-edition/README.md">Developer Edition 詳細ガイド</a> · <a href="developer-edition/evaluator/room-1-pilot-2026-12-07.md">初のローカル実行記録（EN）</a></p>
+
 Lite ドラフトは固定履歴テスト向けに架空の複数セッションシナリオである The Quiet Signal を翻案したものです。より大規模な Standard スイートは Closed Beta 向けに計画されています。固定履歴のインポート、ライブ会話、内部診断は分けて報告する必要があります。
 
 ## 評価の原則

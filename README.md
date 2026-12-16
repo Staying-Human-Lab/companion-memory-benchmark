@@ -46,6 +46,18 @@ CMB grew out of independent practical research into the memory of commercial AI 
 
 Initial User Edition materials are available: the Russian source guide v0.1 and evaluation methodology v0.2, together with English translations reviewed with ChatGPT and approved for current use by Nesertes (native-speaker wording feedback is welcome). Independent pilot validation is pending. Optional topic-specific question sets by category and further worked examples remain in development. An [optional local report template](user-edition/en/report-template_en.md) is available for recording one answer.
 
+### Using Developer Edition (Lite)
+
+| Step | What to do |
+| --- | --- |
+| **1. Choose an input** | Pick [Room 1 · EN](developer-edition/room-1/input/en/) (16 days, 130 turns) or [Room 1 · RU](developer-edition/room-1/input/ru/) (also tests Cyrillic script, Russian morphology and homonyms). Optional: [Addendum](developer-edition/addendum/input/ru/). |
+| **2. Import into clean memory** | Load **only** the dated `.md` files from `input/` in date order into your memory system and let it finish processing. **Do not** give the tested system access to answer keys or the rest of the repository. |
+| **3. Ask questions and score** | Ask the [Room 1 questions](developer-edition/room-1/questions-en.md) ([RU](developer-edition/room-1/questions-ru.md)), save the first answers verbatim, and score in a separate environment using the [bilingual evaluator keys (RU + EN)](developer-edition/evaluator/README.md) - you can score `RU` without knowing Russian. |
+
+**AI-assisted runs:** You can point your coding AI assistant to this repository and ask it to read [`developer-edition/`](developer-edition/README.md) (and [`AGENTS.md`](AGENTS.md)) and run the `EN` / `RU` tests automatically against your memory system or local model - just keep evaluator keys out of the tested system's memory.
+
+<p align="center"><a href="developer-edition/README.md">Full Developer Edition guide</a> · <a href="developer-edition/evaluator/room-1-pilot-2026-12-07.md">First local run notes (EN)</a></p>
+
 The Lite draft adapts The Quiet Signal (a fictional multi-session test scenario) for fixed-history testing; the larger Standard suite is planned for Closed Beta. Report fixed-history import, live conversation and internal diagnostics separately.
 
 ## Evaluation principles
