@@ -55,11 +55,11 @@ CMB は意識、人格、感情的魅力、忠誠心、またはモデルの内�
 
 User Edition の結果はローカルで評価できます。プライベートな会話や個人情報を CMB に提出する必要はありません。Developer Edition Lite は合成データを使用しており、元のプライベートな研究アーカイブはこのリポジトリから除外されています。
 
-CMB は、人間の主体性と批判的思考を保ちながら AI を理解することを目指す独立研究イニシアチブ [Staying Human Lab](https://github.com/Staying-Human-Lab) のもとで開発されています。本プロジェクトはテスト対象となるコンパニオン提供元のいずれとも提携していません。
+CMB は、人間の主体性と批判的思考を保ちながら AI を理解することを目指す独立研究イニシアチブ [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.ja.md) のもとで開発されています。本プロジェクトはテスト対象となるコンパニオン提供元のいずれとも提携していません。
 
 ## 独立研究への支援
 
-この取り組みは [Staying Human Lab 支援ページ](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md) から支援できます。支援は任意であり、CMB の手法・結果・結論に影響することはありません。
+この取り組みは [Staying Human Lab 支援ページ](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.ja.md) から支援できます。支援は任意であり、CMB の手法・結果・結論に影響することはありません。
 
 ## User Edition の資料
 

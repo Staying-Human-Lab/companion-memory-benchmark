@@ -55,11 +55,11 @@ CMB 并不测试模型的意识、人格、情感吸引力、忠诚度或内部�
 
 User Edition 的结果可在本地评估，用户无需向 CMB 提交私人对话或个人数据。Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
 
-CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测伴侣服务提供商均无关联。
+CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测伴侣服务提供商均无关联。
 
 ## 支持独立研究
 
-你可以通过 [Staying Human Lab 支持页面](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md) 自愿支持这项工作。支持完全自愿，不会影响 CMB 的方法、结果或结论。
+你可以通过 [Staying Human Lab 支持页面](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.zh-Hans.md) 自愿支持这项工作。支持完全自愿，不会影响 CMB 的方法、结果或结论。
 
 ## User Edition 资料
 
