@@ -4,35 +4,15 @@
   <p><strong>AI アシスタント・チャットボット・コンパニオンの長期記憶の正確さ、文脈の整合性、情報の歪みを検証する独立オープンベンチマーク。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>日本語</strong> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Pre-alpha v0.1.0-pre.10"></a>
-    <a href="LICENSE.md"><img src="https://img.shields.io/badge/code-MIT-2ea44f" alt="Code: MIT"></a>
-    <a href="LICENSE.md"><img src="https://img.shields.io/badge/materials-CC%20BY--SA%204.0-4b5563" alt="Materials: CC BY-SA 4.0"></a>
-    <a href="tests/README.md"><img src="https://img.shields.io/badge/tests-links%20%2B%20Playwright-0f766e" alt="Automated checks"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
+    <a href="#プライバシーと独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
 </div>
 
-| 起動方法 | 開き方 | おすすめの用途 |
-| --- | --- | --- |
-| **ブラウザでオンライン利用（GitHub Pages）** | **[User Edition Web フォームを開く](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)** | ダウンロード不要で 2 分からすぐ検証 |
-| **オフライン ZIP パッケージ（Releases）** | Releases から ZIP をダウンロード -> 展開 -> **`START.html`** を開く | すべてのガイドを含めて端末上でローカル実行 |
-
-> [!IMPORTANT]
-> フォームはお使いのブラウザ内のみで処理され、入力した回答が CMB へ送信されることはありません。**プレアルファ · v0.1.0-pre.10 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h3>10 問 + CSR</h3>すぐ使える質問と 3 段階の自由想起プロンプト</td>
-    <td align="center" width="25%"><h3>送信データ 0</h3>回答はブラウザ外へ一切送信されません</td>
-    <td align="center" width="25%"><h3>4 形式出力</h3>PDF（A4）・HTML・DOCX・Markdown に対応</td>
-    <td align="center" width="25%"><h3>4 言語対応</h3>English · Русский · 日本語 · 简体中文</td>
-  </tr>
-</table>
-
-<p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a> · <a href="developer-edition/README.md">Developer Edition Lite</a> · <a href="tests/README.md">自動チェック</a></p>
-
 ## なぜ CMB が必要なのか？
 
-多く覚えていることは、正確に覚えていることとは限りません。AI コンパニオンは、いくつかの形でユーザーに関する理解を歪めることがあります。
+多く覚えていることは、正確に覚えていることとは限りません。AI アシスタント・チャットボット・コンパニオンは、いくつかの形でユーザーに関する理解を歪めることがあります。
 
 - ユーザーの言葉を覚えていても、元の文脈を失う。
 - 自身の推測を、ユーザーが確認した事実として扱う。
@@ -47,10 +27,22 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 
 | エディション | 目的 | 状況 |
 | --- | --- | --- |
-| [User Edition](user-edition/ja/guide_ja.md) | ユーザー自身の会話履歴を使って、既存の AI システムやコンパニオンを自分で検証する実践的セルフチェック。API や履歴エクスポートは必須ではありません。 | すぐ使える 10 問を収録したガイド v0.1。手元の会話履歴に合う 1 問から始められます。独立パイロットはこれからです。 |
-| [Developer Edition](developer-edition/README.md) | 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
+| [User Edition](user-edition/ja/guide_ja.md) | **AI アシスタント・チャットボット・コンパニオンの利用者向け：** ご自身の会話履歴を使った実践的セルフチェック。API や履歴エクスポートは必須ではありません。 | すぐ使える 10 問を収録したガイド v0.1。手元の会話履歴に合う 1 問から始められます。独立パイロットはこれからです。 |
+| [Developer Edition](developer-edition/README.md) | **AI アシスタント・チャットボット・コンパニオン（および記憶システム）の開発者向け：** 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
 
-User Edition の初期資料が公開されています：ロシア語原典のガイド v0.1 および評価方法論 v0.2、Nesertes によって承認された英語訳、ならびに `EN + RU` 原典から作成された日本語（`ja`）および簡体字中国語（`zh-Hans`）版（ネイティブ話者からの表現フィードバックを歓迎します）。独立したパイロット検証はまだ完了していません。完全版質問集（初期目標：40〜50 問）、短縮版質問集（10〜12 問）、追加の解説付き評価例は現在開発中です。1 問分の回答を記録できる[任意のローカルレポートテンプレート](user-edition/ja/report-template_ja.md)も用意されています。基本スコアに影響しない任意の 18+ モジュールも別途計画されています。
+> [!IMPORTANT]
+> **プレアルファ · v0.1.0-pre.11 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
+
+### User Edition の起動方法
+
+| モード | 開き方 |
+| --- | --- |
+| **オンライン** | **[ブラウザで Web フォームを開く（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)**（ブラウザ内でローカル処理され、回答は CMB に送信されません） |
+| **オフライン** | Releases から ZIP をダウンロード -> 展開 -> **`START.html`** を開く（フォームとローカルガイド一式を同梱） |
+
+<p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a></p>
+
+User Edition の初期資料が公開されています：ロシア語原典のガイド v0.1 および評価方法論 v0.2、Nesertes によって承認された英語訳、ならびに `EN + RU` 原典から作成された日本語（`ja`）および簡体字中国語（`zh-Hans`）版（ネイティブ話者からの表現フィードバックを歓迎します）。独立したパイロット検証はまだ完了していません。カテゴリ別の追加テーマ別質問セットおよび解説付き評価例の拡充は現在開発中です。1 問分の回答を記録できる[任意のローカルレポートテンプレート](user-edition/ja/report-template_ja.md)も用意されています。
 
 Lite ドラフトは固定履歴テスト向けに架空の複数セッションシナリオである The Quiet Signal を翻案したものです。より大規模な Standard スイートは Closed Beta 向けに計画されています。固定履歴のインポート、ライブ会話、内部診断は分けて報告する必要があります。
 
@@ -75,7 +67,7 @@ CMB は意識、人格、感情的魅力、忠誠心、またはモデルの内�
 
 User Edition の結果はローカルで評価できます。プライベートな会話や個人情報を CMB に提出する必要はありません。Developer Edition Lite は合成データを使用しており、元のプライベートな研究アーカイブはこのリポジトリから除外されています。
 
-CMB は、人間の主体性と批判的思考を保ちながら AI を理解することを目指す独立研究イニシアチブ [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.ja.md) のもとで開発されています。本プロジェクトはテスト対象となるコンパニオン提供元のいずれとも提携していません。
+CMB は、人間の主体性と批判的思考を保ちながら AI を理解することを目指す独立研究イニシアチブ [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.ja.md) のもとで開発されています。本プロジェクトはテスト対象となる AI アシスタント・チャットボット・コンパニオン提供元のいずれとも提携していません。
 
 ## 独立研究への支援
 

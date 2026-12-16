@@ -4,35 +4,15 @@
   <p><strong>一个用于评估 AI 助手、聊天机器人与 AI 伴侣长期记忆准确性、上下文完整性和信息失真的独立开放基准。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <strong>简体中文</strong></p>
   <p>
-    <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Pre-alpha v0.1.0-pre.10"></a>
-    <a href="LICENSE.md"><img src="https://img.shields.io/badge/code-MIT-2ea44f" alt="Code: MIT"></a>
-    <a href="LICENSE.md"><img src="https://img.shields.io/badge/materials-CC%20BY--SA%204.0-4b5563" alt="Materials: CC BY-SA 4.0"></a>
-    <a href="tests/README.md"><img src="https://img.shields.io/badge/tests-links%20%2B%20Playwright-0f766e" alt="Automated checks"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
+    <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
+    <a href="#隐私与独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
 </div>
 
-| 启动方式 | 打开方法 | 适用场景 |
-| --- | --- | --- |
-| **浏览器在线打开（GitHub Pages）** | **[打开 User Edition 网页表单](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)** | 无需下载，2 分钟即可开始自查 |
-| **离线 ZIP 压缩包（Releases）** | 从 Releases 下载 ZIP -> 解压 -> 打开 **`START.html`** | 携带完整指南在本地离线使用 |
-
-> [!IMPORTANT]
-> 本表单仅在你的浏览器本地运行，绝不会将填写的回答发送给 CMB。**预览版 Pre-alpha · v0.1.0-pre.10 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%"><h3>10 题 + CSR</h3>现成核查问题 + 3 级确信度自由回忆</td>
-    <td align="center" width="25%"><h3>0 数据上传</h3>所有回答仅保存在本地浏览器</td>
-    <td align="center" width="25%"><h3>4 种导出</h3>支持 PDF (A4)、HTML、DOCX 与 Markdown</td>
-    <td align="center" width="25%"><h3>4 种语言</h3>English · Русский · 日本語 · 简体中文</td>
-  </tr>
-</table>
-
-<p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a> · <a href="developer-edition/README.md">Developer Edition Lite</a> · <a href="tests/README.md">自动化检查</a></p>
-
 ## 为什么需要 CMB？
 
-记得多并不等于记得准。AI 伴侣或带记忆的 AI 系统可能会以多种方式扭曲对用户的理解：
+记得多并不等于记得准。AI 助手、聊天机器人或伴侣可能会以多种方式扭曲对用户的理解：
 
 - 记住了用户说过的话，却丢失了原来的语境；
 - 把自己的推断当成用户确认过的事实；
@@ -47,10 +27,22 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 
 | 版本 | 用途 | 状态 |
 | --- | --- | --- |
-| [User Edition](user-edition/zh-Hans/guide_zh-Hans.md) | 使用你自己的聊天历史，对现有 AI 助手、聊天机器人或伴侣进行实用记忆自查，无需 API 或导出记录。 | 指南 v0.1 含 10 个现成问题，可从符合你历史记录的 1 个问题开始，独立试点待开展。 |
-| [Developer Edition](developer-edition/README.md) | 基于虚构多轮会话历史、记录在案的陷阱、参照事实与评估密钥的受控测试。 | Lite 草案包含[按条对照的双语（EN/RU）评估密钥](developer-edition/evaluator/README.md)。[首次本地 EN 运行记录](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立评估待开展。 |
+| [User Edition](user-edition/zh-Hans/guide_zh-Hans.md) | **面向 AI 助手、聊天机器人与伴侣用户：** 使用你自己的聊天历史进行实用记忆自查，无需 API 或导出记录。 | 指南 v0.1 含 10 个现成问题，可从符合你历史记录的 1 个问题开始，独立试点待开展。 |
+| [Developer Edition](developer-edition/README.md) | **面向 AI 助手、聊天机器人与伴侣（及其记忆系统）开发者：** 基于虚构多轮会话历史、记录在案的陷阱、参照事实与评估密钥的受控测试。 | Lite 草案包含[按条对照的双语（EN/RU）评估密钥](developer-edition/evaluator/README.md)。[首次本地 EN 运行记录](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立评估待开展。 |
 
-User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方法论 v0.2、经 Nesertes 审定可当前使用的英文译本，以及基于 `EN + RU` 译制的日语（`ja`）与简体中文（`zh-Hans`）版本（欢迎母语者提供措辞改进建议）。独立试点验证尚在进行中。完整版问卷（初步目标 40-50 题）、精简版问卷（10-12 题）及更多带解析的示例仍在开发中。另提供[可选本地记录模板](user-edition/zh-Hans/report-template_zh-Hans.md)用于记录单次测试。单独的可选成人内容模块已在规划中，不会影响核心评估结果。
+> [!IMPORTANT]
+> **预览版 Pre-alpha · v0.1.0-pre.11 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
+
+### 启动 User Edition
+
+| 模式 | 打开方法 |
+| --- | --- |
+| **在线** | **[在浏览器中打开网页表单（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)**（仅在本地浏览器运行，回答不会发送给 CMB） |
+| **离线** | 从 Releases 下载 ZIP 压缩包 -> 解压 -> 打开 **`START.html`**（包含表单与全部本地指南） |
+
+<p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a></p>
+
+User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方法论 v0.2、经 Nesertes 审定可当前使用的英文译本，以及基于 `EN + RU` 译制的日语（`ja`）与简体中文（`zh-Hans`）版本（欢迎母语者提供措辞改进建议）。独立试点验证尚在进行中。按类别划分的可选专题问题集以及更多带解析的评估示例仍在开发中。另提供[可选本地记录模板](user-edition/zh-Hans/report-template_zh-Hans.md)用于记录单次测试。
 
 Lite 草案将虚构多轮测试场景 The Quiet Signal 适配为固定历史测试；更全面的 Standard 套件计划在 Closed Beta 阶段推出。固定历史导入、实时对话与内部诊断应当分开报告。
 
@@ -75,7 +67,7 @@ CMB 并不测试模型的意识、人格、情感吸引力、忠诚度或内部�
 
 User Edition 的结果可在本地评估，用户无需向 CMB 提交私人对话或个人数据。Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
 
-CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测伴侣服务提供商均无关联。
+CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测 AI 助手、聊天机器人或伴侣服务提供商均无关联。
 
 ## 支持独立研究
 

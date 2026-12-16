@@ -1,6 +1,6 @@
 # User Edition
 
-**Pre-alpha · v0.1.0-pre.10**
+**Pre-alpha · v0.1.0-pre.11**
 
 <a id="english"></a>
 English | [Русский](README.ru.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
@@ -23,11 +23,10 @@ It does not require an API, programming, a complete conversation export, or subm
 
 The following User Edition materials are not yet available:
 
-- Full questionnaire (initial target: 40-50 questions).
-- Short questionnaire (initial target: 10-12 questions).
+- Optional topic-specific question sets by category (expanding beyond the 10 core questions + CSR).
 - Additional worked examples based on independently reviewed checks.
 
-The guide already includes 10 questions. Start with one that fits your conversation history. The short and full questionnaires will be separate resources. The Russian source guide and methodology, as well as the English translations reviewed with ChatGPT, are approved for current use by Nesertes (native-speaker wording feedback is welcome); independent pilot validation has not yet been completed.
+The guide and web form already include 10 core questions, CSR, and a custom question card. Start with one that fits your conversation history. Optional topic-specific question sets will be added as separate modules. The Russian source guide and methodology, as well as the English translations reviewed with ChatGPT, are approved for current use by Nesertes (native-speaker wording feedback is welcome); independent pilot validation has not yet been completed.
 
 ---
 

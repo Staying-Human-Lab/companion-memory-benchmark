@@ -6,6 +6,12 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-17 (`v0.1.0-pre.11`)
+
+- Reorganized `README*` (`EN`, `RU`, `JA`, `ZH-Hans`) from problem overview -> two editions -> User Edition launch, added the SHL logo (`assets/shl-logo.jpg`) and streamlined badges (`status`, `licensing`, green `privacy: browser-only`), and standardized scope wording across all sections to AI assistants, chatbots, and companions.
+- Removed the planned `18+` / `adult` module label from `README*`, `user-edition/README*`, and `ROADMAP*` (replaced in `ROADMAP*` Stage 4 with non-explicit sensitive-context and boundary scenarios), and replaced the `40-50` / `10-12` questionnaire targets with optional topic-specific question sets by category.
+- Pointed JA and ZH-Hans org/support links to localized `Staying-Human-Lab/.github` pages.
+
 ### 2026-12-16 (`v0.1.0-pre.10`)
 
 - Updated `tests/form.cjs` rights-notice assertion to cover all 4 languages (`en`, `ru`, `ja`, `zh-Hans`) and bumped pre-release version to `v0.1.0-pre.10`.
