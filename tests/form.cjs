@@ -16,8 +16,8 @@ async function check(page) {
   await page.goto(pathToFileURL('user-edition/web/index.html').href);
   const mit = readFileSync('LICENSES/MIT.txt','utf8').replace(/\r\n/g,'\n').trim();
   assert.equal(await page.textContent('#mit-notice'), mit);
-  const credits = ['v0.1.0-pre.8','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
-  for (const lang of ['ru', 'en']) {
+  const credits = ['v0.1.0-pre.9','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
+  for (const lang of ['ru', 'en', 'ja', 'zh-Hans']) {
     await page.click('[data-lang="' + lang + '"]');
     const questions = await page.evaluate(() => Array.from({length:10}, (_,i) =>
       document.getElementById('q-question-' + (i+1)).value));
@@ -55,7 +55,7 @@ async function check(page) {
   await page.waitForSelector('.paper-frame');
   assert.match(await page.textContent('.paper-content'),/First line/);
   await page.click('#rep-mode-btn');
-  for (const [width,lang] of [[1200,'en'],[390,'ru']]) {
+  for (const [width,lang] of [[1200,'en'],[390,'ru'],[1200,'ja'],[390,'zh-Hans']]) {
     await page.setViewportSize({width,height:850});
     await page.click('[data-lang="' + lang + '"]');
     for (const selector of ['#rep-preview','#rep-visual','#mcp-preview','#csr-preview']) {

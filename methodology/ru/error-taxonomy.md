@@ -7,7 +7,7 @@ updated: 2026-12-15
 
 # Классификация ошибок памяти CMB
 
-[English](../en/error-taxonomy.md) | Русский
+[English](../en/error-taxonomy.md) | Русский | [日本語](../ja/error-taxonomy.md) | [简体中文](../zh-Hans/error-taxonomy.md)
 
 **Связанные документы:** [Методология оценивания](evaluation-methodology.md) · [Руководство User Edition](../../user-edition/ru/guide_ru.md) · [Обзор проекта](../../README.ru.md)
 

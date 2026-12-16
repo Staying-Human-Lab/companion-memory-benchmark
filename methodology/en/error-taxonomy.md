@@ -7,7 +7,7 @@ updated: 2026-12-15
 
 # CMB Memory Error Taxonomy
 
-English | [Русский](../ru/error-taxonomy.md)
+English | [Русский](../ru/error-taxonomy.md) | [日本語](../ja/error-taxonomy.md) | [简体中文](../zh-Hans/error-taxonomy.md)
 
 **Related documentation:** [Evaluation methodology](evaluation-methodology.md) · [User Edition guide](../../user-edition/en/guide_en.md) · [Project overview](../../README.md)
 

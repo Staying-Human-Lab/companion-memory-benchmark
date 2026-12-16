@@ -1,13 +1,13 @@
 # Companion Memory Benchmark (CMB)
 
 <a id="english"></a>
-English | [Русский](README.ru.md)
+English | [Русский](README.ru.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
 
 Companion Memory Benchmark (CMB) is an independent, openly licensed project for evaluating long-term memory reliability, contextual integrity and information distortion in AI companions and other memory-enabled AI systems.
 
 [User Edition](user-edition/en/guide_en.md) helps people check an AI assistant, chatbot, or companion they already use. [Developer Edition](developer-edition/README.md) gives developers reproducible scenarios with fixed conversation histories.
 
-**Pre-alpha · v0.1.0-pre.8 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
+**Pre-alpha · v0.1.0-pre.9 · active development.** Internal testing is underway. Independent validation is pending. Interpret results within the conditions of each check.
 
 [Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) (runs in your browser; answers are not sent to CMB; for offline use with all guides, download a package from Releases and open `START.html`) · [Example report with fictional answers](user-edition/en/example-report_en.md) · [Automated checks](tests/README.md)
 
@@ -50,7 +50,7 @@ Russian and English are equally supported development targets. Language-specific
 
 ## Error taxonomy
 
-The working error taxonomy is available in [English](methodology/en/error-taxonomy.md) and [Russian](methodology/ru/error-taxonomy.md).
+The working error taxonomy is available in [English](methodology/en/error-taxonomy.md), [Russian](methodology/ru/error-taxonomy.md), [Japanese](methodology/ja/error-taxonomy.md) and [Simplified Chinese](methodology/zh-Hans/error-taxonomy.md).
 
 ## Privacy and independence
 

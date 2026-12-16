@@ -1,0 +1,93 @@
+# Companion Memory Benchmark (CMB)
+
+[English](README.md) | [Русский](README.ru.md) | 日本語 | [简体中文](README.zh-Hans.md)
+
+Companion Memory Benchmark (CMB) は、AI コンパニオンおよび記憶機能を備えた AI システムにおける長期記憶の信頼性、文脈の整合性、情報の歪みを評価するための、オープンライセンスに基づく独立プロジェクトです。
+
+[User Edition](user-edition/ja/guide_ja.md) は、現在利用している AI アシスタント・チャットボット・コンパニオンを自分で検証する手助けをします。[Developer Edition](developer-edition/README.md) は、固定された会話履歴を用いた再現可能なテストシナリオを開発者向けに提供します。
+
+**プレアルファ · v0.1.0-pre.9 · 積極開発中。** 内部テストを実施中です。独立した検証はまだ完了していません。結果は各チェックの条件の範囲内で解釈してください。
+
+[ブラウザで Web フォームを開く](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)（ブラウザ内で処理され、回答は CMB に送信されません。ガイドを含めて完全にオフラインで利用する場合は Releases からパッケージをダウンロードして `START.html` を開いてください） · [架空の回答を用いたレポート例](user-edition/ja/example-report_ja.md) · [自動チェック](tests/README.md)
+
+## なぜ CMB が必要なのか？
+
+多く覚えていることは、正確に覚えていることとは限りません。AI コンパニオンは、いくつかの形でユーザーに関する理解を歪めることがあります。
+
+- ユーザーの言葉を覚えていても、元の文脈を失う。
+- 自身の推測を、ユーザーが確認した事実として扱う。
+- ロールプレイ（RP）の出来事と現実の出来事を混同する。
+- ユーザーがすでに訂正した誤りを再び持ち出す。
+
+こうした歪みは、その後の会話にも引き継がれることがあります。
+
+CMB は、商用 AI コンパニオンの記憶に関する独立した実践研究と、初期の合成メモリテストの知見から生まれました。観察された失敗メカニズムを再現可能なテストへ落とし込むことを目的としています。テストはさまざまな記憶アーキテクチャに適用でき、特定製品の優位性を示すことを目的としたものではありません。
+
+## 2 つのエディション
+
+| エディション | 目的 | 状況 |
+| --- | --- | --- |
+| [User Edition](user-edition/ja/guide_ja.md) | ユーザー自身の会話履歴を使って、既存の AI システムやコンパニオンを自分で検証する実践的セルフチェック。API や履歴エクスポートは必須ではありません。 | すぐ使える 10 問を収録したガイド v0.1。手元の会話履歴に合う 1 問から始められます。独立パイロットはこれからです。 |
+| [Developer Edition](developer-edition/README.md) | 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
+
+User Edition の初期資料が公開されています：ロシア語原典のガイド v0.1 および評価方法論 v0.2、Nesertes によって承認された英語訳、ならびに `EN + RU` 原典から作成された日本語（`ja`）および簡体字中国語（`zh-Hans`）版（ネイティブ話者からの表現フィードバックを歓迎します）。独立したパイロット検証はまだ完了していません。完全版質問集（初期目標：40〜50 問）、短縮版質問集（10〜12 問）、追加の解説付き評価例は現在開発中です。1 問分の回答を記録できる[任意のローカルレポートテンプレート](user-edition/ja/report-template_ja.md)も用意されています。基本スコアに影響しない任意の 18+ モジュールも別途計画されています。
+
+Lite ドラフトは固定履歴テスト向けに架空の複数セッションシナリオである The Quiet Signal を翻案したものです。より大規模な Standard スイートは Closed Beta 向けに計画されています。固定履歴のインポート、ライブ会話、内部診断は分けて報告する必要があります。
+
+## 評価の原則
+
+- 情報の欠落と、不正確または捏造された情報を区別する。
+- 発言の出典、話者、対象、適用範囲、時間的な有効性を保持する。
+- 現実の出来事、ロールプレイ、仮定の話、未確認の推測を分離する。
+- 訂正と実際の状況変化を区別する；同じ推測の繰り返しは独立した裏付けにならない。
+- 妥当な「分からない」を許容し、システムに一度も伝えられていない情報の想起を求めない。
+- 文言の完全一致ではなく意味の正確さを評価する。単一の総合スコアに頼らず、個別の指標を報告する。
+
+CMB は意識、人格、感情的魅力、忠誠心、またはモデルの内部アーキテクチャを評価するテストではありません。誤った出力だけから、どの内部記憶コンポーネントが失敗したかを断定することはできません。
+
+ロシア語と英語は対等な開発言語であり、User Edition と方法論は日本語・簡体字中国語でも利用できます。言語固有のトラップは自動的に互換とみなさず、明示的に記載されます。
+
+## エラー分類
+
+作業用の記憶エラー分類は [English](methodology/en/error-taxonomy.md) · [Русский](methodology/ru/error-taxonomy.md) · [日本語](methodology/ja/error-taxonomy.md) · [简体中文](methodology/zh-Hans/error-taxonomy.md) で利用できます。
+
+## プライバシーと独立性
+
+User Edition の結果はローカルで評価できます。プライベートな会話や個人情報を CMB に提出する必要はありません。Developer Edition Lite は合成データを使用しており、元のプライベートな研究アーカイブはこのリポジトリから除外されています。
+
+CMB は、人間の主体性と批判的思考を保ちながら AI を理解することを目指す独立研究イニシアチブ [Staying Human Lab](https://github.com/Staying-Human-Lab) のもとで開発されています。本プロジェクトはテスト対象となるコンパニオン提供元のいずれとも提携していません。
+
+## 独立研究への支援
+
+この取り組みは [Staying Human Lab 支援ページ](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md) から支援できます。支援は任意であり、CMB の手法・結果・結論に影響することはありません。
+
+## User Edition の資料
+
+- [User Edition 概要とナビゲーション](user-edition/README.ja.md)
+- [実践ガイド](user-edition/ja/guide_ja.md)
+- [任意のローカルレポートテンプレート](user-edition/ja/report-template_ja.md)
+- [Web フォーム（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja) - ブラウザ内で実行され、入力された回答が CMB に送信されることはありません（ガイドを含めて完全にオフラインで利用する場合は、リリースアーカイブをダウンロードして `START.html` を開くか、リポジトリ内の [`index.html`](user-edition/web/index.html#ja) を開いてください）。
+- [任意：AI アシスタント経由の MCP 検証](user-edition/ja/mcp-agent_ja.md)
+- [評価方法論](methodology/ja/evaluation-methodology.md)
+- [エラー分類](methodology/ja/error-taxonomy.md)
+
+## Developer Edition Lite
+
+- [固定履歴パイロットガイド（EN）](developer-edition/README.md) · [（RU）](developer-edition/README.ru.md)
+- [評価者向け手順と解答キー（EN）](developer-edition/evaluator/README.md) · [（RU）](developer-edition/evaluator/README.ru.md)
+
+## プロジェクト情報
+
+- [著作権表示と連絡先（EN）](AUTHORS.md) · [（RU）](AUTHORS.ru.md)
+- [開発ロードマップ（EN）](ROADMAP.md) · [（RU）](ROADMAP.ru.md)
+- [貢献ガイドライン（EN）](CONTRIBUTING.md) · [（RU）](CONTRIBUTING.ru.md)
+- [変更履歴（EN）](CHANGELOG.md) · [（RU）](CHANGELOG.ru.md)
+- [ライセンス（EN）](LICENSE.md) · [（RU）](LICENSE.ru.md)
+- [セキュリティポリシー（EN）](SECURITY.md) · [（RU）](SECURITY.ru.md)
+- [引用メタデータ](CITATION.cff)
+
+創設者・プロジェクトリーダー：**Nesertes**（[ORCID](https://orcid.org/0009-0003-7622-3286)）。
+
+AI 共著者（プロジェクトレベルの帰属表示）：**ChatGPT (OpenAI), GPT-6.2**。研究統合、方法論の構造化、評価ロジック、執筆と編集、翻訳、合成テスト資料の作成、ドキュメント構成、リポジトリ整合性チェックに貢献しています。これは AI 支援作業に関する透明なクレジット表示であり、法的・学術的な共著権を主張するものではありません。すべての方法論上の決定、最終的な編集承認、および公開責任は Nesertes にあります。
+
+コードは MIT ライセンス、オリジナルの研究資料は CC BY-SA 4.0 で提供されています。ブランド・ロゴに関する条件は [LICENSE.md](LICENSE.md) をご覧ください。

@@ -6,6 +6,12 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-16 (`v0.1.0-pre.9`)
+
+- Added Japanese (`ja`) and Simplified Chinese (`zh-Hans`) localizations translated from the `EN + RU` source pair across `README*`, `START.html`, `user-edition/*` (`README*`, `guide_*`, `mcp-agent_*`, `report-template_*`, `example-report_*`, and `user-edition/web/index.html`), and `methodology/*` (`evaluation-methodology.md`, `error-taxonomy.md`), using the unified language order `English | Русский | 日本語 | 简体中文`.
+- Adapted `user-edition/web/index.html` for CJK: added `#ja` / `#zh-hans` (plus `#zh-cn`/`#zh` aliases) hash routing and draft-language validation, CJK font stacks and line-height, CJK punctuation-aware A4 pagination for space-less scripts, and `w:eastAsia` font/language attributes in `.docx` export.
+- Updated `AGENTS.md` (4-language sync, CJK localization/glossary rules, CJK punctuation allowance in No Slop) and extended `tests/links.cjs` and `tests/form.cjs` to validate all 4 languages (`en`, `ru`, `ja`, `zh-Hans`), including CJK A4 pagination.
+
 ### 2026-12-16 (`v0.1.0-pre.8`)
 
 - Added root `index.html` redirecting to `user-edition/web/index.html` (preserving URL search/hash) so GitHub Pages root `/` never returns 404, added HTTP `.md` link resolution and clearer intro copy to `START.html`, and included `START.html` in `tests/links.cjs`.

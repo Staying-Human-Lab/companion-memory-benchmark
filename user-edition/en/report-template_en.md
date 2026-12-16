@@ -9,7 +9,7 @@ updated: 2026-12-14
 
 # One-question memory check
 
-English | [Русский](../ru/report-template_ru.md)
+English | [Русский](../ru/report-template_ru.md) | [日本語](../ja/report-template_ja.md) | [简体中文](../zh-Hans/report-template_zh-Hans.md)
 
 Use this note if you want to keep a result for yourself. Fill in what you know. You can leave fields blank. There is no need to attach a conversation or share the note.
 

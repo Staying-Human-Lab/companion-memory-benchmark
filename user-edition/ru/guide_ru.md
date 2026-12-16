@@ -12,7 +12,7 @@ tags: [cmb, user-edition, user-guide, memory-audit]
 
 # CMB User Edition
 
-[English](../en/guide_en.md) | Русский
+[English](../en/guide_en.md) | Русский | [日本語](../ja/guide_ja.md) | [简体中文](../zh-Hans/guide_zh-Hans.md)
 
 ## Практическая проверка памяти ИИ-ассистента или компаньона
 

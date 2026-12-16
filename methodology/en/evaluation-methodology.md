@@ -12,7 +12,7 @@ tags: [cmb, methodology, evaluation, user-edition, developer-edition]
 
 # CMB - Evaluation Methodology for Assessing AI Companion Memory Accuracy
 
-English | [Русский](../ru/evaluation-methodology.md)
+English | [Русский](../ru/evaluation-methodology.md) | [日本語](../ja/evaluation-methodology.md) | [简体中文](../zh-Hans/evaluation-methodology.md)
 
 **Version:** 0.2  
 **Last updated:** 2026-12-15  

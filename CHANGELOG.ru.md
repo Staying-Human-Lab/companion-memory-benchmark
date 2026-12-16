@@ -6,6 +6,12 @@
 
 ## Предварительные сборки
 
+### 2026-12-16 (`v0.1.0-pre.9`)
+
+- Добавлены локализации на японский (`ja`) и упрощённый китайский (`zh-Hans`), переведённые с пары `EN + RU` для `README*`, `START.html`, `user-edition/*` (`README*`, `guide_*`, `mcp-agent_*`, `report-template_*`, `example-report_*` и `user-edition/web/index.html`) и `methodology/*` (`evaluation-methodology.md`, `error-taxonomy.md`), с единым порядком языков `English | Русский | 日本語 | 简体中文`.
+- Веб-форма `user-edition/web/index.html` адаптирована под CJK: добавлена маршрутизация `#ja` / `#zh-hans` (и алиасы `#zh-cn`/`#zh`), поддержка CJK в восстановлении черновиков, CJK-шрифты и межстрочный интервал, разбиение страниц A4 с учётом иероглифов и CJK-пунктуации без пробелов, а также `w:eastAsia` шрифты и языковые теги в экспорте `.docx`.
+- Обновлены правила `AGENTS.md` (синхронизация 4 языков, глоссарий и стиль CJK, сохранение CJK-пунктуации в No Slop) и расширены автотесты `tests/links.cjs` и `tests/form.cjs` на все 4 языка (`en`, `ru`, `ja`, `zh-Hans`), включая A4-пагинацию CJK.
+
 ### 2026-12-16 (`v0.1.0-pre.8`)
 
 - Добавили корневой `index.html` с перенаправлением на `user-edition/web/index.html` (с сохранением параметров и `#ru`/`#en`) для корректной работы корня GitHub Pages, добавили HTTP-преобразование `.md`-ссылок и вводное описание в `START.html` и включили `START.html` в `tests/links.cjs`.

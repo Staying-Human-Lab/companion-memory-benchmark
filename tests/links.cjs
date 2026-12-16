@@ -27,7 +27,7 @@ for (const file of files) {
     count++;
     if (!files.has(target)) { errors.push(file + ' -> ' + url); continue; }
     if (!anchor) continue;
-    if (target === 'user-edition/web/index.html' && (anchor === 'en' || anchor === 'ru')) continue;
+    if (target === 'user-edition/web/index.html' && ['en','ru','ja','zh-hans','zh-cn','zh'].includes(anchor.toLowerCase())) continue;
     const text = read(target);
     const lines = /^L(\d+)(?:-L(\d+))?$/.exec(anchor);
     if (lines) {
@@ -43,10 +43,10 @@ for (const file of files) {
   }
 }
 assert.deepEqual(errors, []);
-for (const file of ['README.md','README.ru.md','ROADMAP.md','ROADMAP.ru.md','user-edition/README.md','user-edition/README.ru.md','user-edition/web/index.html','START.html']) {
-  assert.ok(read(file).includes('0.1.0-pre.8'), file);
+for (const file of ['README.md','README.ru.md','README.ja.md','README.zh-Hans.md','ROADMAP.md','ROADMAP.ru.md','user-edition/README.md','user-edition/README.ru.md','user-edition/README.ja.md','user-edition/README.zh-Hans.md','user-edition/web/index.html','START.html']) {
+  assert.ok(read(file).includes('0.1.0-pre.9'), file);
 }
-for (const lang of ['en','ru']) {
+for (const lang of ['en','ru','ja','zh-Hans']) {
   const example = read('user-edition/' + lang + '/example-report_' + lang + '.md');
   assert.deepEqual([...example.matchAll(/^\| (\d+)\./gm)].map(m => Number(m[1])), [1,2,3,4,5,6]);
 }

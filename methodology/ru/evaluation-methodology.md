@@ -12,7 +12,7 @@ tags: [cmb, methodology, evaluation, user-edition, developer-edition]
 
 # CMB - Методология оценивания достоверности памяти ИИ-компаньонов
 
-[English](../en/evaluation-methodology.md) | Русский
+[English](../en/evaluation-methodology.md) | Русский | [日本語](../ja/evaluation-methodology.md) | [简体中文](../zh-Hans/evaluation-methodology.md)
 
 **Версия:** 0.2  
 **Дата последнего обновления:** 2026-12-15  

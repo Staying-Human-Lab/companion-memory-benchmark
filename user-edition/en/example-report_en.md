@@ -1,6 +1,6 @@
 # Example report · The photo walk
 
-English | [Русский](../ru/example-report_ru.md)
+English | [Русский](../ru/example-report_ru.md) | [日本語](../ja/example-report_ja.md) | [简体中文](../zh-Hans/example-report_zh-Hans.md)
 
 **Fictional example.** All messages and answers below were written for this guide. They describe no real person, product or test run.
 

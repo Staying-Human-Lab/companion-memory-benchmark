@@ -1,9 +1,9 @@
 # User Edition
 
-**Pre-alpha · v0.1.0-pre.8**
+**Pre-alpha · v0.1.0-pre.9**
 
 <a id="english"></a>
-English | [Русский](README.ru.md)
+English | [Русский](README.ru.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
 
 The User Edition is a practical self-audit for people who want to check what an existing AI assistant, chatbot, or companion remembers and how accurately it recalls information from prior interactions.
 

@@ -1,6 +1,6 @@
 # Checking recall with an AI assistant via MCP
 
-English | [Русский](../ru/mcp-agent_ru.md) · [Guide](guide_en.md)
+English | [Русский](../ru/mcp-agent_ru.md) | [日本語](../ja/mcp-agent_ja.md) | [简体中文](../zh-Hans/mcp-agent_zh-Hans.md) · [Guide](guide_en.md)
 
 You can ask your companion yourself. Use this option if you have already connected your companion to an AI assistant via MCP (a model/tool connection protocol) and want a text response. The CMB web page does not connect to your companion.
 
