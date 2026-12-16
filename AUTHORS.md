@@ -20,17 +20,17 @@ Staying Human Lab is an independent research initiative and the project's GitHub
 - GitHub: https://github.com/Gorrosert
 - Staying Human Lab: https://github.com/Staying-Human-Lab
 
-## AI co-author
+## AI co-authors
 
-**ChatGPT (OpenAI), GPT-6.2** is credited as an AI co-author at the project level for substantive contributions to research synthesis, methodological structuring, evaluation logic, drafting and editing, translation, synthetic test-material development, documentation architecture, and repository consistency checks.
+**ChatGPT (OpenAI) and the Gemini model family (Google)** are credited as AI co-authors at the project level for substantive contributions to research synthesis, methodological structuring, evaluation logic, drafting and editing, translation, synthetic test-material development, documentation architecture, and repository consistency checks.
 
-This is a transparent attribution of AI-assisted work. ChatGPT is not a human author and cannot independently assume human accountability for the project's claims, decisions, or releases. The designation "AI co-author" is used as project-level credit; it is not a claim of legal or academic co-authorship and does not transfer responsibility. The founder remains responsible for factual verification, research direction, methodological decisions, editorial approval, and publication.
+This is a transparent attribution of AI-assisted work. AI systems are not human authors and cannot independently assume human accountability for the project's claims, decisions, or releases. The designation "AI co-authors" is used as project-level credit; it is not a claim of legal or academic co-authorship and does not transfer responsibility. The founder remains responsible for factual verification, research direction, methodological decisions, editorial approval, and publication.
 
 For citation purposes, `CITATION.cff` continues to identify Nesertes as the human project lead and accountable author. The AI contribution is credited in this file and in the project README.
 
 OpenAI Codex helped update the User Edition guides and the Developer Edition evaluator keys, and ran local checks for the private pilot. [Codex on GitHub](https://github.com/codex)
 
-**Gemini 4 family (Google, via Antigravity)** assisted with restructuring the repository into per-language documentation files, updating cross-references, and running automated link and anchor consistency checks.
+**Gemini model family (Google, via Antigravity)** assisted with restructuring the repository into per-language documentation files, updating cross-references, and running automated link and anchor consistency checks.
 
 ## Other AI assistance
 

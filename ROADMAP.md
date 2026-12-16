@@ -39,7 +39,7 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 
 An earlier standalone User Edition release may be considered after its pilot; this is not yet a release commitment.
 
-Later research: Extended (~5000 messages), Endurance (10000+), multilingual variants (starting with User Edition `ja` and `zh-CN` after EN/RU stabilization, while keeping `methodology/` and `developer-edition/` in `EN/RU` initially) and held-out or parameterized test sets to reduce contamination.
+Later research: Extended (~5000 messages), Endurance (10000+), multilingual variants (expanding `ja` and `zh-Hans` to `developer-edition/` after EN/RU stabilization) and held-out or parameterized test sets to reduce contamination.
 
 See [README.md](README.md) for project scope and [CHANGELOG.md](CHANGELOG.md) for completed changes.
 

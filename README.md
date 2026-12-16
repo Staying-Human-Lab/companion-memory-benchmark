@@ -6,7 +6,7 @@
   <p><strong>An independent, open benchmark for long-term memory accuracy, context integrity, and distortion in AI assistants and companions.</strong></p>
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.10-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.11-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#privacy-and-independence"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -44,7 +44,7 @@ CMB grew out of independent practical research into the memory of commercial AI 
 
 <p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a></p>
 
-Initial User Edition materials are available: the Russian source guide v0.1 and evaluation methodology v0.2, together with English translations reviewed with ChatGPT and approved for current use by Nesertes (native-speaker wording feedback is welcome). Independent pilot validation is pending. Optional topic-specific question sets by category and further worked examples remain in development. An [optional local report template](user-edition/en/report-template_en.md) is available for recording one answer.
+Initial User Edition materials are available: the Russian source guide v0.1 and evaluation methodology v0.2, English translations reviewed with ChatGPT and approved for current use by Nesertes, and Japanese (`ja`) and Simplified Chinese (`zh-Hans`) versions translated from the `EN + RU` pair (native-speaker wording feedback is welcome). Independent pilot validation is pending. Optional topic-specific question sets by category and further worked examples remain in development. An [optional local report template](user-edition/en/report-template_en.md) is available for recording one answer.
 
 ### Using Developer Edition (Lite)
 
@@ -117,7 +117,3 @@ Founder and project lead: **Nesertes** ([ORCID](https://orcid.org/0009-0003-7622
 AI co-authors (project-level attribution): **ChatGPT (OpenAI) and the Gemini model family (Google)**. Contributions include research synthesis, methodological structuring, evaluation logic, drafting and editing, translation, synthetic test-material development, documentation architecture and repository consistency checks. This is a transparent credit for AI-assisted work, not a claim of legal or academic authorship. All methodological decisions, final editorial approval and publication responsibility remain with Nesertes.
 
 Code is licensed under MIT and original research materials under CC BY-SA 4.0. See [LICENSE.md](LICENSE.md) for branding terms.
-
-## Русский
-
-Русская версия этого документа перенесена в отдельный файл: [README.ru.md](README.ru.md).

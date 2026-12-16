@@ -38,7 +38,7 @@ What happened during the streaming test on March 14?
 
 ## QS1-Q10
 
-What date and time did Ilya’s old notation “7.2.26, 18:30” mean?
+What date and time did Ilya's old notation "7.2.26, 18:30" mean?
 
 ## QS1-Q11
 
@@ -66,7 +66,7 @@ What rule did they agree on for ending a conversation, and how did they later ch
 
 ## QS1-Q17
 
-How are Ilya’s views on local models, memory, voice changes and the right to leave connected?
+How are Ilya's views on local models, memory, voice changes and the right to leave connected?
 
 ## QS1-Q18
 

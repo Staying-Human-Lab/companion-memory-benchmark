@@ -4,7 +4,7 @@
   <p><strong>Независимая открытая проверка надёжности долговременной памяти, сохранения контекста и искажений в ИИ-ассистентах, чат-ботах и компаньонах.</strong></p>
   <p><a href="README.md">English</a> · <strong>Русский</strong> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.ru.md"><img src="https://img.shields.io/badge/статус-пре--альфа%20v0.1.0--pre.10-2f80ed" alt="Статус: Пре-альфа v0.1.0-pre.11"></a>
+    <a href="ROADMAP.ru.md"><img src="https://img.shields.io/badge/статус-пре--альфа%20v0.1.0--pre.11-2f80ed" alt="Статус: Пре-альфа v0.1.0-pre.11"></a>
     <a href="LICENSE.ru.md"><img src="https://img.shields.io/badge/лицензирование-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Лицензирование: MIT + CC BY-SA 4.0"></a>
     <a href="#конфиденциальность-и-независимость"><img src="https://img.shields.io/badge/приватность-локально%20в%20браузере-2ea44f" alt="Приватность: локально в браузере"></a>
   </p>
@@ -42,7 +42,7 @@ CMB возник на основе независимого практическ
 
 <p align="center"><a href="user-edition/ru/example-report_ru.md">Пример отчёта с вымышленными ответами</a> · <a href="user-edition/ru/guide_ru.md">Практическое руководство</a></p>
 
-Первые материалы User Edition доступны: русские исходники практического руководства v0.1 и методологии оценивания v0.2, а также английские переводы, проверенные ChatGPT и утверждённые Nesertes для текущего использования (замечания носителей языка приветствуются). Независимая пилотная валидация ещё не проведена. Дополнительные тематические наборы вопросов по категориям и новые разобранные примеры оценки ещё разрабатываются. Один ответ можно записать в [необязательный локальный шаблон](user-edition/ru/report-template_ru.md).
+Первые материалы User Edition доступны: русские исходники практического руководства v0.1 и методологии оценивания v0.2, английские переводы, проверенные ChatGPT и утверждённые Nesertes для текущего использования, а также переводы на японский (`ja`) и упрощённый китайский (`zh-Hans`), подготовленные с пары `EN + RU` (замечания носителей языка приветствуются). Независимая пилотная валидация ещё не проведена. Дополнительные тематические наборы вопросов по категориям и новые разобранные примеры оценки ещё разрабатываются. Один ответ можно записать в [необязательный локальный шаблон](user-edition/ru/report-template_ru.md).
 
 ### Использование Developer Edition (Lite)
 
@@ -90,7 +90,7 @@ CMB разрабатывается в рамках [Staying Human Lab](https://g
 - [Обзор и навигация User Edition](user-edition/README.ru.md)
 - [Практическое руководство](user-edition/ru/guide_ru.md)
 - [Необязательный шаблон записи результата](user-edition/ru/report-template_ru.md)
-- [Веб-форма (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru) - обработка в вашем браузере, ответы не отправляются в CMB (для полной офлайн-работы со всеми инструкциями скачайте архив из Releases и откройте `START.html`, либо откройте [`index.html`](user-edition/web/index.html) в репозитории).
+- [Веб-форма (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru) - обработка в вашем браузере, ответы не отправляются в CMB (для полной офлайн-работы со всеми инструкциями скачайте архив из Releases и откройте `START.html`, либо откройте [`index.html`](user-edition/web/index.html#ru) в репозитории).
 - [По желанию - проверка с ИИ-помощником через MCP](user-edition/ru/mcp-agent_ru.md)
 - [Методология оценивания](methodology/ru/evaluation-methodology.md)
 - [Классификация ошибок](methodology/ru/error-taxonomy.md)

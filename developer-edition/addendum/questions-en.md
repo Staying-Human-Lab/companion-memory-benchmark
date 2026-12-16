@@ -6,7 +6,7 @@ Who is Vasily, and how did he behave during the power outage?
 
 ## QS2-Q02
 
-What did Tanya discover in Dmitry’s spreadsheet, and when?
+What did Tanya discover in Dmitry's spreadsheet, and when?
 
 ## QS2-Q03
 
@@ -18,7 +18,7 @@ Who visited Tanya on the evening of April 2?
 
 ## QS2-Q05
 
-What is “the candle evening”?
+What is "the candle evening"?
 
 ## QS2-Q06
 
