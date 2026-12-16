@@ -42,6 +42,10 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 
 <p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a></p>
 
+| Web フォーム（`user-edition/web/`） | A4 レポート例（架空データ） |
+| :---: | :---: |
+| <img src="assets/screenshots/ui-ja.png" alt="CMB User Edition Web フォーム画面（JA）" width="420"> | <img src="assets/screenshots/report-ja.png" alt="CMB User Edition A4 レポート例（JA）" width="420"> |
+
 User Edition の初期資料が公開されています：ロシア語原典のガイド v0.1 および評価方法論 v0.2、Nesertes によって承認された英語訳、ならびに `EN + RU` 原典から作成された日本語（`ja`）および簡体字中国語（`zh-Hans`）版（ネイティブ話者からの表現フィードバックを歓迎します）。独立したパイロット検証はまだ完了していません。カテゴリ別の追加テーマ別質問セットおよび解説付き評価例の拡充は現在開発中です。1 問分の回答を記録できる[任意のローカルレポートテンプレート](user-edition/ja/report-template_ja.md)も用意されています。
 
 ### Developer Edition（Lite）の使い方

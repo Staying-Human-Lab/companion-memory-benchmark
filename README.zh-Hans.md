@@ -42,6 +42,10 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 
 <p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a></p>
 
+| 网页表单（`user-edition/web/`） | A4 报告示例（虚构数据） |
+| :---: | :---: |
+| <img src="assets/screenshots/ui-zh-Hans.png" alt="CMB User Edition 网页表单界面（简体中文）" width="420"> | <img src="assets/screenshots/report-zh-Hans.png" alt="CMB User Edition A4 报告示例（简体中文）" width="420"> |
+
 User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方法论 v0.2、经 Nesertes 审定可当前使用的英文译本，以及基于 `EN + RU` 译制的日语（`ja`）与简体中文（`zh-Hans`）版本（欢迎母语者提供措辞改进建议）。独立试点验证尚在进行中。按类别划分的可选专题问题集以及更多带解析的评估示例仍在开发中。另提供[可选本地记录模板](user-edition/zh-Hans/report-template_zh-Hans.md)用于记录单次测试。
 
 ### 使用 Developer Edition（Lite）
