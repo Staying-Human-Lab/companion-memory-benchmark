@@ -34,6 +34,8 @@ CMB grew out of independent practical research into the memory of commercial AI 
 
 > [!IMPORTANT]
 > **Pre-alpha · v0.1.0-pre.12 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
+>
+> The plan is to open the repository at Pre-alpha without a separate closed external pilot. Independent testing will follow opening.
 
 ### Running User Edition
 
@@ -51,6 +53,8 @@ CMB grew out of independent practical research into the memory of commercial AI 
 Initial User Edition materials are available: the Russian source guide v0.1 and evaluation methodology v0.2, English translations reviewed with ChatGPT and approved for current use by Nesertes, and Japanese (`ja`) and Simplified Chinese (`zh-Hans`) versions translated from the `EN + RU` pair (native-speaker wording feedback is welcome). Independent pilot validation is pending. Optional topic-specific question sets by category and further worked examples remain in development. An [optional local report template](user-edition/en/report-template_en.md) is available for recording one answer.
 
 ### Using Developer Edition (Lite)
+
+Think of Developer Edition as a repeatable exam for AI memory. Start each version with clean memory, give it the same history and ask the same questions. Compare the first answers to see which errors disappeared, persisted or appeared. You can do this manually today. [Automation is planned](ROADMAP.md#proposed-developer-edition-automation).
 
 | Step | What to do |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 English | [Русский](ROADMAP.ru.md)
 
-The sequence below is proposed; version numbers, numerical targets and release scope remain subject to founder approval and pilot results. No calendar commitments.
+The plan is to open the repository at Pre-alpha without a separate closed external pilot. Independent testing follows opening. The table describes acceptance criteria for individual deliverables. Opening requires the Public Pre-alpha checks and explicit founder approval. Future version numbers are tentative. No dates are set.
 
 ## Current status (2026-12-17)
 
@@ -18,7 +18,7 @@ The sequence below is proposed; version numbers, numerical targets and release s
 | 4. Sensitive-context and boundary scenarios | Optional non-explicit scenarios on personal boundaries, attribution, and real vs. fictional intent | Independent score; skipping does not affect core |
 | 5. Developer Edition Lite | [The Quiet Signal draft](developer-edition/README.md): 130 core turns per language, separate 42-turn Addendum, questions and bilingual keys with source turns for each claim. Initial scope target: 150–200 turns per language | Independent semantic review, technical validation, fixed-history pilot |
 | 6. Developer Edition Standard | About 1000 messages, 10-16 fictional days and 60-80 questions as initial targets; tools, schemas, stable turn IDs shared across languages, event salience & temporal reach scenarios, and optional multi-character isolation scenarios (implicit bleed, explicit transfer with source attribution, conditional channel checks) | Multi-stage traps, verified references, reproducible protocol |
-| 7. External testing and releases | Approved closed testing, feedback, versioned packages, public release and DOI if available | Founder approval, legal scope, independent review, privacy and release checks |
+| 7. External testing and releases | Open Pre-alpha, then independent testing, feedback, versioned releases and a DOI if available | Separate founder approval to open. Stable release requires independent validation |
 
 The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal materials and expanded F13 with a false-positive entity-recognition subtype. These are methodological extensions, not empirical findings on a specific commercial product or end-to-end companion-memory results.
 
@@ -31,15 +31,19 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 - **Pre-alpha · v0.1.0-pre.7:** Split companion/AI-system metadata into 6 fields (including check date, platform selector, app version, and memory reset date), broadened User Edition framing to AI assistants, chatbots, and companions, simplified partial-export guidance, and added Staying Human Lab and support links to the web form footer.
 - **Pre-alpha · v0.1.0-pre.8:** Added root `index.html` for GitHub Pages, `SECURITY.md` / `SECURITY.ru.md`, `CITATION.cff` metadata, `START.html` checks in `tests/links.cjs`, symmetric `noticeText` and per-card disclaimers, PII-redaction reminders, `#ru`/`#en` hash fixes, and clearer onboarding across `README*` and the web form.
 - **Pre-alpha · v0.1.0-pre.9 / v0.1.0-pre.10:** Added Japanese (`ja`) and Simplified Chinese (`zh-Hans`) localizations for `README*`, `START.html`, `user-edition/*`, and `methodology/*`, with CJK A4 pagination, `.docx` `w:eastAsia` fonts, `#ja`/`#zh-hans` routing, and 4-language CI regression checks.
-- **Local candidate · v0.1.0-pre.12:** Clarified screenshot permissions, privacy notices and the status of user reports in all four languages. Added DOCX checks for all four languages.
+- **Pre-alpha · v0.1.0-pre.12:** Clarified screenshot permissions, privacy notices and the status of user reports in all four languages. Added DOCX checks for all four languages.
+
 
 - **Pre-alpha · v0.1.0-pre.11:** Reorganized `README*` structure across all 4 languages with the SHL logo and browser-only privacy badge, unified wording around AI assistants, chatbots, and companions, replaced `40-50` questionnaire targets with optional topic-specific question sets, and removed `18+` / `adult` labels. Publication remains a separate founder decision.
-- **v0.1.0 Internal Alpha:** User Edition pilot and Developer Edition Lite validation; validation status explicit.
-- **v0.2.0 Closed Beta:** initial Developer Edition Standard work, complete controlled package, and approved independent testing.
-- **v0.3.0 Public Beta:** approved public materials, documentation and known limitations.
-- **v1.0.0 Stable:** validated methodology and stable formats with documented results.
 
-An earlier standalone User Edition release may be considered after its pilot; this is not yet a release commitment.
+### Opening and validation plan
+
+- **[Public Pre-alpha](https://github.com/Staying-Human-Lab/companion-memory-benchmark/milestone/1)** After technical checks, the founder reviews and approves scope, licenses, privacy checks for all reachable history and archives, methodology, language parity and internal test results. Opening does not establish validity.
+- **[Public Alpha](https://github.com/Staying-Human-Lab/companion-memory-benchmark/milestone/2) (v0.1.0)** Collect feedback, pilot User Edition independently, review translations, check mobile and DOCX output and independently reproduce Room 1.
+- **Public Beta (v0.2.0 - v0.3.0)** Stabilize the method, expand tests, begin Developer Edition Standard and document known limitations.
+- **Stable (v1.0.0)** Validate the method and reproducibility independently, stabilize formats and publish results.
+
+[Developer Edition Automation](https://github.com/Staying-Human-Lab/companion-memory-benchmark/milestone/3) is a parallel workstream and does not block opening.
 
 Later research: Extended (~5000 messages), Endurance (10000+), multilingual variants (expanding `ja` and `zh-Hans` to `developer-edition/` after EN/RU stabilization) and held-out or parameterized test sets to reduce contamination.
 
@@ -55,4 +59,14 @@ See [README.md](README.md) for project scope and [CHANGELOG.md](CHANGELOG.md) fo
 
 ## Proposed Developer Edition automation
 
-Start with a repeatable Lite run on the same history. Adapters for different memory systems should pass only the conversations and questions to the system under test. The evaluator keeps the keys separate. A machine-readable report should record the scenario version, settings, question IDs, answers and skipped items so developers can repeat the check after memory system changes. A planned local **Evidence Checker** utility will also help users and evaluators cross-check companion replies against local partial or chat-only exports without sending private archives to external services. These tools are not included in this build.
+The goal is a repeatable exam for AI memory systems. Lite can be run manually today. The following work is planned without a release date.
+
+1. Derive machine-readable scenarios from the original history, preserving order, dates, roles and IDs. Keep evaluation keys out of the inputs and preserve diagnostic traps.
+2. Run local tests through adapters in a fresh, isolated environment for each version. Record history processing, first answers, skips and retries.
+3. Check individual claims against references and source turns. Route ambiguous cases to a human and measure agreement between independent reviewers.
+4. Hold conditions constant except for the change under test. Compare fixed, persistent and new errors. Flag results that cannot be compared.
+5. Test the runner in CI with synthetic fixtures. Save the scenario revision, language, settings, question IDs and answers in a machine-readable report.
+
+To check whether improvements generalize, use previously unseen histories and question variants. Report results on familiar and unseen material separately.
+
+A planned local **Evidence Checker** utility will also help users and evaluators cross-check companion replies against local partial or chat-only exports without sending private archives to external services. These tools are not included in this build.

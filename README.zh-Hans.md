@@ -32,6 +32,8 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 
 > [!IMPORTANT]
 > **预览版 Pre-alpha · v0.1.0-pre.12 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
+>
+> 计划在 Pre-alpha 阶段公开仓库，不单独安排封闭式外部试测。独立验证将在公开后进行。
 
 ### 启动 User Edition
 
@@ -49,6 +51,8 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方法论 v0.2、经 Nesertes 审定可当前使用的英文译本，以及基于 `EN + RU` 译制的日语（`ja`）与简体中文（`zh-Hans`）版本（欢迎母语者提供措辞改进建议）。独立试点验证尚在进行中。按类别划分的可选专题问题集以及更多带解析的评估示例仍在开发中。另提供[可选本地记录模板](user-edition/zh-Hans/report-template_zh-Hans.md)用于记录单次测试。
 
 ### 使用 Developer Edition（Lite）
+
+可以把 Developer Edition 看作一场能重复进行的 AI 记忆考试。为每个版本准备空白的测试记忆，导入相同的对话历史，提出相同的问题。比较首次回答，看看哪些错误已经消失、哪些仍然存在、又出现了哪些新错误。目前可以手动测试。[自动化仍在规划中（英文）](ROADMAP.md#proposed-developer-edition-automation)。
 
 | 步骤 | 操作说明 |
 | --- | --- |
