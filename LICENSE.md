@@ -15,6 +15,10 @@ In the web form, HTML markup, CSS and JavaScript are licensed under MIT. Questio
 
 The Staying Human Lab logo and brand images were generated with AI at the direction of Nesertes. To the extent applicable rights exist, these assets are excluded from both licenses. They may remain in the unmodified CMB form and its reports. Contact Nesertes for separate use. Third-party rights and notices remain applicable.
 
+## Screenshots
+
+You may reproduce the screenshots in assets/screenshots in reviews, articles, catalogs and documentation. Credit Nesertes and Staying Human Lab, link to CMB and identify any changes. The logo may remain visible within the screenshot. This permission does not cover separate use of the logo or imply endorsement. The licenses for the underlying code and research materials still apply.
+
 ## Attribution
 
 Preferred attribution for released CMB materials:

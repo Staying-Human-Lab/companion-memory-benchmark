@@ -23,6 +23,6 @@ Use this note if you want to keep a result for yourself. Fill in what you know. 
 - **Result** - recalled accurately / forgot / mixed up / invented / could not check
 - **Optional note** - What helped you check the answer?
 
-*Note: Self-audit filled in manually without full chat logs; SHL/CMB does not verify entered records, and this is not a product certification or ranking. Remove personal details (yours and third parties') before sharing.*
+*The user prepared this CMB User Edition report. Staying Human Lab has not verified the source data and does not endorse the results. This report does not certify or rank products or establish how memory works internally. A single answer cannot establish overall reliability. Remove your own and other people's personal information before sharing.*
 
 [Back to the guide](guide_en.md)

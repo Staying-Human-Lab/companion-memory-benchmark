@@ -4,7 +4,7 @@
   <p><strong>一个用于评估 AI 助手、聊天机器人与 AI 伴侣长期记忆准确性、上下文完整性和信息失真的独立开放基准。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <strong>简体中文</strong></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.11-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.12-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.12"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#隐私与独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -31,7 +31,7 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 | [Developer Edition](developer-edition/README.md) | **面向 AI 助手、聊天机器人与伴侣（及其记忆系统）开发者：** 基于虚构多轮会话历史、记录在案的陷阱、参照事实与评估密钥的受控测试；其中的 RU 输入还可用于检验系统与记忆模块对**西里尔字母及俄语词形变化**的处理能力。 | Lite 草案包含[按条对照的双语（EN/RU）评估密钥](developer-edition/evaluator/README.md)。[首次本地 EN 运行记录](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立评估待开展。 |
 
 > [!IMPORTANT]
-> **预览版 Pre-alpha · v0.1.0-pre.11 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
+> **预览版 Pre-alpha · v0.1.0-pre.12 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
 
 ### 启动 User Edition
 
@@ -81,7 +81,9 @@ CMB 并不评估意识或觉知的有无及可能性、人格、情感吸引力�
 
 ## 隐私与独立性
 
-User Edition 的结果在本地评估，数据绝不会发送给 CMB 或 Staying Human Lab。Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
+表单在浏览器中处理回答，不会将回答发送给 CMB 开发者。草稿可能会保留在浏览器个人资料中，直到您将其清除。访问在线版时，GitHub Pages 会记录您的 IP 地址。如需离线使用，请解压文件并打开 START.html。使用 AI 助手或 MCP 时，请确认第三方服务会收到哪些数据。分享报告前，请检查其中的个人信息。
+
+Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
 
 CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测 AI 助手、聊天机器人或伴侣服务提供商均无关联。
 

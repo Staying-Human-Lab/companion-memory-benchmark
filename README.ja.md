@@ -4,7 +4,7 @@
   <p><strong>AI アシスタント・チャットボット・コンパニオンの長期記憶の正確さ、文脈の整合性、情報の歪みを検証する独立オープンベンチマーク。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>日本語</strong> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.11-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.12-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.12"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#プライバシーと独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -31,7 +31,7 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 | [Developer Edition](developer-edition/README.md) | **AI アシスタント・チャットボット・コンパニオン（および記憶システム）の開発者向け：** 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。RU 入力により**キリル文字およびロシア語形態論への対応力**も検証できます。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
 
 > [!IMPORTANT]
-> **プレアルファ · v0.1.0-pre.11 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
+> **プレアルファ · v0.1.0-pre.12 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
 
 ### User Edition の起動方法
 
@@ -81,7 +81,9 @@ CMB は意識・認識の有無や可能性、人格、感情的魅力、忠誠�
 
 ## プライバシーと独立性
 
-User Edition の結果はローカルで評価されます。データが CMB や Staying Human Lab に送信されることはありません。Developer Edition Lite は合成データを使用しており、元のプライベートな研究アーカイブはこのリポジトリから除外されています。
+回答はブラウザー内で処理され、CMB の開発者には送信されません。下書きは消去するまでブラウザーのプロファイルに残る場合があります。オンライン版にアクセスすると GitHub Pages が IP アドレスを記録します。オフラインで使うには、アーカイブを展開して START.html を開いてください。AI アシスタントや MCP を使う場合は、外部サービスに渡る情報を確認してください。レポートを共有する前に個人情報を確認してください。
+
+Developer Edition Lite は合成データを使用しており、元のプライベートな研究アーカイブはこのリポジトリから除外されています。
 
 CMB は、人間の主体性と批判的思考を保ちながら AI を理解することを目指す独立研究イニシアチブ [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.ja.md) のもとで開発されています。本プロジェクトはテスト対象となる AI アシスタント・チャットボット・コンパニオン提供元のいずれとも提携していません。
 

@@ -9,6 +9,40 @@ function normalize(s) {
   return s.replace(/^[> ]+/gm, '').replace(/[*]/g, '').replace(/\s+/g, ' ').trim();
 }
 
+// CMB emits uncompressed ZIP entries without a ZIP comment.
+async function checkDocx(page, lang, expected) {
+  const pending = page.waitForEvent('download');
+  await page.click('#download-docx');
+  const zip = readFileSync(await (await pending).path());
+  const end = zip.length - 22;
+  assert.equal(zip.readUInt32LE(end), 0x06054b50);
+  let pos = zip.readUInt32LE(end + 16);
+  const files = new Map();
+  for (let i = 0; i < zip.readUInt16LE(end + 10); i++) {
+    assert.equal(zip.readUInt32LE(pos), 0x02014b50);
+    assert.equal(zip.readUInt16LE(pos + 10), 0);
+    const len = zip.readUInt16LE(pos + 28);
+    const name = zip.toString('utf8', pos + 46, pos + 46 + len);
+    const local = zip.readUInt32LE(pos + 42);
+    assert.equal(zip.readUInt32LE(local), 0x04034b50);
+    const start = local + 30 + zip.readUInt16LE(local + 26) + zip.readUInt16LE(local + 28);
+    const data = zip.subarray(start, start + zip.readUInt32LE(pos + 24));
+    assert.equal(require('node:zlib').crc32(data), zip.readUInt32LE(pos + 16), name);
+    files.set(name, data);
+    pos += 46 + len + zip.readUInt16LE(pos + 30) + zip.readUInt16LE(pos + 32);
+  }
+  assert.equal(pos, end);
+  for (const name of ['[Content_Types].xml','_rels/.rels','word/_rels/document.xml.rels','word/media/logo.jpg','word/document.xml']) {
+    assert.ok(files.get(name)?.length, name);
+  }
+  const text = await page.evaluate(xml => {
+    const doc = new DOMParser().parseFromString(xml, 'application/xml');
+    if (doc.querySelector('parsererror')) throw Error('Invalid DOCX XML');
+    return doc.documentElement.textContent;
+  }, files.get('word/document.xml').toString('utf8'));
+  for (const part of expected) assert.ok(text.includes(part), lang + ' DOCX: ' + part.slice(0, 40));
+}
+
 async function check(page) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
@@ -16,7 +50,7 @@ async function check(page) {
   await page.goto(pathToFileURL('user-edition/web/index.html').href);
   const mit = readFileSync('LICENSES/MIT.txt','utf8').replace(/\r\n/g,'\n').trim();
   assert.equal(await page.textContent('#mit-notice'), mit);
-  const credits = ['v0.1.0-pre.11','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
+  const credits = ['v0.1.0-pre.12','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
   for (const lang of ['ru', 'en', 'ja', 'zh-Hans']) {
     await page.click('[data-lang="' + lang + '"]');
     const questions = await page.evaluate(() => Array.from({length:10}, (_,i) =>
@@ -33,7 +67,7 @@ async function check(page) {
   const sample = {
     'f-company':'Example Lab', 'f-companion':'Echo', 'f-date':'2026-12-16',
     'f-platform':'windows', 'f-app-version':'1.2.3', 'f-reset-date':'2026-12-01',
-    'f-author':'Example Author', 'f-profile':'https://example.org/profile',
+    'f-author':'Example Author Ю 日本語 中文 & <test>', 'f-profile':'https://example.org/profile',
     'csr-original':'First line\n[unclear]\n'.repeat(75).trim(),
     'mcp-response':'First line of MCP\n'.repeat(85).trim(), 'mcp-review':'Example note', 'q-question-1':'What was the plan?',
     'q-answer-1':'Text with a long word '.repeat(300).trim(),
@@ -59,9 +93,14 @@ async function check(page) {
     await page.setViewportSize({width,height:850});
     await page.click('[data-lang="' + lang + '"]');
     const rightsText = { en: 'personal answers', ru: 'личные ответы', ja: '個人の回答内容', 'zh-Hans': '个人回答' };
+    const privacy = await page.textContent('#privacy-info');
+    for (const term of ['IP','MCP','START.html']) assert.ok(privacy.includes(term), lang + ' ' + term);
+    const notice = { en:'has not verified', ru:'не проверяла', ja:'検証しておらず', 'zh-Hans':'未核实' }[lang];
+    await checkDocx(page, lang, [...credits, notice, rightsText[lang], sample['f-author'], sample['q-answer-2']]);
     for (const selector of ['#rep-preview','#rep-visual','#mcp-preview','#csr-preview']) {
       const content = await page.textContent(selector);
       for (const part of credits) assert.ok(content.includes(part), lang + ' ' + selector + ' ' + part);
+      assert.ok(content.includes(notice), lang + selector);
       assert.ok(content.includes(rightsText[lang]), lang + ' ' + selector + ' rights');
     }
     const result = await page.evaluate(() => {
@@ -84,9 +123,10 @@ async function check(page) {
   await page.click('#download-html');
   const file = await download;
   const html = readFileSync(await file.path(), 'utf8');
-  for (const id of ['f-author','f-profile','q-answer-1','q-answer-2','csr-original','mcp-response']) {
+  for (const id of ['f-profile','q-answer-1','q-answer-2','csr-original','mcp-response']) {
     assert.ok(html.includes(sample[id]), 'Missing HTML field ' + id);
   }
+  assert.ok(html.includes('Example Author Ю 日本語 中文 &amp; &lt;test&gt;'));
   assert.ok(!html.includes('<script'));
   for (const part of [...credits,mit]) assert.ok(html.includes(part), 'Missing license notice');
   assert.ok((await page.textContent('#rep-preview')).includes(sample['q-answer-2']));
@@ -101,7 +141,7 @@ async function check(page) {
     else assert.equal(await page.inputValue('#'+id),'',id);
   }
   assert.deepEqual(errors,[]);
-  console.log('OK: RU/EN prompts, saved draft, selections, A4 layout, HTML, Markdown and reset.');
+  console.log('OK: RU/EN/JA/zh-Hans prompts, privacy, DOCX, saved draft, selections, A4 layout, HTML, Markdown and reset.');
 }
 
 async function checkHttp(browser) {

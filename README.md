@@ -6,7 +6,7 @@
   <p><strong>An independent, open benchmark for long-term memory accuracy, context integrity, and distortion in AI assistants and companions.</strong></p>
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.11-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.11"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.12-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.12"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#privacy-and-independence"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -33,7 +33,7 @@ CMB grew out of independent practical research into the memory of commercial AI 
 | [Developer Edition](developer-edition/README.md) | **For developers of AI assistants, chatbots, and companions (and their memory systems):** controlled tests using fictional multi-session histories, documented traps, reference facts and evaluation keys; also tests readiness for **Cyrillic script and Russian morphology** on the RU input. | Lite draft with [bilingual, per-claim evaluator keys](developer-edition/evaluator/README.md). [First local EN run](developer-edition/evaluator/room-1-pilot-2026-12-07.md). Independent evaluation pending |
 
 > [!IMPORTANT]
-> **Pre-alpha · v0.1.0-pre.11 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
+> **Pre-alpha · v0.1.0-pre.12 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
 
 ### Running User Edition
 
@@ -83,7 +83,9 @@ The working error taxonomy is available in [English](methodology/en/error-taxono
 
 ## Privacy and independence
 
-User Edition results are evaluated locally. Data is never sent to CMB or Staying Human Lab. Developer Edition Lite uses synthetic data. Original private research archives are excluded from this repository.
+The form processes answers in your browser and does not send them to CMB developers. Drafts may stay in your browser profile until cleared. GitHub Pages logs your IP address when you visit the online version. To work offline, extract the archive and open START.html. If you use an AI assistant or MCP, check what data third-party services receive. Review personal details before sharing your report.
+
+Developer Edition Lite uses synthetic data. Original private research archives are excluded from this repository.
 
 CMB is developed under [Staying Human Lab](https://github.com/Staying-Human-Lab), an independent research initiative focused on understanding AI while preserving human agency and critical thinking. The project is not affiliated with any tested AI assistant, chatbot, or companion provider.
 

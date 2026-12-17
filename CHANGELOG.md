@@ -4,6 +4,12 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Unreleased
 
+### 2026-12-17 (v0.1.0-pre.12)
+
+1. Updated READMEs, interface and report screenshots, version labels and Developer Edition guidance.
+2. Documented the Room 1 comparison revision after question typography changes.
+3. Clarified screenshot permissions, privacy notices and the status of user reports in all four languages. Added DOCX checks for all four languages.
+
 ## Pre-releases
 
 ### 2026-12-17 (`v0.1.0-pre.11`)
