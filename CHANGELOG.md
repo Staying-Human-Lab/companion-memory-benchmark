@@ -4,11 +4,13 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Unreleased
 
-### 2026-12-17
+## Pre-releases
+
+### 2026-12-17 (v0.1.0-pre.13)
+
+- Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening.
 
 - Aligned the Pre-alpha opening plan with GitHub milestones. Independent testing follows opening. Documented the repeatable Developer Edition exam and planned automation.
-
-## Pre-releases
 
 ### 2026-12-17 (v0.1.0-pre.12)
 

@@ -2,7 +2,7 @@
 
 English | [Русский](ROADMAP.ru.md)
 
-The plan is to open the repository at Pre-alpha without a separate closed external pilot. Independent testing follows opening. The table describes acceptance criteria for individual deliverables. Opening requires the Public Pre-alpha checks and explicit founder approval. Future version numbers are tentative. No dates are set.
+Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening. The table describes acceptance criteria for individual deliverables. Opening requires the Public Pre-alpha checks and explicit founder approval. Future version numbers are tentative. No dates are set.
 
 ## Current status (2026-12-17)
 
@@ -32,6 +32,7 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 - **Pre-alpha · v0.1.0-pre.8:** Added root `index.html` for GitHub Pages, `SECURITY.md` / `SECURITY.ru.md`, `CITATION.cff` metadata, `START.html` checks in `tests/links.cjs`, symmetric `noticeText` and per-card disclaimers, PII-redaction reminders, `#ru`/`#en` hash fixes, and clearer onboarding across `README*` and the web form.
 - **Pre-alpha · v0.1.0-pre.9 / v0.1.0-pre.10:** Added Japanese (`ja`) and Simplified Chinese (`zh-Hans`) localizations for `README*`, `START.html`, `user-edition/*`, and `methodology/*`, with CJK A4 pagination, `.docx` `w:eastAsia` fonts, `#ja`/`#zh-hans` routing, and 4-language CI regression checks.
 - **Pre-alpha · v0.1.0-pre.12:** Clarified screenshot permissions, privacy notices and the status of user reports in all four languages. Added DOCX checks for all four languages.
+- **Public Pre-alpha · v0.1.0-pre.13:** Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening.
 
 
 - **Pre-alpha · v0.1.0-pre.11:** Reorganized `README*` structure across all 4 languages with the SHL logo and browser-only privacy badge, unified wording around AI assistants, chatbots, and companions, replaced `40-50` questionnaire targets with optional topic-specific question sets, and removed `18+` / `adult` labels. Publication remains a separate founder decision.
