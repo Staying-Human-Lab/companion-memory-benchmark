@@ -46,9 +46,9 @@ CMB grew out of independent practical research into the memory of commercial AI 
 
 <p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a></p>
 
-| Web form (`user-edition/web/`) | Example A4 report (fictional data) |
-| :---: | :---: |
-| <img src="assets/screenshots/ui-en.png" alt="CMB User Edition web form interface (EN)" width="420"> | <img src="assets/screenshots/report-en.png" alt="CMB User Edition A4 report example (EN)" width="420"> |
+| Start & companion details | CSR & check questions | Export & A4 report |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/ui-1-en.png" alt="CMB User Edition start and details (EN)" width="280"> | <img src="assets/screenshots/ui-2-en.png" alt="CMB User Edition CSR and questions (EN)" width="280"> | <img src="assets/screenshots/ui-3-en.png" alt="CMB User Edition export and A4 report (EN)" width="280"> |
 
 Initial User Edition materials are available: the Russian source guide v0.1 and evaluation methodology v0.2, English translations reviewed with ChatGPT and approved for current use by Nesertes, and Japanese (`ja`) and Simplified Chinese (`zh-Hans`) versions translated from the `EN + RU` pair (native-speaker wording feedback is welcome). Independent pilot validation is pending. Optional topic-specific question sets by category and further worked examples remain in development. An [optional local report template](user-edition/en/report-template_en.md) is available for recording one answer.
 

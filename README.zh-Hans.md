@@ -44,9 +44,9 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 
 <p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a></p>
 
-| 网页表单（`user-edition/web/`） | A4 报告示例（虚构数据） |
-| :---: | :---: |
-| <img src="assets/screenshots/ui-zh-Hans.png" alt="CMB User Edition 网页表单界面（简体中文）" width="420"> | <img src="assets/screenshots/report-zh-Hans.png" alt="CMB User Edition A4 报告示例（简体中文）" width="420"> |
+| 首页与系统信息 | CSR 与核查问题 | 导出与 A4 报告 |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/ui-1-zh-Hans.png" alt="CMB User Edition 首页与系统信息（简体中文）" width="280"> | <img src="assets/screenshots/ui-2-zh-Hans.png" alt="CMB User Edition CSR 与核查问题（简体中文）" width="280"> | <img src="assets/screenshots/ui-3-zh-Hans.png" alt="CMB User Edition 导出与 A4 报告（简体中文）" width="280"> |
 
 User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方法论 v0.2、经 Nesertes 审定可当前使用的英文译本，以及基于 `EN + RU` 译制的日语（`ja`）与简体中文（`zh-Hans`）版本（欢迎母语者提供措辞改进建议）。独立试点验证尚在进行中。按类别划分的可选专题问题集以及更多带解析的评估示例仍在开发中。另提供[可选本地记录模板](user-edition/zh-Hans/report-template_zh-Hans.md)用于记录单次测试。
 
@@ -60,7 +60,7 @@ User Edition 首批材料已就绪：包含俄语原版指南 v0.1 与评估方�
 | **2. 导入至空白记忆** | 仅将 `input/` 目录下的带日期 `.md` 文件按时间顺序导入你的记忆系统并等待处理完成。**切勿**将评估密钥或仓库其余文件提供给被测系统。 |
 | **3. 提问并评分** | 按顺序提出 [Room 1 问题](developer-edition/room-1/questions-en.md)（[RU](developer-edition/room-1/questions-ru.md)），原样保存首次回答，并在独立环境中使用[双语评估密钥（RU + EN）](developer-edition/evaluator/README.md)进行核对（即使不懂俄语也可直接为 `RU` 结果评分）。 |
 
-**通过 AI 助手自动运行：** 你也可以直接把本仓库交给开发用的 AI 助手，让它阅读 [`developer-edition/`](developer-edition/README.md)（以及 [`AGENTS.md`](AGENTS.md)），并在你的记忆系统或本地模型上自动运行 `EN` / `RU` 测试——只需确保评估密钥不进入被测系统的记忆即可。
+**通过 AI 助手自动运行：** 你也可以直接把本仓库交给开发用的 AI 助手，让它阅读 [`developer-edition/`](developer-edition/README.md)（以及 [`AGENTS.md`](AGENTS.md)），并在你的记忆系统或本地模型上自动运行 `EN` / `RU` 测试 - 只需确保评估密钥不进入被测系统的记忆即可。
 
 <p align="center"><a href="developer-edition/README.md">Developer Edition 完整指南</a> · <a href="developer-edition/evaluator/room-1-pilot-2026-12-07.md">首次本地运行记录（EN）</a></p>
 
@@ -72,7 +72,7 @@ Lite 草案将虚构多轮测试场景 The Quiet Signal 适配为固定历史测
 - 保留陈述的来源、说话者、主体对象、适用范围与时间有效性。
 - 区分真实事件、角色扮演、假设情境与未经证实的推断。
 - 区分纠错与现实情况变化；重复出现不能作为独立佐证。
-- 允许合理的“不知道”，不要求系统回忆从未告知过的信息。
+- 允许合理的"不知道"，不要求系统回忆从未告知过的信息。
 - 评估语义准确性而非字面完全一致；分项呈现不同指标，而非依赖单一综合总分。
 
 CMB 并不评估意识或觉知的有无及可能性、人格、情感吸引力、忠诚度或模型的内部架构。仅凭一条错误输出，无法断定是哪个内部记忆组件出了故障。
@@ -89,7 +89,7 @@ CMB 并不评估意识或觉知的有无及可能性、人格、情感吸引力�
 
 Developer Edition Lite 全部使用合成数据，原始私人研究档案已从本仓库排除。
 
-CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发——这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测 AI 助手、聊天机器人或伴侣服务提供商均无关联。
+CMB 在 [Staying Human Lab](https://github.com/Staying-Human-Lab/.github/blob/main/profile/README.zh-Hans.md) 下开发 - 这是一项独立研究计划，致力于在保持人类主体性与批判性思维的前提下理解 AI。本项目与任何被测 AI 助手、聊天机器人或伴侣服务提供商均无关联。
 
 ## 支持独立研究
 
