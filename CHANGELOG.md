@@ -6,6 +6,13 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-18 (v0.1.0-pre.15)
+
+- Added support for up to 10 custom questions (`custom`..`custom-10`) in the User Edition web form with confirmation on removing filled cards, dynamic filter counts, auto-switching filters on add, and backward-compatible draft persistence.
+- Added Markdown (`.md`) and machine-readable JSON (`.json`, schema `cmb.user-edition.report.v1`) report downloads in all 4 languages (`EN`, `RU`, `JA`, `ZH-Hans`), preserving `category`/`prompt` and emitting `null` for empty fields.
+- Replaced preview screenshots with 12 localized 3-panel screenshots across all 4 root `README*` files and added a smooth interactive lightbox gallery to `START.html`.
+- Synchronized `user-edition/README*`, `ROADMAP*`, `README.zh-Hans.md` typography, `.gitignore` (`AGENTS.local.md`), and `AGENTS.md` (branch/worktree separation rule).
+
 ### 2026-12-18 (v0.1.0-pre.14)
 
 - Added a 6th result option `partial` ("recalled partially" / "вспомнил частично" / "一部のみ記憶していた" / "记住了部分内容") with an amber badge (`res-warn`) across `user-edition/web/index.html` and synchronized all 4 language guides (`user-edition/*/guide_*.md`) and local report templates (`user-edition/*/report-template_*.md`).
