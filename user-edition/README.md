@@ -1,6 +1,6 @@
 # User Edition
 
-**Pre-alpha · v0.1.0-pre.13**
+**Pre-alpha · v0.1.0-pre.14**
 
 <a id="english"></a>
 English | [Русский](README.ru.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)

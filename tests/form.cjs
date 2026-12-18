@@ -50,7 +50,7 @@ async function check(page) {
   await page.goto(pathToFileURL('user-edition/web/index.html').href);
   const mit = readFileSync('LICENSES/MIT.txt','utf8').replace(/\r\n/g,'\n').trim();
   assert.equal(await page.textContent('#mit-notice'), mit);
-  const credits = ['v0.1.0-pre.13','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
+  const credits = ['v0.1.0-pre.14','v0.2','Nesertes','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'];
   for (const lang of ['ru', 'en', 'ja', 'zh-Hans']) {
     await page.click('[data-lang="' + lang + '"]');
     const questions = await page.evaluate(() => Array.from({length:10}, (_,i) =>

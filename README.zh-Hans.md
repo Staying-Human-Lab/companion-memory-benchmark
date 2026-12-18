@@ -4,7 +4,7 @@
   <p><strong>一个用于评估 AI 助手、聊天机器人与 AI 伴侣长期记忆准确性、上下文完整性和信息失真的独立开放基准。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <strong>简体中文</strong></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.13-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.13"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.14-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.14"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#隐私与独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -31,7 +31,7 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 | [Developer Edition](developer-edition/README.md) | **面向 AI 助手、聊天机器人与伴侣（及其记忆系统）开发者：** 基于虚构多轮会话历史、记录在案的陷阱、参照事实与评估密钥的受控测试；其中的 RU 输入还可用于检验系统与记忆模块对**西里尔字母及俄语词形变化**的处理能力。 | Lite 草案包含[按条对照的双语（EN/RU）评估密钥](developer-edition/evaluator/README.md)。[首次本地 EN 运行记录](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立评估待开展。 |
 
 > [!IMPORTANT]
-> **预览版 Pre-alpha · v0.1.0-pre.13 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
+> **预览版 Pre-alpha · v0.1.0-pre.14 · 积极开发中**（独立验证尚待完成）。User Edition 是个人自查工具，并非产品认证或排名。
 >
 > 项目已在 Pre-alpha 阶段公开，未单独安排封闭式外部试测。欢迎开展独立验证。
 
@@ -40,7 +40,7 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 | 模式 | 打开方法 |
 | --- | --- |
 | **在线** | **[在浏览器中打开网页表单（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)**（仅在本地浏览器运行，回答不会发送给 CMB） |
-| **离线** | 从 [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.13/CMB-0.1.0-pre.13.zip) 下载 ZIP 压缩包 -> 解压 -> 打开 **`START.html`**（包含表单与全部本地指南） |
+| **离线** | 从 [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.14/CMB-0.1.0-pre.14.zip) 下载 ZIP 压缩包 -> 解压 -> 打开 **`START.html`**（包含表单与全部本地指南） |
 
 <p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a></p>
 

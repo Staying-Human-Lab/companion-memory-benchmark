@@ -6,6 +6,10 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-18 (v0.1.0-pre.14)
+
+- Added a 6th result option `partial` ("recalled partially" / "вспомнил частично" / "一部のみ記憶していた" / "记住了部分内容") with an amber badge (`res-warn`) across `user-edition/web/index.html` and synchronized all 4 language guides (`user-edition/*/guide_*.md`) and local report templates (`user-edition/*/report-template_*.md`).
+
 ### 2026-12-17 (v0.1.0-pre.13)
 
 - Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening.

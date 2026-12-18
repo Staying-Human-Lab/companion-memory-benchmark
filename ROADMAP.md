@@ -32,6 +32,7 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 - **Pre-alpha · v0.1.0-pre.8:** Added root `index.html` for GitHub Pages, `SECURITY.md` / `SECURITY.ru.md`, `CITATION.cff` metadata, `START.html` checks in `tests/links.cjs`, symmetric `noticeText` and per-card disclaimers, PII-redaction reminders, `#ru`/`#en` hash fixes, and clearer onboarding across `README*` and the web form.
 - **Pre-alpha · v0.1.0-pre.9 / v0.1.0-pre.10:** Added Japanese (`ja`) and Simplified Chinese (`zh-Hans`) localizations for `README*`, `START.html`, `user-edition/*`, and `methodology/*`, with CJK A4 pagination, `.docx` `w:eastAsia` fonts, `#ja`/`#zh-hans` routing, and 4-language CI regression checks.
 - **Pre-alpha · v0.1.0-pre.12:** Clarified screenshot permissions, privacy notices and the status of user reports in all four languages. Added DOCX checks for all four languages.
+- **Public Pre-alpha · v0.1.0-pre.14:** Added `recalled partially` (`partial`) result option across the web form, guides, and report templates in all 4 languages.
 - **Public Pre-alpha · v0.1.0-pre.13:** Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening.
 
 

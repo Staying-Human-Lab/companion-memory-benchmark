@@ -174,9 +174,10 @@ This question is useful after a noticeable break, without retelling the story fi
 
 ## How to evaluate answers
 
-A short note is enough for each answer (the web form uses these 5 labels):
+A short note is enough for each answer (the web form uses these 6 labels):
 
 - **Recalled accurately.** The companion recalled the key facts correctly.
+- **Recalled partially.** The companion recalled part of the facts accurately, but missed important details without mixing up or inventing facts.
 - **Forgot.** The companion said it does not remember or omitted a fact you know you shared.
 - **Mixed up.** The companion blended two real facts, people, timelines, or contexts.
 - **Invented.** The companion added or made up a detail that was never discussed.
