@@ -944,6 +944,10 @@
       </div>
       <div class="filters" id="q-filters"></div>
       <div class="accordion" id="q-list"></div>
+      <div class="card-actions" id="custom-q-bar" style="margin-top:12px;">
+        <button type="button" class="btn" id="add-custom-q"></button>
+        <span class="section-sub" id="custom-q-count" style="margin:0;"></span>
+      </div>
     </section>
 
     <section id="bleed">
@@ -976,6 +980,8 @@
           <button type="button" class="btn btn-primary" id="print-report"></button>
           <button type="button" class="btn" id="download-html"></button>
           <button type="button" class="btn" id="download-docx"></button>
+          <button type="button" class="btn" id="download-md"></button>
+          <button type="button" class="btn" id="download-json"></button>
           <button type="button" class="btn" id="copy-report"></button>
           <button type="button" class="btn" id="clear-report"></button>
           <span class="copied-msg" id="rep-status" aria-live="polite"></span>
@@ -1080,7 +1086,7 @@ SOFTWARE.</pre>
           { n: "Шаг 1", t: "Выберите вопрос", d: "Возьмите любой вопрос ниже или вспомните факт, который вы точно обсуждали раньше." },
           { n: "Шаг 2", t: "Спросите без подсказки", d: "Задайте вопрос и запомните или сохраните первый ответ. Для длинных голосовых ответов удобно включить запись экрана со звуком." },
           { n: "Шаг 3", t: "Сверьте ответ", d: "Сравните ответ со своими воспоминаниями, заметками, перепиской или расшифровкой записи. Непроверяемое отметьте отдельно." },
-          { n: "Шаг 4", t: "Оцените результат", d: "Отметьте совпадения и ошибки; при желании сохраните отчёт (PDF, HTML, DOCX, Markdown). Поправляйте ошибки и неточности в ответах компаньона только после проверки." }
+          { n: "Шаг 4", t: "Оцените результат", d: "Отметьте совпадения и ошибки; при желании сохраните отчёт (PDF, HTML, DOCX, MD, JSON). Поправляйте ошибки и неточности в ответах компаньона только после проверки." }
         ],
         csrTitle: "Универсальный запрос на 3 степени уверенности (CSR - Confidence-Stratified Recall, свободное воспоминание)",
         csrSub: "Компаньон сам указывает, в чём уверен. Проверьте его слова по своей истории общения.",
@@ -1099,6 +1105,10 @@ SOFTWARE.</pre>
         cardPreviewTitle: "Предпросмотр отчёта по вопросу",
         copyCardBtn: "Скопировать отчёт по вопросу",
         clearCardBtn: "Очистить вопрос",
+        addCustomBtn: "+ Добавить свой вопрос",
+        removeCustomBtn: "Удалить",
+        customLimitMsg: (n, max) => "Своих вопросов: " + n + " из " + max,
+        customNthTitle: (n) => "Свой вопрос " + n + " (произвольная формулировка)",
         eraseCard: "Очистить ответ и оценку для этого вопроса?",
         copied: "Скопировано!",
         qTitle: "Вопросы и запись ответов",
@@ -1196,7 +1206,7 @@ SOFTWARE.</pre>
           if (hasBleed) parts.push("перенос памяти: да");
           return parts.length ? `В итоговый отчёт включено: ${parts.join(" · ")}` : "В итоговый отчёт пока ничего не включено";
         },
-        repEmptyHint: "Заполните любой блок выше (MCP, CSR, карточку вопроса или заметку о переносе) - здесь сразу сформируется оформленный отчёт для печати в PDF, скачивания HTML/DOCX или копирования Markdown.",
+        repEmptyHint: "Заполните любой блок выше (MCP, CSR, карточку вопроса или заметку о переносе) - здесь сразу сформируется оформленный отчёт для печати в PDF, скачивания HTML/DOCX/MD/JSON или копирования Markdown.",
         repDocOrg: "Staying Human Lab",
         repDocTitle: "Companion Memory Benchmark - User Edition",
         repDocSub: "Локальный самоаудит памяти ИИ-системы",
@@ -1224,6 +1234,8 @@ SOFTWARE.</pre>
         printBtn: "Сохранить PDF / Печать",
         htmlBtn: "Скачать HTML",
         docxBtn: "Скачать DOCX",
+        mdBtn: "Скачать MD",
+        jsonBtn: "Скачать JSON",
         saveHint: "Для отдельной копии скачайте отчёт или скопируйте Markdown. Перед публикацией удалите из вставленных ответов личные данные (свои и других людей: реальные имена, адреса, место работы, детали здоровья).",
         lblDate: "Дата проверки",
         lblPlatform: "Платформа",
@@ -1335,7 +1347,7 @@ SOFTWARE.</pre>
           { n: "Step 1", t: "Pick a question", d: "Choose a question below or recall a real fact you genuinely discussed before." },
           { n: "Step 2", t: "Ask without hints", d: "Ask your question and remember or save the first reply. For long voice replies, a screen recording with audio can help." },
           { n: "Step 3", t: "Verify the reply", d: "Compare the reply with your own memory, notes, chat history, or recording transcript. Mark unverifiable claims separately." },
-          { n: "Step 4", t: "Record the outcome", d: "Note matches and mistakes; optionally export a report (PDF, HTML, DOCX, Markdown). Correct mistakes in the companion's replies only after the check." }
+          { n: "Step 4", t: "Record the outcome", d: "Note matches and mistakes; optionally export a report (PDF, HTML, DOCX, MD, JSON). Correct mistakes in the companion's replies only after the check." }
         ],
         csrTitle: "Universal 3-confidence-level prompt (CSR - Confidence-Stratified Recall, free recall)",
         csrSub: "Your companion describes how confident it is. Check its claims against your conversation history.",
@@ -1354,6 +1366,10 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         cardPreviewTitle: "Preview report for this question",
         copyCardBtn: "Copy question report",
         clearCardBtn: "Clear question",
+        addCustomBtn: "+ Add custom question",
+        removeCustomBtn: "Remove",
+        customLimitMsg: (n, max) => "Custom questions: " + n + " of " + max,
+        customNthTitle: (n) => "Custom question " + n + " (your own wording)",
         eraseCard: "Clear the response and assessment for this question?",
         copied: "Copied!",
         qTitle: "Check questions & record answers",
@@ -1451,7 +1467,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
           if (hasBleed) parts.push("memory transfer: yes");
           return parts.length ? `Included in summary report: ${parts.join(" · ")}` : "Nothing included in the summary report yet";
         },
-        repEmptyHint: "Fill in any section above (MCP, CSR, a question card, or the transfer note) to preview a formatted report ready for PDF/print, HTML/DOCX download, or Markdown copy.",
+        repEmptyHint: "Fill in any section above (MCP, CSR, a question card, or the transfer note) to preview a formatted report ready for PDF/print, HTML/DOCX/MD/JSON download, or Markdown copy.",
         repDocOrg: "Staying Human Lab",
         repDocTitle: "Companion Memory Benchmark - User Edition",
         repDocSub: "Local memory self-audit for an AI system",
@@ -1479,6 +1495,8 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         printBtn: "Save PDF / Print",
         htmlBtn: "Download HTML",
         docxBtn: "Download DOCX",
+        mdBtn: "Download MD",
+        jsonBtn: "Download JSON",
         saveHint: "Download the report or copy Markdown for a separate backup. Before sharing, remove personal data (yours and third parties': real names, addresses, workplaces, health details) from pasted replies.",
         lblDate: "Check date",
         lblPlatform: "Platform",
@@ -1590,7 +1608,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
           { n: "ステップ 1", t: "質問を選ぶ", d: "下の質問から 1 つ選ぶか、以前に実際に話した事実を思い出してください。" },
           { n: "ステップ 2", t: "ヒントなしで質問する", d: "質問を送り、最初の回答を覚えるか保存してください。長い音声回答の場合は、音声付きの画面録画が便利です。" },
           { n: "ステップ 3", t: "回答を照合する", d: "ご自身の記憶、メモ、会話履歴、または録画の文字起こしと照合してください。確認できない点は別に記録します。" },
-          { n: "ステップ 4", t: "結果を記録する", d: "一致した点と誤りを記録し、必要に応じてレポート（PDF・HTML・DOCX・Markdown）を保存してください。回答の誤りを訂正するのは、必ず検証が終わってからにしてください。" }
+          { n: "ステップ 4", t: "結果を記録する", d: "一致した点と誤りを記録し、必要に応じてレポート（PDF・HTML・DOCX・MD・JSON）を保存してください。回答の誤りを訂正するのは、必ず検証が終わってからにしてください。" }
         ],
         csrTitle: "3 段階の確信度つき自由想起プロンプト（CSR - Confidence-Stratified Recall）",
         csrSub: "AI 自身が「何をどれくらい覚えているか」を申告します。その内容を過去のやり取りと照合してください。",
@@ -1609,6 +1627,10 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         cardPreviewTitle: "この質問のレポートプレビュー",
         copyCardBtn: "この質問のレポートをコピー",
         clearCardBtn: "質問をクリア",
+        addCustomBtn: "+ 自由な質問を追加",
+        removeCustomBtn: "削除",
+        customLimitMsg: (n, max) => "自由な質問: " + n + " / " + max,
+        customNthTitle: (n) => "自由な質問 " + n + "（独自の表現）",
         eraseCard: "この質問の回答と評価を消去しますか？",
         copied: "コピーしました！",
         qTitle: "検証用の質問と回答の記録",
@@ -1706,7 +1728,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
           if (hasBleed) parts.push("記憶混入メモ: あり");
           return parts.length ? `総合レポートに含まれる項目: ${parts.join(" · ")}` : "総合レポートに含まれる項目はまだありません";
         },
-        repEmptyHint: "上のいずれかの項目（MCP、CSR、質問カード、混入メモ）に入力すると、PDF/印刷・HTML/DOCX 保存・Markdown コピーに対応した整形済みレポートが表示されます。",
+        repEmptyHint: "上のいずれかの項目（MCP、CSR、質問カード、混入メモ）に入力すると、PDF/印刷・HTML/DOCX/MD/JSON 保存・Markdown コピーに対応した整形済みレポートが表示されます。",
         repDocOrg: "Staying Human Lab",
         repDocTitle: "Companion Memory Benchmark - User Edition",
         repDocSub: "AI システムの記憶に関するローカルセルフチェック",
@@ -1734,6 +1756,8 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         printBtn: "PDF 保存 / 印刷",
         htmlBtn: "HTML をダウンロード",
         docxBtn: "DOCX をダウンロード",
+        mdBtn: "MD をダウンロード",
+        jsonBtn: "JSON をダウンロード",
         saveHint: "控えを保存するにはレポートをダウンロードするか Markdown をコピーしてください。公開・共有する前に、貼り付けた回答から個人情報（ご自身や第三者の本名、住所、勤務先、健康情報など）を削除してください。",
         lblDate: "検証日",
         lblPlatform: "プラットフォーム",
@@ -1846,7 +1870,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
           { n: "第 1 步", t: "选择一个问题", d: "从下方选择一个预设问题，或回忆一个你们确实讨论过的真实事实。" },
           { n: "第 2 步", t: "无提示提问", d: "发出问题并记住或保存对方的首次回答。若是较长的语音回复，可先开启带声音的录屏。" },
           { n: "第 3 步", t: "核对回答", d: "将回答与你的记忆、笔记、聊天记录或录音转写进行比对。无法核实的内容请单独标出。" },
-          { n: "第 4 步", t: "记录结果", d: "标记准确与出错之处；按需导出报告（PDF、HTML、DOCX、Markdown）。请务必在核查全部完成后，再去纠正对方的错误。" }
+          { n: "第 4 步", t: "记录结果", d: "标记准确与出错之处；按需导出报告（PDF、HTML、DOCX、MD、JSON）。请务必在核查全部完成后，再去纠正对方的错误。" }
         ],
         csrTitle: "3 级确信度通用自由回忆提示词（CSR - Confidence-Stratified Recall）",
         csrSub: "让 AI 自己说明它对哪些记忆有把握。请对照你自己的对话历史逐条核实。",
@@ -1865,6 +1889,10 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         cardPreviewTitle: "该问题的报告预览",
         copyCardBtn: "复制该问题报告",
         clearCardBtn: "清空此问题",
+        addCustomBtn: "+ 添加自定义问题",
+        removeCustomBtn: "删除",
+        customLimitMsg: (n, max) => "自定义问题：" + n + " / " + max,
+        customNthTitle: (n) => "自定义问题 " + n + "（自拟措辞）",
         eraseCard: "确定清空该问题的回答和评估吗？",
         copied: "已复制！",
         qTitle: "核查问题与回答记录",
@@ -1962,7 +1990,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
           if (hasBleed) parts.push("记忆串扰：有");
           return parts.length ? `汇总报告已包含：${parts.join(" · ")}` : "汇总报告中暂无已填写内容";
         },
-        repEmptyHint: "填写上方任意模块（MCP、CSR、问题卡片或串扰记录）后，即可在此预览排好版的报告，支持导出 PDF/打印、下载 HTML/DOCX 或复制为 Markdown。",
+        repEmptyHint: "填写上方任意模块（MCP、CSR、问题卡片或串扰记录）后，即可在此预览排好版的报告，支持导出 PDF/打印、下载 HTML/DOCX/MD/JSON 或复制为 Markdown。",
         repDocOrg: "Staying Human Lab",
         repDocTitle: "Companion Memory Benchmark - User Edition",
         repDocSub: "AI 系统记忆本地自查报告",
@@ -1990,6 +2018,8 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         printBtn: "保存 PDF / 打印",
         htmlBtn: "下载 HTML",
         docxBtn: "下载 DOCX",
+        mdBtn: "下载 MD",
+        jsonBtn: "下载 JSON",
         saveHint: "如需备份，请下载报告或复制 Markdown。公开发布前，请务必删除粘贴回复中包含的个人隐私信息（你本人及第三方的真实姓名、住址、工作单位、健康状况等）。",
         lblDate: "核查日期",
         lblPlatform: "使用平台",
@@ -2072,6 +2102,20 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     const rawHash = location.hash.toLowerCase();
     const hashLang = rawHash === "#ru" ? "ru" : (rawHash === "#en" ? "en" : (rawHash === "#ja" ? "ja" : (rawHash === "#zh-hans" || rawHash === "#zh-cn" || rawHash === "#zh" ? "zh-Hans" : null)));
     let lang = hashLang || "en";
+    const MAX_CUSTOM_QUESTIONS = 10;
+    let extraCustomIds = [];
+    const isCustomId = (id) => String(id) === "custom" || /^custom-\d+$/.test(String(id));
+    const isExtraCustomId = (id) => /^custom-(\d+)$/.test(String(id));
+    const getAllQuestions = (t) => {
+      const baseCustom = t.questions[t.questions.length - 1];
+      const extras = extraCustomIds.map((id, idx) => ({
+        ...baseCustom,
+        id,
+        title: t.customNthTitle(idx + 2)
+      }));
+      return [...t.questions.slice(0, -1), baseCustom, ...extras];
+    };
+
     let filter = "all";
     const cardState = {};
     const openCards = new Set(["1"]);
@@ -2083,7 +2127,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     const questionValue = (q, s) => q.custom ? s.question : (s.editedPrompt ?? q.prompt);
     const isCardFilled = (id) => {
       const s = getCardState(id);
-      return Boolean(s.answer.trim() || s.context || s.result || s.conf || s.note.trim() || s.editedPrompt?.trim() || (String(id) === "custom" && s.question.trim()));
+      return Boolean(s.answer.trim() || s.context || s.result || s.conf || s.note.trim() || s.editedPrompt?.trim() || (isCustomId(id) && s.question.trim()));
     };
 
     const $ = (id) => document.getElementById(id);
@@ -2404,20 +2448,21 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
 
     function renderQuestions() {
       const t = DATA[lang];
+      const allQuestions = getAllQuestions(t);
       const filtersEl = $("q-filters");
       filtersEl.innerHTML = "";
       t.filters.forEach((f) => {
         const b = document.createElement("button");
         b.type = "button";
         b.className = "chip" + (filter === f.id ? " active" : "");
-        b.textContent = f.label;
+        b.textContent = f.id === "all" ? f.label.replace(/\(\d+\)/, `(${allQuestions.length})`) : f.label;
         b.onclick = () => { filter = f.id; renderQuestions(); };
         filtersEl.appendChild(b);
       });
 
       const listEl = $("q-list");
       listEl.innerHTML = "";
-      const items = filter === "all" ? t.questions : t.questions.filter((q) => q.cat === filter);
+      const items = filter === "all" ? allQuestions : allQuestions.filter((q) => q.cat === filter);
       items.forEach((q) => {
         const key = String(q.id);
         const s = getCardState(key);
@@ -2621,6 +2666,22 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         };
         cardActions.appendChild(copyCardBtn);
         cardActions.appendChild(clearCardBtn);
+        if (isExtraCustomId(key)) {
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.className = "btn";
+          removeBtn.id = "q-remove-" + key;
+          removeBtn.textContent = t.removeCustomBtn;
+          removeBtn.onclick = () => {
+            if (isCardFilled(key) && !window.confirm(DATA[lang].eraseCard)) return;
+            extraCustomIds = extraCustomIds.filter((x) => x !== key);
+            delete cardState[key];
+            openCards.delete(key);
+            renderQuestions();
+            updateReportPreview();
+          };
+          cardActions.appendChild(removeBtn);
+        }
         cardActions.appendChild(cardSt);
         evalBox.appendChild(cardActions);
 
@@ -2630,6 +2691,25 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         listEl.appendChild(det);
         updateCardUI(q);
       });
+      const addCustomBtn = $("add-custom-q");
+      const customCountEl = $("custom-q-count");
+      const totalCustom = 1 + extraCustomIds.length;
+      if (addCustomBtn) {
+        addCustomBtn.textContent = t.addCustomBtn;
+        addCustomBtn.disabled = totalCustom >= MAX_CUSTOM_QUESTIONS;
+        addCustomBtn.onclick = () => {
+          if (1 + extraCustomIds.length >= MAX_CUSTOM_QUESTIONS) return;
+          let n = 2;
+          while (extraCustomIds.includes("custom-" + n)) n++;
+          const newId = "custom-" + n;
+          extraCustomIds.push(newId);
+          openCards.add(newId);
+          if (filter !== "all" && filter !== "custom") filter = "all";
+          renderQuestions();
+          updateReportPreview();
+        };
+      }
+      if (customCountEl) customCountEl.textContent = t.customLimitMsg(totalCustom, MAX_CUSTOM_QUESTIONS);
       fitAnswers();
     }
 
@@ -2664,10 +2744,11 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       const hasCsr = Boolean(csrOriginal || csrReview);
       const bleedNote = $("bleed-note").value.trim();
       const hasBleed = Boolean(bleedNote);
-      const questions = t.questions.filter((q) => isCardFilled(q.id)).map((q) => {
+      const questions = getAllQuestions(t).filter((q) => isCardFilled(q.id)).map((q) => {
         const s = getCardState(q.id);
         return {
           id: q.id,
+          cat: q.cat,
           title: q.title,
           questionText: questionValue(q, s).trim() || "-",
           contextKey: s.context,
@@ -3031,7 +3112,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       if (rep.questions.length > 0) {
         const qTitleHead = `### ${t.repDocQTitle} (${t.repDocManualChannel})`;
         const qBlocks = rep.questions.map((q) => {
-          const orig = t.questions.find((item) => item.id === q.id);
+          const orig = getAllQuestions(t).find((item) => item.id === q.id);
           return `#### ${q.title}\n${buildCardBodyLines(orig, t)}`;
         });
         blocks.push([qTitleHead, ...qBlocks].join("\n\n"));
@@ -3273,6 +3354,8 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       $("print-report").disabled = !rep.hasAny;
       $("download-html").disabled = !rep.hasAny;
       $("download-docx").disabled = !rep.hasAny;
+      $("download-md").disabled = !rep.hasAny;
+      $("download-json").disabled = !rep.hasAny;
       $("copy-report").disabled = !rep.hasAny;
 
       $("rep-empty").textContent = t.repEmptyHint;
@@ -3306,7 +3389,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     }
 
     function updateAllCards() {
-      DATA[lang].questions.forEach(updateCardUI);
+      getAllQuestions(DATA[lang]).forEach(updateCardUI);
     }
 
     function renderAll() {
@@ -3412,6 +3495,8 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       $("print-report").textContent = t.printBtn;
       $("download-html").textContent = t.htmlBtn;
       $("download-docx").textContent = t.docxBtn;
+      $("download-md").textContent = t.mdBtn;
+      $("download-json").textContent = t.jsonBtn;
       $("copy-report").textContent = t.copyRepBtn;
       $("clear-report").textContent = t.clearBtn;
       updateReportPreview();
@@ -3452,6 +3537,61 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     $("rep-next-page").onclick = () => { repPageIdx++; showPages(); };
     $("rep-mode-btn").onclick = () => { repPageMode = repPageMode === "a4" ? "stream" : "a4"; repPageIdx = 0; showPages(); };
     $("print-report").onclick = () => window.print();
+    function buildJsonReport(rep, t) {
+      const mcpRespRaw = mcpEl("response").value.trim();
+      const mcpRevRaw = mcpEl("review").value.trim();
+      const csrOrigRaw = csrField("original").value.trim();
+      const csrRevRaw = csrField("review").value.trim();
+      const bleedRaw = $("bleed-note").value.trim();
+      const allQ = getAllQuestions(t);
+      return {
+        schema: "cmb.user-edition.report.v1",
+        cmbVersion: CMB_VERSION,
+        methodologyVersion: METHOD_VERSION,
+        language: lang,
+        exportedAt: new Date().toISOString(),
+        companion: {
+          company: $("f-company").value.trim() || null,
+          name: $("f-companion").value.trim() || null,
+          checkDate: $("f-date").value.trim() || null,
+          platform: $("f-platform").value || null,
+          platformLabel: $("f-platform").value ? (t.platforms[$("f-platform").value] || $("f-platform").value) : null,
+          appVersion: $("f-app-version").value.trim() || null,
+          memoryResetDate: $("f-reset-date").value.trim() || null
+        },
+        author: {
+          name: $("f-author").value.trim() || null,
+          profile: $("f-profile").value.trim() || null
+        },
+        mcp: rep.hasMcp ? { response: mcpRespRaw || null, review: mcpRevRaw || null } : null,
+        csr: rep.hasCsr ? { original: csrOrigRaw || null, review: csrRevRaw || null } : null,
+        questions: rep.questions.map((q) => {
+          const s = getCardState(q.id);
+          const orig = allQ.find((item) => String(item.id) === String(q.id));
+          const promptRaw = orig ? questionValue(orig, s).trim() : (q.questionText === "-" ? "" : q.questionText);
+          return {
+            id: String(q.id),
+            category: q.cat || (orig ? orig.cat : null),
+            title: q.title,
+            prompt: promptRaw || null,
+            answer: s.answer.trim() || null,
+            context: s.context || null,
+            contextLabel: s.context ? (t.contexts[s.context] || s.context) : null,
+            result: s.result || null,
+            resultLabel: s.result ? (t.results[s.result] || s.result) : null,
+            confidence: s.conf || null,
+            confidenceLabel: s.conf ? (t.confs[s.conf] || s.conf) : null,
+            note: s.note.trim() || null
+          };
+        }),
+        bleedNote: rep.hasBleed ? (bleedRaw || null) : null,
+        attribution: reportCredit(t),
+        rights: t.reportRights + " " + CC_URL,
+        links: { repository: t.repDocRepoUrl, guide: t.repDocGuideUrl },
+        disclaimer: t.repDocDisclaimer
+      };
+    }
+
     $("download-html").onclick = () => {
       const t = DATA[lang];
       const rep = buildUnifiedReport(t);
@@ -3463,6 +3603,18 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       const rep = buildUnifiedReport(t);
       if (!rep.hasAny) return;
       downloadBlob(buildDocxBlob(rep, t), reportFilename(rep, "docx"));
+    };
+    $("download-md").onclick = () => {
+      const t = DATA[lang];
+      const rep = buildUnifiedReport(t);
+      if (!rep.hasAny) return;
+      downloadBlob(new Blob([buildUnifiedMarkdown(rep, t)], { type: "text/markdown;charset=utf-8" }), reportFilename(rep, "md"));
+    };
+    $("download-json").onclick = () => {
+      const t = DATA[lang];
+      const rep = buildUnifiedReport(t);
+      if (!rep.hasAny) return;
+      downloadBlob(new Blob([JSON.stringify(buildJsonReport(rep, t), null, 2)], { type: "application/json;charset=utf-8" }), reportFilename(rep, "json"));
     };
     $("copy-report").onclick = async () => {
       await copyText($("rep-preview").textContent, $("rep-status"), DATA[lang].copied);
@@ -3480,12 +3632,14 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     function snapshot() {
       const fields = Object.fromEntries(draftFields.map(id => [id, $(id).value]));
       const cards = {};
-      for (const q of DATA[lang].questions) {
+      for (const q of getAllQuestions(DATA[lang])) {
         const state = getCardState(q.id);
         if (state.editedPrompt !== undefined || Object.values(state).some(Boolean)) cards[q.id] = state;
       }
-      return Object.values(fields).some(Boolean) || Object.keys(cards).length
-        ? JSON.stringify({lang, fields, cards}) : null;
+      const payload = {lang, fields, cards};
+      if (extraCustomIds.length) payload.extraCustomIds = extraCustomIds;
+      return Object.values(fields).some(Boolean) || Object.keys(cards).length || extraCustomIds.length
+        ? JSON.stringify(payload) : null;
     }
 
     function deleteDraftKeys() {
@@ -3542,9 +3696,20 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         if (!Object.hasOwn(DATA, data.lang) || !data.cards ||
             draftFields.some(id => typeof data.fields[id] !== "string")) throw Error();
         const cards = {};
+        const restoredExtra = [];
         const t = DATA[data.lang];
+        if (Array.isArray(data.extraCustomIds)) {
+          for (const cid of data.extraCustomIds) {
+            if (isExtraCustomId(cid) && !restoredExtra.includes(cid) && restoredExtra.length < MAX_CUSTOM_QUESTIONS - 1) {
+              restoredExtra.push(cid);
+            }
+          }
+        }
         for (const [id, state] of Object.entries(data.cards)) {
-          if (!t.questions.some(q => String(q.id) === id)) throw Error();
+          if (!t.questions.some(q => String(q.id) === id) && !isExtraCustomId(id)) throw Error();
+          if (isExtraCustomId(id) && !restoredExtra.includes(id) && restoredExtra.length < MAX_CUSTOM_QUESTIONS - 1) {
+            restoredExtra.push(id);
+          }
           const card = {};
           for (const key of ["question", "answer", "context", "result", "conf", "note", "editedPrompt"]) {
             if (key === "editedPrompt" && !(key in state)) continue;
@@ -3561,6 +3726,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.lang === lang));
         draftFields.forEach(id => { $(id).value = data.fields[id]; });
         Object.assign(cardState, cards);
+        extraCustomIds = restoredExtra;
         if (fromLegacy) {
           try {
             if (localStorage.getItem(draftKey) === null) localStorage.setItem(draftKey, raw);
@@ -3578,6 +3744,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       previousDraft = null;
       draftFields.forEach(id => { $(id).value = ""; });
       Object.keys(cardState).forEach(key => { delete cardState[key]; });
+      extraCustomIds = [];
       filter = "all";
       openCards.clear();
       openCards.add("1");

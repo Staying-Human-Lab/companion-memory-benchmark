@@ -44,9 +44,9 @@ CMB возник на основе независимого практическ
 
 <p align="center"><a href="user-edition/ru/example-report_ru.md">Пример отчёта с вымышленными ответами</a> · <a href="user-edition/ru/guide_ru.md">Практическое руководство</a></p>
 
-| Веб-форма (`user-edition/web/`) | Пример отчёта A4 (вымышленные данные) |
-| :---: | :---: |
-| <img src="assets/screenshots/ui-ru.png" alt="Интерфейс веб-формы CMB User Edition (RU)" width="420"> | <img src="assets/screenshots/report-ru.png" alt="Пример отчёта A4 CMB User Edition (RU)" width="420"> |
+| Начало и сведения о системе | CSR и вопросы проверки | Экспорт и отчёт A4 |
+| :---: | :---: | :---: |
+| <img src="assets/screenshots/ui-1-ru.png" alt="Стартовый экран и сведения о системе CMB User Edition (RU)" width="280"> | <img src="assets/screenshots/ui-2-ru.png" alt="CSR и карточки вопросов CMB User Edition (RU)" width="280"> | <img src="assets/screenshots/ui-3-ru.png" alt="Экспорт и отчёт A4 CMB User Edition (RU)" width="280"> |
 
 Первые материалы User Edition доступны: русские исходники практического руководства v0.1 и методологии оценивания v0.2, английские переводы, проверенные ChatGPT и утверждённые Nesertes для текущего использования, а также переводы на японский (`ja`) и упрощённый китайский (`zh-Hans`), подготовленные с пары `EN + RU` (замечания носителей языка приветствуются). Независимая пилотная валидация ещё не проведена. Дополнительные тематические наборы вопросов по категориям и новые разобранные примеры оценки ещё разрабатываются. Один ответ можно записать в [необязательный локальный шаблон](user-edition/ru/report-template_ru.md).
 

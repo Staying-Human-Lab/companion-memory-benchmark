@@ -26,7 +26,7 @@ The following User Edition materials are not yet available:
 - Optional topic-specific question sets by category (expanding beyond the 10 core questions + CSR).
 - Additional worked examples based on independently reviewed checks.
 
-The guide and web form already include 10 core questions, CSR, and a custom question card. Start with one that fits your conversation history. Optional topic-specific question sets will be added as separate modules. The Russian source guide and methodology, as well as the English translations reviewed with ChatGPT, are approved for current use by Nesertes (native-speaker wording feedback is welcome); independent pilot validation has not yet been completed.
+The guide and web form already include 10 core questions, CSR, and up to 10 custom question cards. Start with one that fits your conversation history. Optional topic-specific question sets will be added as separate modules. The Russian source guide and methodology, as well as the English translations reviewed with ChatGPT, are approved for current use by Nesertes (native-speaker wording feedback is welcome); independent pilot validation has not yet been completed.
 
 ---
 
@@ -35,7 +35,3 @@ The guide and web form already include 10 core questions, CSR, and a custom ques
 CMB is developed under Staying Human Lab. You can support this work through the [support page](https://github.com/Staying-Human-Lab/.github/blob/main/DONATE.md). Support is voluntary and does not affect research methods or results.
 
 [Project README](../README.md)
-
-## Русский
-
-Русская версия этого документа перенесена в отдельный файл: [README.ru.md](README.ru.md).
