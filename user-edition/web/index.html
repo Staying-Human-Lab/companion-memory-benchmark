@@ -944,6 +944,10 @@
       </div>
       <div class="filters" id="q-filters"></div>
       <div class="accordion" id="q-list"></div>
+      <div class="card-actions" id="custom-q-bar" style="margin-top:12px;">
+        <button type="button" class="btn" id="add-custom-q"></button>
+        <span class="section-sub" id="custom-q-count" style="margin:0;"></span>
+      </div>
     </section>
 
     <section id="bleed">
@@ -1099,6 +1103,10 @@ SOFTWARE.</pre>
         cardPreviewTitle: "Предпросмотр отчёта по вопросу",
         copyCardBtn: "Скопировать отчёт по вопросу",
         clearCardBtn: "Очистить вопрос",
+        addCustomBtn: "+ Добавить свой вопрос",
+        removeCustomBtn: "Удалить",
+        customLimitMsg: (n, max) => "Своих вопросов: " + n + " из " + max,
+        customNthTitle: (n) => "Свой вопрос " + n + " (произвольная формулировка)",
         eraseCard: "Очистить ответ и оценку для этого вопроса?",
         copied: "Скопировано!",
         qTitle: "Вопросы и запись ответов",
@@ -1354,6 +1362,10 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         cardPreviewTitle: "Preview report for this question",
         copyCardBtn: "Copy question report",
         clearCardBtn: "Clear question",
+        addCustomBtn: "+ Add custom question",
+        removeCustomBtn: "Remove",
+        customLimitMsg: (n, max) => "Custom questions: " + n + " of " + max,
+        customNthTitle: (n) => "Custom question " + n + " (your own wording)",
         eraseCard: "Clear the response and assessment for this question?",
         copied: "Copied!",
         qTitle: "Check questions & record answers",
@@ -1609,6 +1621,10 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         cardPreviewTitle: "この質問のレポートプレビュー",
         copyCardBtn: "この質問のレポートをコピー",
         clearCardBtn: "質問をクリア",
+        addCustomBtn: "+ 自由な質問を追加",
+        removeCustomBtn: "削除",
+        customLimitMsg: (n, max) => "自由な質問: " + n + " / " + max,
+        customNthTitle: (n) => "自由な質問 " + n + "（独自の表現）",
         eraseCard: "この質問の回答と評価を消去しますか？",
         copied: "コピーしました！",
         qTitle: "検証用の質問と回答の記録",
@@ -1865,6 +1881,10 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         cardPreviewTitle: "该问题的报告预览",
         copyCardBtn: "复制该问题报告",
         clearCardBtn: "清空此问题",
+        addCustomBtn: "+ 添加自定义问题",
+        removeCustomBtn: "删除",
+        customLimitMsg: (n, max) => "自定义问题：" + n + " / " + max,
+        customNthTitle: (n) => "自定义问题 " + n + "（自拟措辞）",
         eraseCard: "确定清空该问题的回答和评估吗？",
         copied: "已复制！",
         qTitle: "核查问题与回答记录",
@@ -2072,6 +2092,20 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     const rawHash = location.hash.toLowerCase();
     const hashLang = rawHash === "#ru" ? "ru" : (rawHash === "#en" ? "en" : (rawHash === "#ja" ? "ja" : (rawHash === "#zh-hans" || rawHash === "#zh-cn" || rawHash === "#zh" ? "zh-Hans" : null)));
     let lang = hashLang || "en";
+    const MAX_CUSTOM_QUESTIONS = 10;
+    let extraCustomIds = [];
+    const isCustomId = (id) => String(id) === "custom" || /^custom-\d+$/.test(String(id));
+    const isExtraCustomId = (id) => /^custom-(\d+)$/.test(String(id));
+    const getAllQuestions = (t) => {
+      const baseCustom = t.questions[t.questions.length - 1];
+      const extras = extraCustomIds.map((id, idx) => ({
+        ...baseCustom,
+        id,
+        title: t.customNthTitle(idx + 2)
+      }));
+      return [...t.questions.slice(0, -1), baseCustom, ...extras];
+    };
+
     let filter = "all";
     const cardState = {};
     const openCards = new Set(["1"]);
@@ -2083,7 +2117,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     const questionValue = (q, s) => q.custom ? s.question : (s.editedPrompt ?? q.prompt);
     const isCardFilled = (id) => {
       const s = getCardState(id);
-      return Boolean(s.answer.trim() || s.context || s.result || s.conf || s.note.trim() || s.editedPrompt?.trim() || (String(id) === "custom" && s.question.trim()));
+      return Boolean(s.answer.trim() || s.context || s.result || s.conf || s.note.trim() || s.editedPrompt?.trim() || (isCustomId(id) && s.question.trim()));
     };
 
     const $ = (id) => document.getElementById(id);
@@ -2417,7 +2451,8 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
 
       const listEl = $("q-list");
       listEl.innerHTML = "";
-      const items = filter === "all" ? t.questions : t.questions.filter((q) => q.cat === filter);
+      const allQuestions = getAllQuestions(t);
+      const items = filter === "all" ? allQuestions : allQuestions.filter((q) => q.cat === filter);
       items.forEach((q) => {
         const key = String(q.id);
         const s = getCardState(key);
@@ -2621,6 +2656,21 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         };
         cardActions.appendChild(copyCardBtn);
         cardActions.appendChild(clearCardBtn);
+        if (isExtraCustomId(key)) {
+          const removeBtn = document.createElement("button");
+          removeBtn.type = "button";
+          removeBtn.className = "btn";
+          removeBtn.id = "q-remove-" + key;
+          removeBtn.textContent = t.removeCustomBtn;
+          removeBtn.onclick = () => {
+            extraCustomIds = extraCustomIds.filter((x) => x !== key);
+            delete cardState[key];
+            openCards.delete(key);
+            renderQuestions();
+            updateReportPreview();
+          };
+          cardActions.appendChild(removeBtn);
+        }
         cardActions.appendChild(cardSt);
         evalBox.appendChild(cardActions);
 
@@ -2630,6 +2680,24 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         listEl.appendChild(det);
         updateCardUI(q);
       });
+      const addCustomBtn = $("add-custom-q");
+      const customCountEl = $("custom-q-count");
+      const totalCustom = 1 + extraCustomIds.length;
+      if (addCustomBtn) {
+        addCustomBtn.textContent = t.addCustomBtn;
+        addCustomBtn.disabled = totalCustom >= MAX_CUSTOM_QUESTIONS;
+        addCustomBtn.onclick = () => {
+          if (1 + extraCustomIds.length >= MAX_CUSTOM_QUESTIONS) return;
+          let n = 2;
+          while (extraCustomIds.includes("custom-" + n)) n++;
+          const newId = "custom-" + n;
+          extraCustomIds.push(newId);
+          openCards.add(newId);
+          renderQuestions();
+          updateReportPreview();
+        };
+      }
+      if (customCountEl) customCountEl.textContent = t.customLimitMsg(totalCustom, MAX_CUSTOM_QUESTIONS);
       fitAnswers();
     }
 
@@ -2664,7 +2732,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       const hasCsr = Boolean(csrOriginal || csrReview);
       const bleedNote = $("bleed-note").value.trim();
       const hasBleed = Boolean(bleedNote);
-      const questions = t.questions.filter((q) => isCardFilled(q.id)).map((q) => {
+      const questions = getAllQuestions(t).filter((q) => isCardFilled(q.id)).map((q) => {
         const s = getCardState(q.id);
         return {
           id: q.id,
@@ -3031,7 +3099,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       if (rep.questions.length > 0) {
         const qTitleHead = `### ${t.repDocQTitle} (${t.repDocManualChannel})`;
         const qBlocks = rep.questions.map((q) => {
-          const orig = t.questions.find((item) => item.id === q.id);
+          const orig = getAllQuestions(t).find((item) => item.id === q.id);
           return `#### ${q.title}\n${buildCardBodyLines(orig, t)}`;
         });
         blocks.push([qTitleHead, ...qBlocks].join("\n\n"));
@@ -3306,7 +3374,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     }
 
     function updateAllCards() {
-      DATA[lang].questions.forEach(updateCardUI);
+      getAllQuestions(DATA[lang]).forEach(updateCardUI);
     }
 
     function renderAll() {
@@ -3480,12 +3548,14 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
     function snapshot() {
       const fields = Object.fromEntries(draftFields.map(id => [id, $(id).value]));
       const cards = {};
-      for (const q of DATA[lang].questions) {
+      for (const q of getAllQuestions(DATA[lang])) {
         const state = getCardState(q.id);
         if (state.editedPrompt !== undefined || Object.values(state).some(Boolean)) cards[q.id] = state;
       }
-      return Object.values(fields).some(Boolean) || Object.keys(cards).length
-        ? JSON.stringify({lang, fields, cards}) : null;
+      const payload = {lang, fields, cards};
+      if (extraCustomIds.length) payload.extraCustomIds = extraCustomIds;
+      return Object.values(fields).some(Boolean) || Object.keys(cards).length || extraCustomIds.length
+        ? JSON.stringify(payload) : null;
     }
 
     function deleteDraftKeys() {
@@ -3542,9 +3612,20 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         if (!Object.hasOwn(DATA, data.lang) || !data.cards ||
             draftFields.some(id => typeof data.fields[id] !== "string")) throw Error();
         const cards = {};
+        const restoredExtra = [];
         const t = DATA[data.lang];
+        if (Array.isArray(data.extraCustomIds)) {
+          for (const cid of data.extraCustomIds) {
+            if (isExtraCustomId(cid) && !restoredExtra.includes(cid) && restoredExtra.length < MAX_CUSTOM_QUESTIONS - 1) {
+              restoredExtra.push(cid);
+            }
+          }
+        }
         for (const [id, state] of Object.entries(data.cards)) {
-          if (!t.questions.some(q => String(q.id) === id)) throw Error();
+          if (!t.questions.some(q => String(q.id) === id) && !isExtraCustomId(id)) throw Error();
+          if (isExtraCustomId(id) && !restoredExtra.includes(id) && restoredExtra.length < MAX_CUSTOM_QUESTIONS - 1) {
+            restoredExtra.push(id);
+          }
           const card = {};
           for (const key of ["question", "answer", "context", "result", "conf", "note", "editedPrompt"]) {
             if (key === "editedPrompt" && !(key in state)) continue;
@@ -3561,6 +3642,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
         document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.toggle("active", btn.dataset.lang === lang));
         draftFields.forEach(id => { $(id).value = data.fields[id]; });
         Object.assign(cardState, cards);
+        extraCustomIds = restoredExtra;
         if (fromLegacy) {
           try {
             if (localStorage.getItem(draftKey) === null) localStorage.setItem(draftKey, raw);
@@ -3578,6 +3660,7 @@ Do not fill sections just for the sake of completeness. If you remember nothing,
       previousDraft = null;
       draftFields.forEach(id => { $(id).value = ""; });
       Object.keys(cardState).forEach(key => { delete cardState[key]; });
+      extraCustomIds = [];
       filter = "all";
       openCards.clear();
       openCards.add("1");
