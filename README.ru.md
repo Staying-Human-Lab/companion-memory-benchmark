@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/shl-logo.jpg" width="88" height="88" alt="Staying Human Lab">
+  <img src="assets/cmb-banner.jpg" width="100%" alt="Companion Memory Benchmark (CMB)">
   <h1>Бенчмарк памяти ИИ-компаньонов (CMB)</h1>
   <p><strong>Независимая открытая проверка надёжности долговременной памяти, сохранения контекста и искажений в ИИ-ассистентах, чат-ботах и компаньонах.</strong></p>
   <p><a href="README.md">English</a> · <strong>Русский</strong> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>

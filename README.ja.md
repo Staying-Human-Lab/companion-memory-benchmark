@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/shl-logo.jpg" width="88" height="88" alt="Staying Human Lab">
+  <img src="assets/cmb-banner.jpg" width="100%" alt="Companion Memory Benchmark (CMB)">
   <h1>Companion Memory Benchmark (CMB)</h1>
   <p><strong>AI アシスタント・チャットボット・コンパニオンの長期記憶の正確さ、文脈の整合性、情報の歪みを検証する独立オープンベンチマーク。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>日本語</strong> · <a href="README.zh-Hans.md">简体中文</a></p>

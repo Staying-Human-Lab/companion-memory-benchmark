@@ -19,9 +19,10 @@ const errors = [];
 for (const file of files) {
   if (!file.endsWith('.md') && file !== 'user-edition/web/index.html' && file !== 'START.html') continue;
   const source = read(file);
-  const pattern = file.endsWith('.md') ? /\]\(([^)\n]+)\)/g : /href="([^"]+)"/g;
-  for (const [,url] of source.matchAll(pattern)) {
-    if (/^[a-z]+:|^\$\{/i.test(url)) continue;
+  const pattern = file.endsWith('.md') ? /(?:\]\(([^)\n]+)\)|src="([^"]+)")/g : /(?:href|src)="([^"]+)"/g;
+  for (const m of source.matchAll(pattern)) {
+    const url = m[1] || m[2];
+    if (!url || /^[a-z]+:|^\$\{/i.test(url)) continue;
     const [link, anchor] = url.split('#');
     const target = link ? path.posix.join(path.posix.dirname(file), decodeURIComponent(link.split('?')[0])).replace(/\/$/, '') : file;
     count++;
