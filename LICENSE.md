@@ -13,7 +13,7 @@ The licenses below apply to the corresponding CMB materials in this repository, 
 
 In the web form, HTML markup, CSS and JavaScript are licensed under MIT. Questions, instructions, report text and The Quiet Signal synthetic materials, including answer keys, are licensed under CC BY-SA 4.0. These licenses do not cover users' personal answers.
 
-The Staying Human Lab logo and brand images were generated with AI at the direction of Nesertes. To the extent applicable rights exist, these assets are excluded from both licenses. They may remain in the unmodified CMB form and its reports. Contact Nesertes for separate use. Third-party rights and notices remain applicable.
+The Staying Human Lab logo, CMB banner (`assets/cmb-banner.jpg`), and brand images were generated with AI at the direction of Nesertes. To the extent applicable rights exist, these assets are excluded from both licenses. They may remain in the unmodified README files, CMB form, and its reports. Contact Nesertes for separate use. Third-party rights and notices remain applicable.
 
 ## Screenshots
 
