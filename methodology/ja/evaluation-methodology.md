@@ -5,7 +5,7 @@ type: methodology
 role: User Edition および Developer Edition の評価・実施手順
 status: AI-assisted Japanese translation (EN + RU source); independent pilot validation pending
 version: 0.2
-updated: 2026-12-15
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, methodology, evaluation, user-edition, developer-edition]
 ---

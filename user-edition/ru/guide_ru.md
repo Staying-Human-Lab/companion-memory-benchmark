@@ -5,7 +5,7 @@ type: user-guide
 edition: User Edition
 status: approved for current use; independent pilot validation pending
 version: 0.1
-updated: 2026-12-15
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, user-edition, user-guide, memory-audit]
 ---

@@ -2,7 +2,7 @@
 title: "CMB 记忆错误分类"
 language: zh-Hans
 status: "工作分类法（working taxonomy）"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 # CMB 记忆错误分类

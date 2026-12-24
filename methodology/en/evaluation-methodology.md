@@ -5,7 +5,7 @@ type: methodology
 role: evaluation and testing procedures for the User Edition and Developer Edition
 status: AI-reviewed English translation approved for current use; independent pilot validation pending
 version: 0.2
-updated: 2026-12-15
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, methodology, evaluation, user-edition, developer-edition]
 ---

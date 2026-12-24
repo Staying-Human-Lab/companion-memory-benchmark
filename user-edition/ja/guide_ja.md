@@ -5,7 +5,7 @@ type: user-guide
 edition: User Edition
 status: AI-assisted Japanese translation (EN + RU source); native-speaker review welcome
 version: 0.1
-updated: 2026-12-16
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, user-edition, user-guide, memory-audit]
 ---

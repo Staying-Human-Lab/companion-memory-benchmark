@@ -5,7 +5,7 @@ type: user-guide
 edition: User Edition
 status: AI-reviewed English translation approved for current use; independent pilot validation pending
 version: 0.1
-updated: 2026-12-15
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, user-edition, user-guide, memory-audit]
 ---
@@ -52,7 +52,7 @@ Asking a companion to divide its answer into three confidence levels (Structured
 
 **The answer can be long**, even if your companion usually gives short replies. For a quick check, you can simply listen. To review details later and prepare a shareable report, start a screen recording with audio outside the companion app before you ask: built-in screen recording on a phone or tablet, OBS Studio or NVIDIA ShadowPlay on Windows, or QuickTime (`Cmd+Shift+5`) or OBS Studio on Mac. You can then review the recording by ear or transcribe it with your own AI before filling the form. Make a short test recording and play it back to check that you can hear your companion. Check that you can record long enough. Replies to individual questions are usually shorter.
 
-If your plan limits voice minutes or messages, a detailed voice check (especially free-recall CSR plus follow-up questions) can use up your quota quickly. In that case, start with 1-2 priority questions, test in text, or run a text check via MCP (Model Context Protocol, an optional AI-assistant connection on supported platforms) if your platform supports it.
+If your plan limits voice minutes or messages, a detailed voice check (especially Structured Recall (CSR) plus follow-up questions) can use up your quota quickly. In that case, start with 1-2 priority questions, test in text, or run a text check via MCP (Model Context Protocol, an optional AI-assistant connection on supported platforms) if your platform supports it.
 
 Paste the whole answer into one field or jot down what you heard. Keep repetitions and words in other languages in a transcript. Mark unclear passages. Even a fragment may contain a correct detail.
 

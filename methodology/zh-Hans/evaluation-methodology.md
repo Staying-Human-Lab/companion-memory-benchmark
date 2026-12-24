@@ -5,7 +5,7 @@ type: methodology
 role: User Edition 与 Developer Edition 的评估与测试规程
 status: AI-assisted Simplified Chinese translation (EN + RU source); native-speaker review welcome; independent pilot validation pending
 version: 0.2
-updated: 2026-12-15
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, methodology, evaluation, user-edition, developer-edition]
 ---

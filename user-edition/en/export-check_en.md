@@ -75,6 +75,6 @@ Large files (thousands of messages) often do not fit into the context window at 
 >    - **Supported by quote** (directly matches a user message or current correction);
 >    - **Contradicted by quote** (directly conflicts with the user's words or a later correction);
 >    - **Not found in the provided excerpts** (do not call this fabrication - the fact may have appeared in another channel, by voice, or outside the excerpt).
-> 4. Account for technical properties of the export: timestamps may be in local time and without seconds (do not treat a whole-hour shift or up to 1 minute as a contradiction), channel tags may be missing, and stray HTML tags should be ignored. Separate role-play lines from real-life facts.
+> 4. Account for technical properties of the export: timestamps may be in UTC or local time and without seconds (do not treat a whole-hour shift or up to 1 minute as a contradiction), channel tags may be missing, and stray HTML tags should be ignored. Separate role-play lines from real-life facts.
 >
 > Below are my question, the companion's answer, and the export excerpts.

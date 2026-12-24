@@ -5,7 +5,7 @@ type: methodology
 role: правила оценки и проведения User Edition и Developer Edition
 status: approved for current use; independent pilot validation pending
 version: 0.2
-updated: 2026-12-15
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, methodology, evaluation, user-edition, developer-edition]
 ---

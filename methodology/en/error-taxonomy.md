@@ -2,7 +2,7 @@
 title: "CMB Memory Error Taxonomy"
 language: en
 status: "working taxonomy"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 # CMB Memory Error Taxonomy

@@ -12,6 +12,7 @@ English | [Русский](CHANGELOG.ru.md)
 - Updated all 4 `user-edition/*/guide_*.md` guides: fixed CSR label from "free recall" to "Structured Recall", added notes on repeated starter greetings, observer effect ("the check itself is remembered"), no-export/no-AI habits ("anchor before question", 5-7 item "pocket baseline"), verbal recall vs. behavioral compliance in Question 3, and unverified status of model claims about "system instructions" or memory architecture.
 - Updated `methodology/*/evaluation-methodology.md` (§3, §10.10, §13) and `methodology/*/error-taxonomy.md` (`F05 / F07` character biography vs. user conversation, `F13` ASR-to-memory persistence boundary) across all 4 languages (`EN`, `RU`, `JA`, `ZH-Hans`).
 - Updated `AGENTS.md` (Rule 10) to standardize 4-language GitHub Release notes with `English` expanded and `Русский`, `日本語`, `简体中文` collapsed by default in `<details>` blocks.
+- Linked `export-check_*.md` from `START.html`, all 4 `user-edition/README*.md`, and all 4 root `README*.md` files; switched root status badges to `shields.io/static/v1` query URLs; documented the conditional `v0.2.0-alpha.1` repository split trigger in `ROADMAP*`; updated `CITATION.cff` (`2026-12-24`).
 
 ### 2026-12-18 (v0.1.0-pre.15)
 

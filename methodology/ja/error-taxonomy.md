@@ -2,7 +2,7 @@
 title: "CMB メモリエラー分類"
 language: ja
 status: "作業用タクソノミー (working taxonomy)"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 # CMB メモリエラー分類

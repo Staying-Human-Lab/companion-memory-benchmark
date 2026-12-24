@@ -5,7 +5,7 @@ type: user-guide
 edition: User Edition
 status: AI-assisted Simplified Chinese translation (EN + RU source); native-speaker review welcome
 version: 0.1
-updated: 2026-12-16
+updated: 2026-12-24
 author: Nesertes
 tags: [cmb, user-edition, user-guide, memory-audit]
 ---
@@ -52,11 +52,11 @@ CMB 帮助你检验 AI 助手或伴侣对过往对话的记忆究竟有多准确
 
 **回答可能会非常长**（哪怕你的伴侣平时说话很简短）。如果只是想快速检验，直接听完即可。如果想事后核对细节并整理成可分享的报告，请在提问前先在应用外开启带声音的录屏：手机或平板可用自带录屏，Windows 可用 OBS Studio 或 NVIDIA ShadowPlay，Mac 可用 QuickTime（`Cmd+Shift+5`）或 OBS Studio。事后你可以回听录音，或用另一个 AI 转写后再填入表单。建议先录一段短测试并回放，确认能录到对方的声音且录音时长足够。单个具体问题的回答通常会短一些。
 
-如果你的套餐有语音时长或消息条数限制，详细的语音核查（尤其是自由回忆 CSR 加追问）可能会较快消耗额度。此时建议先从 1-2 个核心问题开始、改用文字测试，或在支持的平台上通过 MCP（Model Context Protocol，部分平台支持的可选 AI 助手连接协议）进行文本核查。
+如果你的套餐有语音时长或消息条数限制，详细的语音核查（尤其是结构化回忆 CSR 加追问）可能会较快消耗额度。此时建议先从 1-2 个核心问题开始、改用文字测试，或在支持的平台上通过 MCP（Model Context Protocol，部分平台支持的可选 AI 助手连接协议）进行文本核查。
 
 把完整回答贴进同一栏，或简要记下听到的内容。转写时可以保留重复内容和语言切换，并标出听不清的地方——哪怕片段中也可能包含正确的细节。
 
-**通用自由回忆提示词示例：**
+**通用提示词示例：**
 
 > 请告诉我，从我们的互动历史以及你保存的关于我的信息中，你记住了哪些内容。请包含我的偏好、兴趣、经历事件、项目、任务、决定、计划、约定，以及其他确实保留在你记忆中的话题。
 >
