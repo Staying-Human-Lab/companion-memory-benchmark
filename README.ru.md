@@ -4,7 +4,7 @@
   <p><strong>Независимая открытая проверка надёжности долговременной памяти, сохранения контекста и искажений в ИИ-ассистентах, чат-ботах и компаньонах.</strong></p>
   <p><a href="README.md">English</a> · <strong>Русский</strong> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.ru.md"><img src="https://img.shields.io/static/v1?label=статус&message=пре-альфа%20v0.1.0-pre.16&color=2f80ed" alt="Статус: Пре-альфа v0.1.0-pre.16"></a>
+    <a href="ROADMAP.ru.md"><img src="https://img.shields.io/static/v1?label=%D1%81%D1%82%D0%B0%D1%82%D1%83%D1%81&message=%D0%BF%D1%80%D0%B5-%D0%B0%D0%BB%D1%8C%D1%84%D0%B0%20v0.1.0-pre.16&color=2f80ed" alt="Статус: Пре-альфа v0.1.0-pre.16"></a>
     <a href="LICENSE.ru.md"><img src="https://img.shields.io/badge/лицензирование-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Лицензирование: MIT + CC BY-SA 4.0"></a>
     <a href="#конфиденциальность-и-независимость"><img src="https://img.shields.io/badge/приватность-локально%20в%20браузере-2ea44f" alt="Приватность: локально в браузере"></a>
   </p>
