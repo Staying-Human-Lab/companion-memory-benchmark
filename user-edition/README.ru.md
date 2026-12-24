@@ -1,6 +1,6 @@
 # Пользовательская редакция (User Edition)
 
-**Пре-альфа · v0.1.0-pre.15**
+**Пре-альфа · v0.1.0-pre.16**
 
 [English](README.md) | Русский | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
 

@@ -4,7 +4,7 @@
   <p><strong>AI アシスタント・チャットボット・コンパニオンの長期記憶の正確さ、文脈の整合性、情報の歪みを検証する独立オープンベンチマーク。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <strong>日本語</strong> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.15-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.15"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.15-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.16"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#プライバシーと独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -31,7 +31,7 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 | [Developer Edition](developer-edition/README.md) | **AI アシスタント・チャットボット・コンパニオン（および記憶システム）の開発者向け：** 架空の複数セッション履歴、文書化されたトラップ、参照事実、評価キーを用いた統制テスト。RU 入力により**キリル文字およびロシア語形態論への対応力**も検証できます。 | [項目別のバイリンガル（EN/RU）評価キー](developer-edition/evaluator/README.md)を備えた Lite ドラフト。[初のローカル EN 実行記録](developer-edition/evaluator/room-1-pilot-2026-12-07.md)。独立評価はこれからです。 |
 
 > [!IMPORTANT]
-> **プレアルファ · v0.1.0-pre.15 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
+> **プレアルファ · v0.1.0-pre.16 · 積極開発中**（独立検証はこれからです）。User Edition は個人のセルフチェックであり、製品の認証やランキングではありません。
 >
 > 外部参加者による非公開の予備テストを別途行わず、Pre-alpha 段階で公開しました。第三者による検証を歓迎します。
 
@@ -40,7 +40,7 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 | モード | 開き方 |
 | --- | --- |
 | **オンライン** | **[ブラウザで Web フォームを開く（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)**（ブラウザ内でローカル処理され、回答は CMB に送信されません） |
-| **オフライン** | [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.15/CMB-0.1.0-pre.15.zip) から ZIP をダウンロード -> 展開 -> **`START.html`** を開く（フォームとローカルガイド一式を同梱） |
+| **オフライン** | [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.16/CMB-0.1.0-pre.16.zip) から ZIP をダウンロード -> 展開 -> **`START.html`** を開く（フォームとローカルガイド一式を同梱） |
 
 <p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a></p>
 

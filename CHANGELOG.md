@@ -6,6 +6,13 @@ English | [Русский](CHANGELOG.ru.md)
 
 ## Pre-releases
 
+### 2026-12-24 (v0.1.0-pre.16)
+
+- Added dedicated User Edition export-checking guides in all 4 languages (`user-edition/*/export-check_*.md`) covering manual browser checks (root+variants search, companion tone vs. attributed facts, export timestamp tolerances, schema changes between exports) and external-AI verification (privacy/minimal upload, visible text copy instead of raw HTML, evidence-only lookup prompt, latest non-RP correction).
+- Updated all 4 `user-edition/*/guide_*.md` guides: fixed CSR label from "free recall" to "Structured Recall", added notes on repeated starter greetings, observer effect ("the check itself is remembered"), no-export/no-AI habits ("anchor before question", 5-7 item "pocket baseline"), verbal recall vs. behavioral compliance in Question 3, and unverified status of model claims about "system instructions" or memory architecture.
+- Updated `methodology/*/evaluation-methodology.md` (§3, §10.10, §13) and `methodology/*/error-taxonomy.md` (`F05 / F07` character biography vs. user conversation, `F13` ASR-to-memory persistence boundary) across all 4 languages (`EN`, `RU`, `JA`, `ZH-Hans`).
+- Updated `AGENTS.md` (Rule 10) to standardize 4-language GitHub Release notes with `English` expanded and `Русский`, `日本語`, `简体中文` collapsed by default in `<details>` blocks.
+
 ### 2026-12-18 (v0.1.0-pre.15)
 
 - Added support for up to 10 custom questions (`custom`..`custom-10`) in the User Edition web form with confirmation on removing filled cards, dynamic filter counts, auto-switching filters on add, and backward-compatible draft persistence.

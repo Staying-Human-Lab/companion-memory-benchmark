@@ -6,7 +6,7 @@ authors:
     orcid: "https://orcid.org/0009-0003-7622-3286"
     website: "https://nesertes.substack.com/"
 type: dataset
-version: "0.1.0-pre.15"
+version: "0.1.0-pre.16"
 date-released: "2026-12-18"
 license:
   - MIT

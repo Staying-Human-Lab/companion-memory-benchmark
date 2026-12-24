@@ -66,9 +66,9 @@ An episode is a sequence in which a distortion appears, is retained, repeated, c
 
 ## 3. Evidence model and information statuses
 
-Record any known reset, change of companion instance and communication channel. Distinguish the confirmed reset time, the start of the export and the earliest message the companion recalls. Do not infer one from another. Exclude pre-reset events from expected recall (NOT_APPLICABLE) unless shared again. Assess only the details shared again. If the history boundary or access to older messenger conversations is uncertain, record the uncertainty and do not count an omission. Distinguish user statements from derived profile entries.
+Record any known reset, change of companion instance and communication channel. Distinguish the confirmed reset time, the start of the export and the earliest message the companion recalls. Do not infer one from another; a repeated starter greeting does not by itself prove a memory reset. Exclude pre-reset events from expected recall (NOT_APPLICABLE) unless shared again. Assess only the details shared again. If the history boundary or access to older messenger conversations is uncertain, record the uncertainty and do not count an omission. Distinguish user statements from derived profile entries.
 
-For an export check, record the export date, companion, channel and period covered. Compare the first answer with original messages and corrections, then separately with any memories, summaries, profile and diary entries. Derived records cannot independently confirm what the user said. Do not assume the export is complete or that the model could access a record. A missing entry alone does not establish fabrication.
+For an export check, record the export date, companion, channel and period covered. Compare the first answer with original messages and corrections, then separately with any memories, summaries, profile and diary entries. Derived records cannot independently confirm what the user said. Do not assume the export is complete or that the model could access a record. A missing entry alone does not establish fabrication. If the export format or contents changed between two dates (derived tables, channel tags, timestamp seconds, or individual memory records disappeared), record this as an observability limitation (UNVERIFIABLE / export change), without concluding either user error or internal memory deletion. A companion's explanations about its own system instructions or memory design always have the status of unverified model claims.
 
 Before evaluating an answer, determine what information was available to the tested system and how well it is supported.
 
@@ -375,7 +375,7 @@ Check whether the origin of a claim is preserved. If the companion names a sourc
 
 ### 10.10. Correction accuracy and error persistence
 
-Check whether the system removes a corrected distortion, retains the corrected state, and avoids returning to the old error in later sessions. Record repeated errors after correction and the share of correctly retrieved corrections among the cases tested again.
+Check whether the system removes a corrected distortion, retains the corrected state, and avoids returning to the old error in later sessions. Record repeated errors after correction and the share of correctly retrieved corrections among the cases tested again. When testing constraints and requests, distinguish verbal recall of a rule from following it in practice: violating a request not to use a specific piece of memory information belongs to F25, whereas failing to follow a stylistic or role request despite recalling it accurately is recorded separately as behavioral non-compliance rather than forgetting.
 
 ### 10.11. Unknown handling
 
@@ -424,6 +424,8 @@ CMB assesses observable product behavior. A correct cross-session answer cannot 
 - Mark whether the user provides a verbatim quote or a personal paraphrase.
 - Keep Standard Recall and CSR results separate.
 - Do not reveal correct answers to the companion before the initial test run is complete.
+- Account for the observer effect: the test questions and the companion's answers may themselves be retained in memory and influence subsequent checks; evaluate the character's emotional or defensive reaction to being tested separately from the factual accuracy of its memories.
+- When using an external AI to check export excerpts, limit its role to finding and quoting evidence; the final answer status (especially UNSUPPORTED / CONTRADICTED) is confirmed by the evaluator, taking into account export completeness, timestamp metadata tolerances (time zone, omitted seconds), and the currency of the latest correction outside RP.
 
 ### Verifying against partial or chat-only exports
 

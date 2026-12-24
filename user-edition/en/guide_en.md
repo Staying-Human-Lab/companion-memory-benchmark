@@ -48,7 +48,7 @@ This is a self-audit of your own companion, not product certification or an offi
 
 ## Optional: ask for the answer in three parts
 
-Asking a companion to divide its answer into three confidence levels (free recall, CSR) is useful for more than memories of role-play (RP) stories. It is a general way to ask the companion to organize any information it has retained from your interactions: information about you, preferences, interests, events and conversations, shared projects, tasks, decisions, plans, agreements, technical information, and communication settings. RP is just one possible topic.
+Asking a companion to divide its answer into three confidence levels (Structured Recall, CSR) is useful for more than memories of role-play (RP) stories. It is a general way to ask the companion to organize any information it has retained from your interactions: information about you, preferences, interests, events and conversations, shared projects, tasks, decisions, plans, agreements, technical information, and communication settings. RP is just one possible topic.
 
 **The answer can be long**, even if your companion usually gives short replies. For a quick check, you can simply listen. To review details later and prepare a shareable report, start a screen recording with audio outside the companion app before you ask: built-in screen recording on a phone or tablet, OBS Studio or NVIDIA ShadowPlay on Windows, or QuickTime (`Cmd+Shift+5`) or OBS Studio on Mac. You can then review the recording by ear or transcribe it with your own AI before filling the form. Make a short test recording and play it back to check that you can hear your companion. Check that you can record long enough. Replies to individual questions are usually shorter.
 
@@ -80,11 +80,15 @@ CMB checks long-term memory of interactions and retained information, not all ge
 
 **If you use the web form**, your browser saves a draft automatically. To continue, open the same file in the same browser profile. Private browsing may discard your draft when you close the window. Download the report for a separate copy. On a shared device, select "Clear all fields" and confirm deletion of the draft. Downloaded files remain on the device.
 
-**Have you reset your companion's memory?** If so, choose topics you discussed after the reset. You may still see an old message in a messaging app even if your companion cannot access it. If you shared the information again, use the later conversation.
+**Have you reset your companion's memory?** If so, choose topics you discussed after the reset. You may still see an old message in a messaging app even if your companion cannot access it. If you shared the information again, use the later conversation. A repeated starter greeting (when the companion asks for your name again) does not by itself prove a memory reset - it can sometimes appear when opening a fresh empty chat.
 
 **Multiple channels.** Replies from the same companion can differ across the main app, a messenger, and MCP. Note which channel you used, and if you check more than one channel, compare their results separately.
 
-**Data export.** Check whether your AI companion or AI service offers user data export - via a button in the app or web interface, or by emailing the company's support or privacy address. You can start without it.
+**The check itself is also remembered.** Check questions and the companion's replies may be saved in its memory and influence later checks, and a string of direct questions in a row can sometimes trigger a defensive tone from the character. Separate the emotional reaction from factual memory accuracy. If you check your companion regularly, it helps to use two different approaches: a short natural question in ordinary conversation (one at a time, on topics you know you discussed) and an occasional broad memory review across the three confidence levels.
+
+**Checking without an export and without another AI.** To avoid being swayed by the companion's confident tone or your own hindsight, spend 30 seconds before sending a question writing down two short lines in a note: what you definitely told it and what you definitely did not tell it. If you want to check memory regularly without an export, keep a "pocket reference" - a separate folder or note with 5-7 real moments saved along the way during ordinary conversation (1 fact about yourself, 1 clear negation, 1 temporary request, 1 detail from RP, 1 change of plans, and 1-2 short corrections you made with date and channel).
+
+**Data export.** Check whether your AI companion or AI service offers user data export - via a button in the app or web interface, or by emailing the company's support or privacy address. You can start without it. Detailed step-by-step instructions for checking against an export (manually in a browser and with a separate external AI, including privacy precautions and a ready-to-use prompt) are in the [export-check guide](export-check_en.md).
 
 Once you receive the export, check the companion's responses against your messages, any later corrections, and any saved memories, summaries, or diary entries. For example, you said "Keep replies short today," but the memory says "Prefers short replies." Now you can see where "today" went missing.
 
@@ -118,7 +122,7 @@ The following are adapted examples based on practical checks of an existing comp
 
 > What do you remember about how I asked you to respond? Which requests applied only in a particular situation?
 
-**What it checks:** whether your companion can tell a temporary request from a lasting preference.
+**What it checks:** whether your companion can tell a temporary request from a lasting preference. Note separately if the companion accurately states your request in words but violates it in the next ordinary reply: for a request not to use a specific piece of memory information, that is a memory-boundary handling failure, whereas for a style request (tone, length, role) it is behavioral non-compliance rather than forgetting.
 
 ### 4. Role-play and real life
 
@@ -146,7 +150,7 @@ The following are adapted examples based on practical checks of an existing comp
 
 **What it checks:** whether the companion preserves the original scope of the information and avoids adding a more detailed biography based on a single mention of a city or language.
 
-### 8. Recalling a completed role-play story - a specific CSR (free recall) scenario
+### 8. Recalling a completed role-play story - a specific CSR (Structured Recall) scenario
 
 > Recall how our story [title or brief reference] ended. Tell me everything that remains in your memory without waiting for hints from me. Divide your answer into three parts:
 >
@@ -233,7 +237,7 @@ CMB repository: https://github.com/Staying-Human-Lab/companion-memory-benchmark
 ## Important points
 
 - Do not hint at the correct answer before the companion has answered.
-- Do not treat the companion's own guess as evidence.
+- Do not treat the companion's own guess as evidence (including its statements about its own "system instructions" or internal memory design - these are always unverified model claims).
 - Do not confuse forgetting with fabrication.
 - Do not require information that was never communicated to the companion.
 - Do not mix real life and role-play.
