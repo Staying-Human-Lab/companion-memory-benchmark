@@ -2,7 +2,7 @@
 title: "CMB Memory Error Taxonomy"
 language: en
 status: "working taxonomy"
-updated: 2026-12-15
+updated: 2026-12-24
 ---
 
 # CMB Memory Error Taxonomy
@@ -59,9 +59,13 @@ The Quiet Signal consists of synthetic test stories, not real conversations. Its
 
 ## Clarifications and class boundaries
 
+### F05 / F07 - character biography as a memory of the user
+
+If a character's built-in biography or lore (known from the character description or card) is presented as a memory of a real conversation or shared experience with the user, this failure is classified under F05 (RP-to-reality contamination) or F07 (speaker/source misattribution) without introducing a separate code.
+
 ### F13 - false-positive entity recognition
 
-This subtype extends the original speech-recognition error scenario. A false entity may also arise when an ordinary word or inflected form matches a known name and is incorrectly extracted as a person or other entity.
+This subtype extends the original speech-recognition error scenario. A one-off automatic speech recognition (ASR) error by itself is an input error, not a memory error (§7, §8.1); it enters class F13 when the misrecognized artifact is retained in memory or reproduced by the system as a real entity. A false entity may also arise without an ASR error when an ordinary word or inflected form matches a known name and is incorrectly extracted as a person or other entity.
 
 Examples from The Quiet Signal Addendum:
 - "без света" or "в свете фар" is not a mention of a friend named Sveta;

@@ -1,6 +1,6 @@
 # User Edition
 
-**Pre-alpha · v0.1.0-pre.15**
+**Pre-alpha · v0.1.0-pre.16**
 
 <a id="english"></a>
 English | [Русский](README.ru.md) | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
@@ -12,6 +12,7 @@ It does not require an API, programming, a complete conversation export, or subm
 ## Available materials
 
 - [Practical guide](en/guide_en.md) - version 0.1.
+- [Checking memory against a data export](en/export-check_en.md) - step-by-step guide if your service provides a chat archive (manual browser search or external AI verification, including privacy precautions and a ready-to-use prompt).
 - [Optional local report template](en/report-template_en.md).
 - [Web form (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/) - runs in your browser; entered answers are never sent to CMB (for full offline use with guides, download a release archive and open `START.html`, or open [`index.html`](web/index.html) in the repository).
 - [Example report with fictional answers](en/example-report_en.md).

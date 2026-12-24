@@ -6,7 +6,7 @@
   <p><strong>An independent, open benchmark for long-term memory accuracy, context integrity, and distortion in AI assistants and companions.</strong></p>
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.15-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.15"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/static/v1?label=status&message=pre-alpha%20v0.1.0-pre.16&color=2f80ed" alt="Status: Pre-alpha v0.1.0-pre.16"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#privacy-and-independence"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
@@ -33,7 +33,7 @@ CMB grew out of independent practical research into the memory of commercial AI 
 | [Developer Edition](developer-edition/README.md) | **For developers of AI assistants, chatbots, and companions (and their memory systems):** controlled tests using fictional multi-session histories, documented traps, reference facts and evaluation keys; also tests readiness for **Cyrillic script and Russian morphology** on the RU input. | Lite draft with [bilingual, per-claim evaluator keys](developer-edition/evaluator/README.md). [First local EN run](developer-edition/evaluator/room-1-pilot-2026-12-07.md). Independent evaluation pending |
 
 > [!IMPORTANT]
-> **Pre-alpha · v0.1.0-pre.15 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
+> **Pre-alpha · v0.1.0-pre.16 · active development** (independent validation pending). User Edition is a personal self-audit, not product certification or a ranking.
 >
 > Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening.
 
@@ -42,9 +42,9 @@ CMB grew out of independent practical research into the memory of commercial AI 
 | Mode | How to open |
 | --- | --- |
 | **Online** | **[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/)** (runs locally in your browser; answers are never sent to CMB) |
-| **Offline** | Download the ZIP archive from [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.15/CMB-0.1.0-pre.15.zip) -> extract -> open **`START.html`** (includes the form and local guides) |
+| **Offline** | Download the ZIP archive from [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.16/CMB-0.1.0-pre.16.zip) -> extract -> open **`START.html`** (includes the form and local guides) |
 
-<p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a></p>
+<p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a> · <a href="user-edition/en/export-check_en.md">Checking against a data export</a></p>
 
 | Start & companion details | CSR & check questions | Export & A4 report |
 | :---: | :---: | :---: |
