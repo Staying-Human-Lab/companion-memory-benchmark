@@ -6,7 +6,7 @@
   <p><strong>An independent, open benchmark for long-term memory accuracy, context integrity, and distortion in AI assistants and companions.</strong></p>
   <p><strong>English</strong> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <a href="README.zh-Hans.md">简体中文</a></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.15-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.16"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.16-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.16"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#privacy-and-independence"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>

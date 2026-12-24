@@ -35,7 +35,8 @@ The taxonomy review has incorporated F26-F29 from the synthetic The Quiet Signal
 - **Pre-alpha · v0.1.0-pre.12:** Clarified screenshot permissions, privacy notices and the status of user reports in all four languages. Added DOCX checks for all four languages.
 - **Public Pre-alpha · v0.1.0-pre.13:** Public Pre-alpha is available for independent testing. No separate closed external pilot preceded opening.
 - **Public Pre-alpha · v0.1.0-pre.14:** Added `recalled partially` (`partial`) result option across the web form, guides, and report templates in all 4 languages.
-- **Public Pre-alpha · v0.1.0-pre.16:** Added up to 10 custom questions, `.md` and `.json` report exports (`cmb.user-edition.report.v1`), 12 localized 3-panel screenshots in root `README*` files, and an interactive lightbox gallery in `START.html`.
+- **Public Pre-alpha · v0.1.0-pre.15:** Added up to 10 custom questions, `.md` and `.json` report exports (`cmb.user-edition.report.v1`), 12 localized 3-panel screenshots in root `README*` files, and an interactive lightbox gallery in `START.html`.
+- **Public Pre-alpha · v0.1.0-pre.16:** Added 4-language User Edition export-checking guides (`export-check_*.md`), updated `guide_*.md` and methodology v0.2 clarifications (`§3`, `§10.10`, `§13`, `F05 / F07`, `F13`), and standardized 4-language collapsible release notes in `AGENTS.md`.
 
 ### Opening and validation plan
 
