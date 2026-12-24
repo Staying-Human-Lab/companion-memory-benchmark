@@ -4,7 +4,7 @@
   <p><strong>一个用于评估 AI 助手、聊天机器人与 AI 伴侣长期记忆准确性、上下文完整性和信息失真的独立开放基准。</strong></p>
   <p><a href="README.md">English</a> · <a href="README.ru.md">Русский</a> · <a href="README.ja.md">日本語</a> · <strong>简体中文</strong></p>
   <p>
-    <a href="ROADMAP.md"><img src="https://img.shields.io/badge/status-pre--alpha%20v0.1.0--pre.16-2f80ed" alt="Status: Pre-alpha v0.1.0-pre.16"></a>
+    <a href="ROADMAP.md"><img src="https://img.shields.io/static/v1?label=status&message=pre-alpha%20v0.1.0-pre.16&color=2f80ed" alt="Status: Pre-alpha v0.1.0-pre.16"></a>
     <a href="LICENSE.md"><img src="https://img.shields.io/badge/licensing-MIT%20%2B%20CC%20BY--SA%204.0-4b5563" alt="Licensing: MIT + CC BY-SA 4.0"></a>
     <a href="#隐私与独立性"><img src="https://img.shields.io/badge/privacy-browser--only-2ea44f" alt="Privacy: browser-only"></a>
   </p>
