@@ -42,7 +42,7 @@ CMB 源于对商用 AI 伴侣记忆机制的独立实践研究以及早期合成
 | **在线** | **[在浏览器中打开网页表单（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans)**（仅在本地浏览器运行，回答不会发送给 CMB） |
 | **离线** | 从 [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.16/CMB-0.1.0-pre.16.zip) 下载 ZIP 压缩包 -> 解压 -> 打开 **`START.html`**（包含表单与全部本地指南） |
 
-<p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a></p>
+<p align="center"><a href="user-edition/zh-Hans/example-report_zh-Hans.md">虚构回答的报告示例</a> · <a href="user-edition/zh-Hans/guide_zh-Hans.md">实用指南</a> · <a href="user-edition/zh-Hans/export-check_zh-Hans.md">基于导出文件的记忆核查指南</a></p>
 
 | 首页与系统信息 | CSR 与核查问题 | 导出与 A4 报告 |
 | :---: | :---: | :---: |

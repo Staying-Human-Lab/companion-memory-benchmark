@@ -11,6 +11,7 @@ API やプログラミング、会話履歴全体のエクスポート、CMB へ
 ## 利用可能な資料
 
 - [実践ガイド](ja/guide_ja.md) - バージョン 0.1。
+- [会話エクスポートを使った記憶チェック](ja/export-check_ja.md) - サービスからチャット履歴アーカイブを取得できた場合のステップバイステップ手順（ブラウザでの手動確認・別の外部 AI での照合、プライバシー配慮、定型プロンプト付き）。
 - [任意のローカル記録テンプレート](ja/report-template_ja.md)。
 - [Web フォーム（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja) - ブラウザ上で動作し、入力された回答が CMB に送信されることはありません（ガイドを含めて完全にオフラインで利用する場合は、リリースアーカイブをダウンロードして `START.html` を開くか、リポジトリ内の [`index.html`](web/index.html#ja) を開いてください）。
 - [架空の回答を用いたレポート例](ja/example-report_ja.md)。

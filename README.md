@@ -44,7 +44,7 @@ CMB grew out of independent practical research into the memory of commercial AI 
 | **Online** | **[Open the web form in browser](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/)** (runs locally in your browser; answers are never sent to CMB) |
 | **Offline** | Download the ZIP archive from [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.16/CMB-0.1.0-pre.16.zip) -> extract -> open **`START.html`** (includes the form and local guides) |
 
-<p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a></p>
+<p align="center"><a href="user-edition/en/example-report_en.md">Example report with fictional answers</a> · <a href="user-edition/en/guide_en.md">Practical guide</a> · <a href="user-edition/en/export-check_en.md">Checking against a data export</a></p>
 
 | Start & companion details | CSR & check questions | Export & A4 report |
 | :---: | :---: | :---: |

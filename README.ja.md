@@ -42,7 +42,7 @@ CMB は、商用 AI コンパニオンの記憶に関する独立した実践研
 | **オンライン** | **[ブラウザで Web フォームを開く（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ja)**（ブラウザ内でローカル処理され、回答は CMB に送信されません） |
 | **オフライン** | [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.16/CMB-0.1.0-pre.16.zip) から ZIP をダウンロード -> 展開 -> **`START.html`** を開く（フォームとローカルガイド一式を同梱） |
 
-<p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a></p>
+<p align="center"><a href="user-edition/ja/example-report_ja.md">架空の回答を用いたレポート例</a> · <a href="user-edition/ja/guide_ja.md">実践ガイド</a> · <a href="user-edition/ja/export-check_ja.md">会話エクスポートを使った記憶チェック</a></p>
 
 | 開始画面と対象情報 | CSR と検証質問 | 出力と A4 レポート |
 | :---: | :---: | :---: |

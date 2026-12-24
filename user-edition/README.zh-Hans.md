@@ -11,6 +11,7 @@ User Edition 是一套实用的记忆自查工具，面向希望核查自己日�
 ## 可用资料
 
 - [实用指南](zh-Hans/guide_zh-Hans.md) - 0.1 版。
+- [基于导出文件的记忆核查指南](zh-Hans/export-check_zh-Hans.md) - 如果服务提供聊天记录压缩包，可按此分步核查（浏览器手动检索或借助独立外部 AI 核对证据，含隐私注意事项与现成提示词）。
 - [可选的本地记录模板](zh-Hans/report-template_zh-Hans.md)。
 - [网页表单（GitHub Pages）](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#zh-hans) - 在你的浏览器本地运行，输入的回答绝不会发送给 CMB（如需包含指南的完整离线版，请下载 Release 压缩包并打开 `START.html`，或直接打开仓库中的 [`index.html`](web/index.html#zh-hans)）。
 - [虚构回答的报告示例](zh-Hans/example-report_zh-Hans.md)。

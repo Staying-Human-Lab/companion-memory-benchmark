@@ -42,7 +42,7 @@ CMB возник на основе независимого практическ
 | **Онлайн** | **[Открыть веб-форму в браузере (GitHub Pages)](https://staying-human-lab.github.io/companion-memory-benchmark/user-edition/web/#ru)** (обработка локально в браузере; ответы не отправляются в CMB) |
 | **Офлайн** | Скачайте ZIP-архив из [Releases](https://github.com/Staying-Human-Lab/companion-memory-benchmark/releases/download/v0.1.0-pre.16/CMB-0.1.0-pre.16.zip) -> распакуйте -> откройте **`START.html`** (форма и локальные руководства в одном архиве) |
 
-<p align="center"><a href="user-edition/ru/example-report_ru.md">Пример отчёта с вымышленными ответами</a> · <a href="user-edition/ru/guide_ru.md">Практическое руководство</a></p>
+<p align="center"><a href="user-edition/ru/example-report_ru.md">Пример отчёта с вымышленными ответами</a> · <a href="user-edition/ru/guide_ru.md">Практическое руководство</a> · <a href="user-edition/ru/export-check_ru.md">Проверка по выгрузке переписки</a></p>
 
 | Начало и сведения о системе | CSR и вопросы проверки | Экспорт и отчёт A4 |
 | :---: | :---: | :---: |
